@@ -5,8 +5,7 @@
  *      Author: cec
  */
 
-#ifndef OBSERVERS_HPP_
-#define OBSERVERS_HPP_
+#pragma once
 
 #include <memory>
 #include <sstream>
@@ -153,5 +152,3 @@ private:
 };
 }  // namespace solver
 }  // namespace ssc
-
-#endif /* OBSERVERS_HPP_ */

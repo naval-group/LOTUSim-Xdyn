@@ -1,5 +1,4 @@
-#ifndef SURFACEELEVATIONFROMWAVESTEST_HPP_
-#define SURFACEELEVATIONFROMWAVESTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -25,5 +24,3 @@ protected:
         const size_t ndir) const;
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* SURFACEELEVATIONFROMWAVESTEST_HPP_ */

@@ -1,5 +1,4 @@
-#ifndef PHASEMODULERAOEVALUATOR_HPP_
-#define PHASEMODULERAOEVALUATOR_HPP_
+#pragma once
 
 #include <ssc/kinematics.hpp>
 #include <string>
@@ -34,5 +33,3 @@ private:
     void check_spectra_periods_are_in_rao_period_bounds(
         const std::vector<FlatDiscreteDirectionalWaveSpectrum>& spectra) const;
 };
-
-#endif /* PHASEMODULERAOEVALUATOR_HPP_ */

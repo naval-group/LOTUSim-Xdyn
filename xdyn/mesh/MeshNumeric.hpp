@@ -1,5 +1,4 @@
-#ifndef MESHNUMERIC_HPP
-#define MESHNUMERIC_HPP
+#pragma once
 
 #include <math.h>
 
@@ -17,6 +16,4 @@
 /** \def MESH_LT(a,b) Lower than (strict)*/
 #ifndef MESH_LT
     #define MESH_LT(a, b) (((b) - (a)) > 0)
-#endif
-
 #endif

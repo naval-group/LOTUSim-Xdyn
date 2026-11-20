@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef BLOCKEDDOFTEST_HPP_
-#define BLOCKEDDOFTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     BlockedDOFTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* BLOCKEDDOFTEST_HPP_ */

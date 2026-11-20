@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef BOOST_SPIRIT_HDB_ADAPTERS_HPP_
-#define BOOST_SPIRIT_HDB_ADAPTERS_HPP_
+#pragma once
 
 #include "boost_spirit_includes.hpp"
 #include "hdb_parser_internal_data_structures.hpp"
@@ -105,5 +104,3 @@ struct push_back_container<hdb::AST, hdb::ListOfMatrixSections, void> {
 }  // namespace traits
 }  // namespace spirit
 }  // namespace boost
-
-#endif

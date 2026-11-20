@@ -1,5 +1,4 @@
-#ifndef EXCEPTIONHANDLING_HPP_
-#define EXCEPTIONHANDLING_HPP_
+#pragma once
 
 #include <exception>
 #include <sstream>
@@ -34,4 +33,3 @@ private:
             << message; /* NOLINT(bugprone-macro-parentheses): message is a << chain */ \
         throw exception(ssc_throw_message.str(), __FILE__, function, __LINE__);         \
     } while (false)
-#endif

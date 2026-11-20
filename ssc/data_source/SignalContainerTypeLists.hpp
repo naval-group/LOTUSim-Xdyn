@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef SIGNALCONTAINERTYPELISTS_HPP_
-#define SIGNALCONTAINERTYPELISTS_HPP_
+#pragma once
 
 #include <boost/any.hpp>
 #include <list>
@@ -172,5 +171,3 @@ template <>
 std::list<ConstSignalIterator>& select_list_from_type<PhysicalQuantity>(ConvertibleTypes& lists);
 }  // namespace data_source
 }  // namespace ssc
-
-#endif /* SIGNALCONTAINERTYPELISTS_HPP_ */

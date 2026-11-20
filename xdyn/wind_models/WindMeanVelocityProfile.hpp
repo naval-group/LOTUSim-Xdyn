@@ -5,8 +5,7 @@
  *      Author: mcharlou2016
  */
 
-#ifndef ENVIRONMENT_MODELS_INC_WINDMEANVELOCITYPROFILE_HPP_
-#define ENVIRONMENT_MODELS_INC_WINDMEANVELOCITYPROFILE_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <memory>
@@ -40,5 +39,3 @@ protected:
 private:
     Eigen::Vector3d direction;
 };
-
-#endif /* ENVIRONMENT_MODELS_INC_WINDMEANVELOCITYPROFILE_HPP_ */

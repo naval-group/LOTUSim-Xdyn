@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GZ_NEWTON_RAPHSON_HPP_
-#define GZ_NEWTON_RAPHSON_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <functional>
@@ -28,5 +27,3 @@ using KComputer = std::function<Eigen::Matrix2d(const Eigen::Vector3d&)>;
                           //!< max(X_old(0)-X_new(0),X_old(1)-X_new(1),X_old(2)-X_new(2))<eps
 );
 }  // namespace GZ
-
-#endif /* GZ_NEWTON_RAPHSON_HPP_ */

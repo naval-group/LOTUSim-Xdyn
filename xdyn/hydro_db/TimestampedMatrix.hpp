@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef TIMESTAMPEDMATRIX_HPP_
-#define TIMESTAMPEDMATRIX_HPP_
+#pragma once
 
 #include <array>
 #include <utility>  // std::pair
@@ -23,4 +22,3 @@ struct RAOData {
     std::vector<double> psi;
     std::array<std::vector<std::vector<double>>, 6> values;
 };
-#endif /* TIMESTAMPEDMATRIX_HPP_ */

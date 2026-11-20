@@ -2,8 +2,7 @@
  * controller_table.hpp
  */
 
-#ifndef CONTROLLER_TABLE_HPP_
-#define CONTROLLER_TABLE_HPP_
+#pragma once
 
 #include <memory>
 #include <string>
@@ -19,5 +18,3 @@ using ControllerFactory =
 ControllerFactory find_controller(const std::string& type);
 
 std::vector<std::string> controller_names();
-
-#endif /* CONTROLLER_TABLE_HPP_ */

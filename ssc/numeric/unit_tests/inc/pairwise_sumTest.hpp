@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef PAIRWISE_SUMTEST_HPP_
-#define PAIRWISE_SUMTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     pairwise_sumTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* PAIRWISE_SUMTEST_HPP_ */

@@ -1,5 +1,4 @@
-#ifndef OBSERVERS_AND_API_INC_GRPCPROTOBUFSERVER_HPP_
-#define OBSERVERS_AND_API_INC_GRPCPROTOBUFSERVER_HPP_
+#pragma once
 
 #include <grpcpp/impl/codegen/service_type.h>
 
@@ -15,5 +14,3 @@ public:
 private:
     std::shared_ptr<grpc::Service> handler;
 };
-
-#endif /* OBSERVERS_AND_API_INC_GRPCPROTOBUFSERVER_HPP_ */

@@ -5,11 +5,8 @@
  *      Author: cady
  */
 
-#ifndef GRPC_UNIT_TESTS_INC_GRPCCONTROLLERTEST_HPP_
-#define GRPC_UNIT_TESTS_INC_GRPCCONTROLLERTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 
 class GrpcControllerTest : public ::testing::Test {};
-
-#endif /* GRPC_UNIT_TESTS_INC_GRPCCONTROLLERTEST_HPP_ */

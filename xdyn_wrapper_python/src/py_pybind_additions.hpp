@@ -1,5 +1,4 @@
-#ifndef PY_PYBIND_ADDITIONS_HPP
-#define PY_PYBIND_ADDITIONS_HPP
+#pragma once
 
 #include <pybind11/cast.h>
 #include <pybind11/eigen.h>
@@ -16,5 +15,3 @@
 #include <string>
 #include <tuple>
 #include <vector>
-
-#endif

@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef PIERSONMOSKOWITZSPECTRUMTEST_HPP_
-#define PIERSONMOSKOWITZSPECTRUMTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     PiersonMoskowitzSpectrumTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* PIERSONMOSKOWITZSPECTRUMTEST_HPP_ */

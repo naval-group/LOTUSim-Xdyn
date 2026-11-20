@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef WAVESPECTRALDENSITY_HPP_
-#define WAVESPECTRALDENSITY_HPP_
+#pragma once
 
 #include <cstdlib>
 #include <vector>
@@ -88,5 +87,3 @@ public:
         const double h       //!< Depth (in meters)
     ) const;
 };
-
-#endif /* WAVESPECTRALDENSITY_HPP_ */

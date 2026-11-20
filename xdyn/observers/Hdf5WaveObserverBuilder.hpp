@@ -1,5 +1,4 @@
-#ifndef HDF5WAVEOBSERVERBUILDER_HPP_
-#define HDF5WAVEOBSERVERBUILDER_HPP_
+#pragma once
 
 #include <string>
 
@@ -42,5 +41,3 @@ private:
     size_t nx;
     size_t ny;
 };
-
-#endif

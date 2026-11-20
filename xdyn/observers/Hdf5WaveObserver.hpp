@@ -1,5 +1,4 @@
-#ifndef HDF5WAVEOBSERVER_HPP_
-#define HDF5WAVEOBSERVER_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/macros.hpp>
@@ -33,5 +32,3 @@ private:
 };
 
 using Hdf5WaveObserverPtr = std::shared_ptr<Hdf5WaveObserver>;
-
-#endif

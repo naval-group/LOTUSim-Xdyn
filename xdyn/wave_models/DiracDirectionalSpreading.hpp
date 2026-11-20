@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DIRACDIRECTIONALSPREADING_HPP_
-#define DIRACDIRECTIONALSPREADING_HPP_
+#pragma once
 
 #include "xdyn/wave_models/WaveDirectionalSpreading.hpp"
 
@@ -50,5 +49,3 @@ public:
 private:
     DiracDirectionalSpreading();  // Disabled
 };
-
-#endif /* DIRACDIRECTIONALSPREADING_HPP_ */

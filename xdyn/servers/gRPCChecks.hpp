@@ -1,5 +1,4 @@
-#ifndef GRPCSIZECHECKERSHPP
-#define GRPCSIZECHECKERSHPP
+#pragma once
 
 #include <grpcpp/grpcpp.h>
 
@@ -81,5 +80,3 @@ void check_quaternion_states_size(const Request* request)
     CHECK_SIZE(qk);
     CHECK_T_NOT_EMPTY()
 }
-
-#endif

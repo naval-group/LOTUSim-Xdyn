@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SOLVER_CONTINUOUSSYSTEM_HPP_
-#define SOLVER_CONTINUOUSSYSTEM_HPP_
+#pragma once
 
 #include <limits>
 #include <string>
@@ -80,5 +79,3 @@ private:
 };
 }  // namespace solver
 }  // namespace ssc
-
-#endif /* SOLVER_CONTINUOUSSYSTEM_HPP_ */

@@ -2,8 +2,7 @@
  * model_tables.hpp
  */
 
-#ifndef MODEL_TABLES_HPP_
-#define MODEL_TABLES_HPP_
+#pragma once
 
 #include <memory>
 #include <string>
@@ -31,5 +30,3 @@ std::vector<std::string> environment_model_names();
 /** \brief Builds the controller of `yaml`'s type, from controllers/' table or the gRPC one */
 std::shared_ptr<Controller>
 make_controller(const double tstart, const YamlController& yaml, Sim& sys);
-
-#endif /* MODEL_TABLES_HPP_ */

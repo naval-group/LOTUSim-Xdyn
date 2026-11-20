@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef RES_HPP_
-#define RES_HPP_
+#pragma once
 
 #include <map>
 #include <string>
@@ -34,5 +33,3 @@ struct Res {
     /// code/grpc/force.proto#L99
     std::map<std::string, double> extra_observations;
 };
-
-#endif /* RES_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef BODYSTATES_HPP_
-#define BODYSTATES_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <memory>
@@ -87,5 +86,3 @@ struct BodyStates : AbstractStates<History> {
     FilteredStates get_filtered_states() const;
     StatesFilter states_filter;
 };
-
-#endif /* BODYSTATES_HPP_ */

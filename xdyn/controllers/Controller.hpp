@@ -5,8 +5,7 @@
  *      Author: lincker
  */
 
-#ifndef CONTROLLER_HPP_
-#define CONTROLLER_HPP_
+#pragma once
 
 #include <ssc/solver/ContinuousSystem.hpp>
 #include <ssc/solver/DiscreteSystem.hpp>
@@ -68,5 +67,3 @@ private:
         0;
     std::string name;
 };
-
-#endif /* CONTROLLER_HPP_ */

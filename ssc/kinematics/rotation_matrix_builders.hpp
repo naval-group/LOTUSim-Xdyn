@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef ROTATION_MATRIX_BUILDERS_HPP_
-#define ROTATION_MATRIX_BUILDERS_HPP_
+#pragma once
 
 #include "ssc/kinematics/RotationMatrix.hpp"
 
@@ -37,5 +36,3 @@ template <IntrinsicOrExtrinsic, OrderConvention, int I, int J, int K>
 EulerAngles euler_angles(const RotationMatrix& R);
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif /* ROTATION_MATRIX_BUILDERS_HPP_ */

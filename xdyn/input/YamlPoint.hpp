@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLPOINT_HPP_
-#define YAMLPOINT_HPP_
+#pragma once
 
 #include <string>
 
@@ -18,5 +17,3 @@ struct YamlPoint : public YamlCoordinates {
     std::string name;
     std::string frame;
 };
-
-#endif /* YAMLPOINT_HPP_ */

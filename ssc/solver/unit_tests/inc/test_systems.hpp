@@ -5,8 +5,7 @@
  *      Author: cec
  */
 
-#ifndef TEST_SYSTEMS_HPP_
-#define TEST_SYSTEMS_HPP_
+#pragma once
 
 #include "ssc/solver/ContinuousSystem.hpp"
 
@@ -59,5 +58,3 @@ struct QuadraticODE : public ssc::solver::ContinuousSystem {
         return -1;
     }
 };
-
-#endif /* TEST_SYSTEMS_HPP_ */

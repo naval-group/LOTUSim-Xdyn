@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef LISTENERS_HPP_
-#define LISTENERS_HPP_
+#pragma once
 
 #include <ssc/data_source.hpp>
 
@@ -29,5 +28,3 @@ ssc::data_source::DataSource make_command_listener(const std::vector<YamlTimeSer
 void add_setpoints_listener(
     ssc::data_source::DataSource& ds,
     const std::vector<YamlTimeSeries>& setpoints);
-
-#endif /* LISTENERS_HPP_ */

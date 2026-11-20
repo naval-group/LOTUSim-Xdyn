@@ -1,5 +1,4 @@
-#ifndef TEXTFILEREADEREXCEPTION
-#define TEXTFILEREADEREXCEPTION
+#pragma once
 
 #include "ssc/exception_handling/Exception.hpp"
 
@@ -14,5 +13,3 @@ public:
     {
     }
 };
-
-#endif

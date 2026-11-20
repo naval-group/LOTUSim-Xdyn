@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef PARSE_TIME_SERIES_HPP_
-#define PARSE_TIME_SERIES_HPP_
+#pragma once
 
 #include <yaml-cpp/yaml.h>
 
@@ -27,5 +26,3 @@ std::vector<YamlTimeSeries> parse_setpoint_yaml(
 );
 
 void operator>>(const YAML::Node& node, YamlTimeSeries& c);
-
-#endif /* PARSE_TIME_SERIES_HPP_ */

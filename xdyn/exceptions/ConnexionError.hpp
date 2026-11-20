@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef CORE_INC_CONNEXION_ERROR_HPP_
-#define CORE_INC_CONNEXION_ERROR_HPP_
+#pragma once
 
 #include <ssc/exception_handling.hpp>
 
@@ -21,5 +20,3 @@ public:
     {
     }
 };
-
-#endif /* CORE_INC_INTERNALERROREXCEPTION_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef HDBPARSER_HPP_
-#define HDBPARSER_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/macros.hpp>
@@ -87,5 +86,3 @@ private:
     class Impl;
     std::unique_ptr<Impl> pimpl;
 };
-
-#endif /* HDBPARSER_HPP_ */

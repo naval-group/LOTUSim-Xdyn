@@ -19,8 +19,7 @@
           @{
           */
 
-#ifndef SIM_HPP_
-#define SIM_HPP_
+#pragma once
 
 #include <ssc/data_source.hpp>
 #include <ssc/kinematics.hpp>
@@ -184,5 +183,3 @@ private:
     class Impl;
     std::shared_ptr<Impl> pimpl;
 };
-
-#endif /* SIM_HPP_ */

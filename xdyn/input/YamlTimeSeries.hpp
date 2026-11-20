@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLTIMESERIES_HPP_
-#define YAMLTIMESERIES_HPP_
+#pragma once
 
 #include <map>
 #include <string>
@@ -19,5 +18,3 @@ struct YamlTimeSeries {
     std::vector<double> t;  //!< Time instants at which the commands change
     std::map<std::string, std::vector<double>> values;  //!< List of command values at each instant
 };
-
-#endif /* YAMLTIMESERIES_HPP_ */

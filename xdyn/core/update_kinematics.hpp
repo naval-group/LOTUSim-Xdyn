@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef UPDATE_KINEMATICS_HPP_
-#define UPDATE_KINEMATICS_HPP_
+#pragma once
 
 #include <vector>
 
@@ -16,5 +15,3 @@ struct YamlBody;
 struct YamlRotation;
 
 StateType get_initial_states(const YamlRotation& convention, const std::vector<YamlBody>& bodies);
-
-#endif /* UPDATE_KINEMATICS_HPP_ */

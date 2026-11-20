@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef VECTOR2STRINGTEST_HPP_
-#define VECTOR2STRINGTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     string2vectorTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* VECTOR2STRINGTEST_HPP_ */

@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef PAIRWISE_SUM_HPP_
-#define PAIRWISE_SUM_HPP_
+#pragma once
 
 #include <boost/iterator/counting_iterator.hpp>
 #include <cmath>
@@ -71,4 +70,3 @@ T pairwise(const std::vector<size_t>& idx, const std::vector<T>& points)
 }
 }  // namespace numeric
 }  // namespace ssc
-#endif /* PAIRWISE_SUM_HPP_ */

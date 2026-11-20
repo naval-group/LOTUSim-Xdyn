@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SIMPLEHEADINGKEEPINGCONTROLLER_HPP_
-#define SIMPLEHEADINGKEEPINGCONTROLLER_HPP_
+#pragma once
 
 #include "xdyn/core/ForceModel.hpp"
 
@@ -36,5 +35,3 @@ private:
     double omega0;
     YamlRotation rotation_convention;
 };
-
-#endif /* SIMPLEHEADINGKEEPINGCONTROLLER_HPP_ */

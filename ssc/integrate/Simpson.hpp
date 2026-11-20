@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef SIMPSON_HPP_
-#define SIMPSON_HPP_
+#pragma once
 
 #include <memory>
 
@@ -37,5 +36,3 @@ private:
 };
 }  // namespace integrate
 }  // namespace ssc
-
-#endif /* SIMPSON_HPP_ */

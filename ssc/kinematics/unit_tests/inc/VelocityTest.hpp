@@ -1,5 +1,4 @@
-#ifndef VELOCITYTEST_HPP_
-#define VELOCITYTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -9,5 +8,3 @@ protected:
     VelocityTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* VELOCITYTEST_HPP_ */

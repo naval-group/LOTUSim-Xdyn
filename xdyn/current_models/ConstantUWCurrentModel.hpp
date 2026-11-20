@@ -2,8 +2,7 @@
  * ConstantUWCurrentModel.hpp
  */
 
-#ifndef ENVIRONMENT_MODELS_INC_CONSTANTUWCURRENTMODEL_HPP_
-#define ENVIRONMENT_MODELS_INC_CONSTANTUWCURRENTMODEL_HPP_
+#pragma once
 
 #include <string>
 
@@ -27,5 +26,3 @@ private:
     double velocity;
     double orientation;
 };
-
-#endif /* ENVIRONMENT_MODELS_INC_CONSTANTUWCURRENTMODEL_HPP_ */

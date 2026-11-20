@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef WAVENUMBERFUNCTOR_HPP_
-#define WAVENUMBERFUNCTOR_HPP_
+#pragma once
 
 #include <tuple>
 
@@ -38,5 +37,3 @@ private:
     double omega2;
     double g{9.81};
 };
-
-#endif /* WAVENUMBERFUNCTOR_HPP_ */

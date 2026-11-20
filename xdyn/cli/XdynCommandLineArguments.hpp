@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef XDYNCOMMANDLINEARGUMENTS_HPP_
-#define XDYNCOMMANDLINEARGUMENTS_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -23,5 +22,3 @@ struct XdynCommandLineArguments {
     bool catch_exceptions{false};
     bool empty() const;
 };
-
-#endif /* XDYNCOMMANDLINEARGUMENTS_HPP_ */

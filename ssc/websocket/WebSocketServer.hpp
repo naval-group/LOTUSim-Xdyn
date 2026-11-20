@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef WEBSOCKETSERVER_HPP_
-#define WEBSOCKETSERVER_HPP_
+#pragma once
 
 #include <functional>
 
@@ -37,5 +36,3 @@ private:
 };
 }  // namespace websocket
 }  // namespace ssc
-
-#endif /* WEBSOCKETSERVER_HPP_ */

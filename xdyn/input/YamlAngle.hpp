@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLANGLE_HPP_
-#define YAMLANGLE_HPP_
+#pragma once
 
 struct YamlAngle {
     YamlAngle();
@@ -15,5 +14,3 @@ struct YamlAngle {
     double theta;
     double psi;
 };
-
-#endif /* YAMLANGLE_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef OBSERVER_HPP_
-#define OBSERVER_HPP_
+#pragma once
 
 #include <functional>
 #include <map>
@@ -134,5 +133,3 @@ protected:
 };
 
 using ObserverPtr = std::shared_ptr<Observer>;
-
-#endif /* OBSERVER_HPP_ */

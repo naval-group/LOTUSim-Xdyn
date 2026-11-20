@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef BODYWITHSURFACEFORCES_HPP_
-#define BODYWITHSURFACEFORCES_HPP_
+#pragma once
 
 #include "xdyn/core/Body.hpp"
 
@@ -33,5 +32,3 @@ public:
     void update_intersection_with_free_surface(const EnvironmentAndFrames& env, const double t)
         override;
 };
-
-#endif /* BODYWITHSURFACEFORCES_HPP_ */

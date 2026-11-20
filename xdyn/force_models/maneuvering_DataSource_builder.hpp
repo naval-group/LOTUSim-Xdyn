@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MANEUVERING_DATASOURCE_BUILDER_HPP_
-#define MANEUVERING_DATASOURCE_BUILDER_HPP_
+#pragma once
 
 #include <ssc/data_source.hpp>
 
@@ -18,5 +17,3 @@ void build_ds(
     const std::map<std::string, NodePtr>& nodes,
     const std::map<std::string, double>& commands = std::map<std::string, double>());
 }
-
-#endif /* MANEUVERING_DATASOURCE_BUILDER_HPP_ */

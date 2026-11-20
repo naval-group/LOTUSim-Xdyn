@@ -1,5 +1,4 @@
-#ifndef DEFAULTSURFACELEVATIONTEST_HPP_
-#define DEFAULTSURFACELEVATIONTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -10,5 +9,3 @@ protected:
     DefaultSurfaceElevationTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* DEFAULTSURFACELEVATIONTEST_HPP_ */

@@ -1,5 +1,4 @@
-#ifndef RAPIDJSONHPP
-#define RAPIDJSONHPP
+#pragma once
 
 #include <string>
 
@@ -17,5 +16,3 @@ double
 find_optional_double(const std::string& key, const rapidjson::Value& v, const double default_value);
 }  // namespace json
 }  // namespace ssc
-
-#endif

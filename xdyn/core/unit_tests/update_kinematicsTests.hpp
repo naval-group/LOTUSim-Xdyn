@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef UPDATE_KINEMATICSTESTS_HPP_
-#define UPDATE_KINEMATICSTESTS_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     update_kinematicsTests();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* UPDATE_KINEMATICSTESTS_HPP_ */

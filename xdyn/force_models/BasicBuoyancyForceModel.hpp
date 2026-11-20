@@ -4,8 +4,7 @@
  * Archimedes on a fixed displaced volume: no mesh, no partial immersion.
  */
 
-#ifndef BASICBUOYANCYFORCEMODEL_HPP_
-#define BASICBUOYANCYFORCEMODEL_HPP_
+#pragma once
 
 #include <ssc/kinematics.hpp>
 
@@ -37,5 +36,3 @@ private:
     const double rho;
     const double V;
 };
-
-#endif /* BASICBUOYANCYFORCEMODEL_HPP_ */

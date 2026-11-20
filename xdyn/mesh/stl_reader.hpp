@@ -1,5 +1,4 @@
-#ifndef STL_READER_HPP_
-#define STL_READER_HPP_
+#pragma once
 
 #include <istream>
 #include <ostream>
@@ -54,4 +53,3 @@ enum class StlType
 };
 StlType identify_stl(const std::string& input);
 std::ostream& operator<<(std::ostream& out, const StlType& race);
-#endif

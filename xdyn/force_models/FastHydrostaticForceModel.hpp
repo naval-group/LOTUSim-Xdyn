@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef FASTHYDROSTATICFORCEMODEL_HPP_
-#define FASTHYDROSTATICFORCEMODEL_HPP_
+#pragma once
 
 #include "xdyn/core/ImmersedSurfaceForceModel.hpp"
 
@@ -48,5 +47,3 @@ private:
         const EnvironmentAndFrames& env) const override;
     mutable Eigen::Vector3d centre_of_buoyancy;
 };
-
-#endif /* FASTHYDROSTATICFORCEMODEL_HPP_ */

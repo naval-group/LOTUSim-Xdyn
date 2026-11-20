@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef OBSERVERTESTS_HPP_
-#define OBSERVERTESTS_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     ObserverTests();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* OBSERVERTESTS_HPP_ */

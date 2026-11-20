@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MANEUVERINGFORCEMODELTEST_HPP_
-#define MANEUVERINGFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     ManeuveringForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* MANEUVERINGFORCEMODELTEST_HPP_ */

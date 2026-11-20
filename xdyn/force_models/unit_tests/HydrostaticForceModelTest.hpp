@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef HYDROSTATICFORCEMODELTEST_HPP_
-#define HYDROSTATICFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -21,5 +20,3 @@ protected:
     VectorOfVectorOfPoints get_points() const;
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* HYDROSTATICFORCEMODELTEST_HPP_ */

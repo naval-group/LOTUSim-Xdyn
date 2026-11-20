@@ -1,5 +1,4 @@
-#ifndef CSVYAMLHPP
-#define CSVYAMLHPP
+#pragma once
 
 #include <map>
 #include <string>
@@ -10,5 +9,3 @@ struct CSVYaml {
     char separator{};                             //!< Column separator (either ',' or ';')
     std::map<std::string, std::string> commands;  //!< Command name to column name mapping
 };
-
-#endif

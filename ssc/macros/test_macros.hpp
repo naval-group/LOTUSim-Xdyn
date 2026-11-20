@@ -5,8 +5,7 @@
  * Created on August 22, 2011, 3:44 PM
  */
 
-#ifndef TEST_MACROS_HPP
-#define TEST_MACROS_HPP
+#pragma once
 #include <iostream>
 
 #define QUOTE_ME(x) #x
@@ -17,5 +16,3 @@
 #define CERR(val)                                                                           \
     std::cerr << "in file " << __FILE__ << ":" << __LINE__ << " " << #val << " = " << (val) \
               << std::endl;
-
-#endif /* TEST_MACROS_HPP */

@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef LINEARINTERPOLATIONVARIABLESTEP_HPP_
-#define LINEARINTERPOLATIONVARIABLESTEP_HPP_
+#pragma once
 
 #include <memory>
 #include <vector>
@@ -41,5 +40,3 @@ private:
 };
 }  // namespace interpolation
 }  // namespace ssc
-
-#endif /* LINEARINTERPOLATIONVARIABLESTEP_HPP_ */

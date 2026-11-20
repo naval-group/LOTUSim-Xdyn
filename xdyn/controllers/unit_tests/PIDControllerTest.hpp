@@ -5,8 +5,7 @@
  *      Author: lincker
  */
 
-#ifndef PIDCONTROLLERTEST_HPP_
-#define PIDCONTROLLERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -23,5 +22,3 @@ protected:
         const std::string& setpoint_name,
         const std::string& command_name);
 };
-
-#endif /* PIDCONTROLLERTEST_HPP_ */

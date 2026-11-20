@@ -1,5 +1,4 @@
-#ifndef JSONEXCEPTIONHPP
-#define JSONEXCEPTIONHPP
+#pragma once
 
 #include "ssc/exception_handling/Exception.hpp"
 
@@ -18,5 +17,3 @@ public:
 };
 }  // namespace json
 }  // namespace ssc
-
-#endif

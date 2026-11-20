@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef INDEXFINDER_HPP_
-#define INDEXFINDER_HPP_
+#pragma once
 
 #include <vector>
 
@@ -64,5 +63,3 @@ public:
 };
 }  // namespace interpolation
 }  // namespace ssc
-
-#endif /* INDEXFINDER_HPP_ */

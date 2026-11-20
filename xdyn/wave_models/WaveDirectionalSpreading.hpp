@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef WAVEDIRECTIONALSPREADING_HPP_
-#define WAVEDIRECTIONALSPREADING_HPP_
+#pragma once
 
 #include <cstdlib>
 #include <vector>
@@ -80,5 +79,3 @@ public:
 protected:
     double psi0;  //!< Primary wave direction (NED, "coming from") in radians
 };
-
-#endif /* WAVEDIRECTIONALSPREADING_HPP_ */

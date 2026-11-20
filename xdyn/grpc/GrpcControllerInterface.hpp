@@ -1,5 +1,4 @@
-#ifndef GRPCCONTROLLERINTERFACEHPP
-#define GRPCCONTROLLERINTERFACEHPP
+#pragma once
 
 #include <map>
 #include <memory>
@@ -99,5 +98,3 @@ public:
 private:
     QuaternionGrpcController() = delete;
 };
-
-#endif

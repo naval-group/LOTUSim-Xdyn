@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GRPC_INC_TOGRPC_HPP_
-#define GRPC_INC_TOGRPC_HPP_
+#pragma once
 
 #include <grpcpp/grpcpp.h>
 
@@ -57,5 +56,3 @@ private:
     GRPCForceModel::Input input;
     ToGRPC();  // Disabled
 };
-
-#endif /* GRPC_INC_TOGRPC_HPP_ */

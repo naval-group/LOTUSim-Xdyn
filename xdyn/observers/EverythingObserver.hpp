@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef OBSERVERS_AND_API_INC_EVERYTHINGOBSERVER_HPP_
-#define OBSERVERS_AND_API_INC_EVERYTHINGOBSERVER_HPP_
+#pragma once
 
 #include "MapObserver.hpp"
 #include "xdyn/core/Res.hpp"
@@ -43,5 +42,3 @@ private:
         const bool before_solver_step);
     std::vector<Res> res;
 };
-
-#endif /* OBSERVERS_AND_API_INC_EVERYTHINGOBSERVER_HPP_ */

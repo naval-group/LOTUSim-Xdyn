@@ -1,6 +1,5 @@
 /* SLATEC's cosine and sine integrals, the reference values of the quadrature tests. */
-#ifndef SSC_INTEGRATE_SLATEC_H
-#define SSC_INTEGRATE_SLATEC_H
+#pragma once
 
 #ifdef __cplusplus
 extern "C" {
@@ -14,6 +13,4 @@ int initds_(double* os, int* nos, float* eta);
 
 #ifdef __cplusplus
 }
-#endif
-
 #endif

@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef STATESFILTER_HPP_
-#define STATESFILTER_HPP_
+#pragma once
 
 #include <memory>
 #include <string>
@@ -79,5 +78,3 @@ struct FilteredStates : AbstractStates<double> {
     YamlRotation rotation_convention;
     FilteredStates() = delete;
 };
-
-#endif

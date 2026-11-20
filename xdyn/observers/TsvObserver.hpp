@@ -1,5 +1,4 @@
-#ifndef TSVOBSERVER_HPP_
-#define TSVOBSERVER_HPP_
+#pragma once
 
 #include <ostream>
 
@@ -25,5 +24,3 @@ private:
     std::function<void()> get_serializer(const double val, const DataAddressing& address) override;
     std::function<void()> get_initializer(const double val, const DataAddressing& address) override;
 };
-
-#endif /* TSVOBSERVER_HPP_ */

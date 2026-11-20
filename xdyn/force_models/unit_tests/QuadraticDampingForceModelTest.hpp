@@ -5,8 +5,7 @@
  *      Author: jacquenot
  */
 
-#ifndef QUADRATICDAMPINGFORCEMODELTEST_HPP_
-#define QUADRATICDAMPINGFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     QuadraticDampingForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* QUADRATICDAMPINGFORCEMODELTEST_HPP_ */

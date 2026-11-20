@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SUMOFWAVESPECTRALDENSITIES_HPP_
-#define SUMOFWAVESPECTRALDENSITIES_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/macros.hpp>
@@ -57,5 +56,3 @@ public:
 private:
     std::vector<WaveSpectralDensityPtr> terms;
 };
-
-#endif /* SUMOFWAVESPECTRALDENSITIES_HPP_ */

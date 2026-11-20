@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAML2EIGEN_HPP_
-#define YAML2EIGEN_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <ssc/kinematics.hpp>
@@ -43,5 +42,3 @@ ssc::kinematics::Transform make_transform(
 
 void convert_matrix_from_aquaplus_to_xdyn_frame(Eigen::Matrix<double, 6, 6>& matrix);
 Eigen::Matrix<double, 6, 6> make_matrix6x6(const YamlDynamics6x6Matrix& M);
-
-#endif /* YAML2EIGEN_HPP_ */

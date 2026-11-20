@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef TESTMODULES_HPP_
-#define TESTMODULES_HPP_
+#pragma once
 
 #include "ssc/data_source/DataSource.hpp"
 #include "ssc/data_source/DataSourceModule.hpp"
@@ -52,5 +51,3 @@ void ModuleD::update() const
     ds->get<size_t>("B");
     ds->set<double>("B", 1);
 }
-
-#endif /* TESTMODULES_HPP_ */

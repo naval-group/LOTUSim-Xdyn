@@ -2,8 +2,7 @@
  * DefaultUWCurrentModel.hpp
  */
 
-#ifndef ENVIRONMENT_MODELS_INC_DEFAULTUWCURRENTMODEL_HPP_
-#define ENVIRONMENT_MODELS_INC_DEFAULTUWCURRENTMODEL_HPP_
+#pragma once
 
 #include <string>
 
@@ -23,5 +22,3 @@ public:
     static std::string model_name();
     static int parse(const std::string&);
 };
-
-#endif /* ENVIRONMENT_MODELS_INC_DEFAULTUWCURRENTMODEL_HPP_ */

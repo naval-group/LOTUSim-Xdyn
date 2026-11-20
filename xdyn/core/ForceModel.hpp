@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef FORCEMODEL_HPP_
-#define FORCEMODEL_HPP_
+#pragma once
 
 #include <map>
 #include <ssc/kinematics.hpp>
@@ -136,5 +135,3 @@ private:
     ssc::kinematics::Wrench latest_force_in_body_frame;
     Memoization memo;
 };
-
-#endif /* FORCEMODEL_HPP_ */

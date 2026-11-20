@@ -1,5 +1,4 @@
-#ifndef YAMLSPECTRAINPUT_HPP_
-#define YAMLSPECTRAINPUT_HPP_
+#pragma once
 
 struct YamlAiry {
     int seed{0};  // Random generator seed (to generate the random phases)
@@ -18,5 +17,3 @@ struct YamlPiersonMoskowitzSpectralDensity {
     double Hs{0};  //!< Significant wave height (in meters)
     double Tp{0};  //!< Mean wave period (in seconds));
 };
-
-#endif /* YAMLSPECTRAINPUT_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: mcharlou2016
  */
 
-#ifndef ENVIRONMENT_MODELS_INC_UNIFORMWINDVELOCITYPROFILE_HPP_
-#define ENVIRONMENT_MODELS_INC_UNIFORMWINDVELOCITYPROFILE_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <string>
@@ -21,5 +20,3 @@ public:
     static std::string model_name();
     static Input parse(const std::string& yaml_input);
 };
-
-#endif /* ENVIRONMENT_MODELS_INC_UNIFORMWINDVELOCITYPROFILE_HPP_ */

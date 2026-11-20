@@ -1,5 +1,4 @@
-#ifndef FORCE_MODELS_INC_FLETTNERROTORFORCEMODEL_HPP_
-#define FORCE_MODELS_INC_FLETTNERROTORFORCEMODEL_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <map>
@@ -58,5 +57,3 @@ private:
     // Needs to be a pointer to be saved during get_force, which is const
     const std::unique_ptr<double> spin_ratio;
 };
-
-#endif /* FORCE_MODELS_INC_FLETTNERROTORFORCEMODEL_HPP_ */

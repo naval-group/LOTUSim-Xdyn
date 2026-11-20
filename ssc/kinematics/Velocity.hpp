@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef VELOCITY_HPP_
-#define VELOCITY_HPP_
+#pragma once
 
 #include "ssc/kinematics/Point.hpp"
 
@@ -91,5 +90,3 @@ private:
 void swap(Velocity& a, Velocity& b) noexcept;  // provide non-member for ADL
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif  // VELOCITY_HPP_

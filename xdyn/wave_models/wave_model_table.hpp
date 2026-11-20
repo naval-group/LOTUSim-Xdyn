@@ -2,8 +2,7 @@
  * wave_model_table.hpp
  */
 
-#ifndef WAVE_MODEL_TABLE_HPP_
-#define WAVE_MODEL_TABLE_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -16,5 +15,3 @@ using SurfaceElevationFactory = SurfaceElevationPtr (*)(const std::string& yaml)
 SurfaceElevationFactory find_surface_elevation(const std::string& name);
 
 std::vector<std::string> surface_elevation_names();
-
-#endif /* WAVE_MODEL_TABLE_HPP_ */

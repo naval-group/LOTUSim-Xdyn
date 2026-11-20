@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef GENERIC_PIMPL_IMPLEMENTATION_HPP_
-#define GENERIC_PIMPL_IMPLEMENTATION_HPP_
+#pragma once
 
 #include <utility>
 
@@ -35,5 +34,3 @@ T& Pimpl<T>::operator*()
 {
     return *m.get();
 }
-
-#endif /* GENERIC_PIMPL_IMPLEMENTATION_HPP_ */

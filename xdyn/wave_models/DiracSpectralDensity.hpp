@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DIRACSPECTRALDENSITY_HPP_
-#define DIRACSPECTRALDENSITY_HPP_
+#pragma once
 
 #include "xdyn/wave_models/WaveSpectralDensity.hpp"
 
@@ -61,5 +60,3 @@ private:
     double omega0;
     double Hs;
 };
-
-#endif /* DIRACSPECTRALDENSITY_HPP_ */

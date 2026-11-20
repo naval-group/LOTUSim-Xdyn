@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef FILON_HPP_
-#define FILON_HPP_
+#pragma once
 
 #include "ssc/integrate/QuadPack.hpp"
 
@@ -25,5 +24,3 @@ private:
 };
 }  // namespace integrate
 }  // namespace ssc
-
-#endif /* FILON_HPP_ */

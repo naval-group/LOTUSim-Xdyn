@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SOLVER_DISCRETESYSTEM_HPP_
-#define SOLVER_DISCRETESYSTEM_HPP_
+#pragma once
 
 #include <vector>
 
@@ -91,5 +90,3 @@ private:
 };
 }  // namespace solver
 }  // namespace ssc
-
-#endif /* SOLVER_DISCRETESYSTEM_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLSIMULATORINPUT_HPP_
-#define YAMLSIMULATORINPUT_HPP_
+#pragma once
 
 #include "YamlBody.hpp"
 #include "YamlController.hpp"
@@ -24,5 +23,3 @@ struct YamlSimulatorInput {
     std::vector<YamlController> controllers;
     std::vector<YamlTimeSeries> commands;
 };
-
-#endif /* YAMLSIMULATORINPUT_HPP_ */

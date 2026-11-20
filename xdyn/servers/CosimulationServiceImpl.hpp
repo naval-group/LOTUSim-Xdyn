@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef EXECUTABLES_INC_XDYNFORCSGRPC_HPP_
-#define EXECUTABLES_INC_XDYNFORCSGRPC_HPP_
+#pragma once
 
 #include <grpcpp/grpcpp.h>
 
@@ -66,5 +65,3 @@ private:
     XdynForCS simserver;
     ErrorReporter& error_outputter;
 };
-
-#endif /* EXECUTABLES_INC_XDYNFORCSGRPC_HPP_ */

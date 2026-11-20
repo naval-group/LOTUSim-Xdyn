@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef ALMOST_EQUAL_HPP_
-#define ALMOST_EQUAL_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -30,5 +29,3 @@ template <>
 bool almost_equal(const std::string& t1, const std::string& t2, const double eps);
 template <>
 bool almost_equal(const std::vector<double>& t1, const std::vector<double>& t2, const double eps);
-
-#endif /* ALMOST_EQUAL_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SURFACELEVATIONINTERFACE_HPP_
-#define SURFACELEVATIONINTERFACE_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/kinematics.hpp>
@@ -247,5 +246,3 @@ private:
 };
 
 using SurfaceElevationPtr = std::shared_ptr<SurfaceElevationInterface>;
-
-#endif /* SURFACELEVATIONINTERFACE_HPP_ */

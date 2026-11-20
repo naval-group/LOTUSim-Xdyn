@@ -2,8 +2,7 @@
  * build_controllers.hpp
  */
 
-#ifndef BUILD_CONTROLLERS_HPP_
-#define BUILD_CONTROLLERS_HPP_
+#pragma once
 
 #include <memory>
 #include <vector>
@@ -35,5 +34,3 @@ std::vector<std::shared_ptr<ssc::solver::DiscreteSystem>> get_initialized_contro
     const std::vector<YamlTimeSeries>& yaml_commands,
     ssc::solver::Scheduler& scheduler,
     Sim& sys);
-
-#endif /* BUILD_CONTROLLERS_HPP_ */

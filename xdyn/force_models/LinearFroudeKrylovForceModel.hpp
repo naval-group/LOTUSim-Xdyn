@@ -3,8 +3,7 @@
  *
  */
 
-#ifndef LINEARFROUDEKRYLOVFORCEMODEL_HPP_
-#define LINEARFROUDEKRYLOVFORCEMODEL_HPP_
+#pragma once
 
 #include "AbstractRaoForceModel.hpp"
 
@@ -37,5 +36,3 @@ public:
 private:
     LinearFroudeKrylovForceModel();
 };
-
-#endif /* LINEARFROUDEKRYLOVFORCEMODEL_HPP_ */

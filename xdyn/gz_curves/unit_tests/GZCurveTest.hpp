@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GZCURVETEST_HPP_
-#define GZCURVETEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -19,5 +18,3 @@ protected:
     ssc::random_data_generator::DataGenerator a;
     Sim& sim;
 };
-
-#endif /* GZCURVETEST_HPP_ */

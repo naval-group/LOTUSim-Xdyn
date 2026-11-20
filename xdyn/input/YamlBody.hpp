@@ -7,16 +7,15 @@
 /** \addtogroup Body
  *  \brief Input data for body initialization
  @{ */
-#ifndef YAMLBODY_HPP_
-    #define YAMLBODY_HPP_
+#pragma once
 
-    #include <string>
-    #include <vector>
+#include <string>
+#include <vector>
 
-    #include "xdyn/input/YamlDynamics.hpp"
-    #include "xdyn/input/YamlModel.hpp"
-    #include "xdyn/input/YamlPosition.hpp"
-    #include "xdyn/input/YamlSpeed.hpp"
+#include "xdyn/input/YamlDynamics.hpp"
+#include "xdyn/input/YamlModel.hpp"
+#include "xdyn/input/YamlPosition.hpp"
+#include "xdyn/input/YamlSpeed.hpp"
 
 enum class InterpolationType
 {
@@ -107,7 +106,5 @@ struct YamlBody {
     YamlBlockedDOF blocked_dof;
     YamlFilteredStates filtered_states;
 };
-
-#endif /* YAMLBODY_HPP_ */
 
 /** @} */

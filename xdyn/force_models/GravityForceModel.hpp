@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GRAVITYFORCEMODEL_HPP_
-#define GRAVITYFORCEMODEL_HPP_
+#pragma once
 
 #include <ssc/kinematics.hpp>
 
@@ -32,5 +31,3 @@ private:
     double g;
     ssc::kinematics::KinematicsPtr k;
 };
-
-#endif /* GRAVITYFORCEMODEL_HPP_ */

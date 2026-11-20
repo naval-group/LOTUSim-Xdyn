@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLMODEL_HPP_
-#define YAMLMODEL_HPP_
+#pragma once
 
 #include <string>
 
@@ -27,5 +26,3 @@ struct YamlModel {
     /// help diagnosis
     size_t index_of_first_line_in_global_yaml;
 };
-
-#endif /* YAMLMODEL_HPP_ */

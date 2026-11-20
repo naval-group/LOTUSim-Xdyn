@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MESH_MANIPULATIONS_HPP_
-#define MESH_MANIPULATIONS_HPP_
+#pragma once
 
 #include "MeshIntersector.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
@@ -222,5 +221,3 @@ Eigen::Matrix3d get_inertia_of_polygon_wrt(
     const Eigen::Matrix3d R20,        //!< coordinates of inertia frame vectors versus mesh frame
     const Matrix3x& all_nodes         //!< the nodes of the mesh
 );
-
-#endif /* MESH_MANIPULATIONS_HPP_ */

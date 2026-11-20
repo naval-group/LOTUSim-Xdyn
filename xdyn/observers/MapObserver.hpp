@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MAPOBSERVER_HPP_
-#define MAPOBSERVER_HPP_
+#pragma once
 
 #include "xdyn/core/Observer.hpp"
 
@@ -28,5 +27,3 @@ private:
     void flush_after_write() override;
     void flush_value_during_write() override;
 };
-
-#endif /* MAPOBSERVER_HPP_ */

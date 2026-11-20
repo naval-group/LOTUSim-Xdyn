@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef TRAPEZOIDALINTEGRATION_HPP_
-#define TRAPEZOIDALINTEGRATION_HPP_
+#pragma once
 
 #include <memory>
 
@@ -40,5 +39,3 @@ private:
 };
 }  // namespace integrate
 }  // namespace ssc
-
-#endif /* TRAPEZOIDALINTEGRATION_HPP_ */

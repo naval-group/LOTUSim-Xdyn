@@ -5,8 +5,7 @@
  *      Author: lincker
  */
 
-#ifndef YAMLCONTROLLER_HPP_
-#define YAMLCONTROLLER_HPP_
+#pragma once
 
 #include <string>
 
@@ -22,5 +21,3 @@ struct YamlController {
     /// All other fields that are spectific to the controller type
     std::string rest_of_the_yaml;
 };
-
-#endif /* YAMLCONTROLLER_HPP_ */

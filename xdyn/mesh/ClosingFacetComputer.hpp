@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef CLOSINGFACETCOMPUTER_HPP_
-#define CLOSINGFACETCOMPUTER_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <cstdlib>  // size_t
@@ -122,5 +121,3 @@ private:
     bool keep_lowest_angle(const double x0, const double y0, const bool reverse) const;
     bool direct_orientation(const Contour& contour) const;
 };
-
-#endif /* CLOSINGFACETCOMPUTER_HPP_ */

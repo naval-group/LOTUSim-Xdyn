@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DAMPINGMATRIXINTERPOLATORTEST_HPP_
-#define DAMPINGMATRIXINTERPOLATORTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     RadiationDampingBuilderTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* DAMPINGMATRIXINTERPOLATORTEST_HPP_ */

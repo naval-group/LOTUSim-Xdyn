@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef INTERPOLATOR_HPP_
-#define INTERPOLATOR_HPP_
+#pragma once
 
 #include <cstddef>  // For size_t
 
@@ -34,5 +33,3 @@ protected:
 };
 }  // namespace interpolation
 }  // namespace ssc
-
-#endif /* INTERPOLATOR_HPP_ */

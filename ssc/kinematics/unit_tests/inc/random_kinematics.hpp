@@ -1,5 +1,4 @@
-#ifndef RANDOMKINEMATICS_HPP_
-#define RANDOMKINEMATICS_HPP_
+#pragma once
 
 #include "ssc/kinematics/Point.hpp"
 #include "ssc/kinematics/PointMatrix.hpp"
@@ -24,5 +23,3 @@ ssc::kinematics::Transform random_transform(
     const ssc::random_data_generator::DataGenerator& a,
     const std::string& from_frame,
     const std::string& to_frame);
-
-#endif /* RANDOMKINEMATICS_HPP_ */

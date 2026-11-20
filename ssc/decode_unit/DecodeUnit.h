@@ -54,8 +54,7 @@
 // A good start would be to compare outputs with UNIX or CYGWIN /bin/units
 //
 
-#ifndef DECODEUNIT_H_
-#define DECODEUNIT_H_
+#pragma once
 
 #include <istream>
 #include <map>
@@ -230,5 +229,3 @@ double decodeUnit(const std::string& unit, std::map<std::string, double>& known_
 
 }  // namespace decode_unit
 }  // namespace ssc
-
-#endif  // DECODEUNIT_H_

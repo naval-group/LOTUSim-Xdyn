@@ -5,8 +5,7 @@
  * middle, and a seabed-influenced layer at the bottom.
  */
 
-#ifndef ENVIRONMENT_MODELS_INC_EKMANUWCURRENTMODEL_HPP_
-#define ENVIRONMENT_MODELS_INC_EKMANUWCURRENTMODEL_HPP_
+#pragma once
 
 #include <string>
 
@@ -51,5 +50,3 @@ private:
     Eigen::Vector3d
     get_bottom_layer_current(const Eigen::Vector3d&, const Eigen::Vector3d&, const double) const;
 };
-
-#endif /* ENVIRONMENT_MODELS_INC_EKMANUWCURRENTMODEL_HPP_ */

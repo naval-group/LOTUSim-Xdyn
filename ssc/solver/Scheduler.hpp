@@ -5,8 +5,7 @@
  *      Author: cec
  */
 
-#ifndef SCHEDULER_HPP_
-#define SCHEDULER_HPP_
+#pragma once
 
 #include <cmath>
 #include <functional>
@@ -133,5 +132,3 @@ private:
 };
 }  // namespace solver
 }  // namespace ssc
-
-#endif /* SCHEDULER_HPP_ */

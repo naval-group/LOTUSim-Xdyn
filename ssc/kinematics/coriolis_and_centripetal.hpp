@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef CORIOLIS_AND_CENTRIPETAL_HPP_
-#define CORIOLIS_AND_CENTRIPETAL_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 
@@ -49,5 +48,3 @@ Wrench coriolis_and_centripetal(
 );
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif /* CORIOLIS_AND_CENTRIPETAL_HPP_ */

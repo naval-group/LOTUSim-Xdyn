@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DISCRETIZE_HPP_
-#define DISCRETIZE_HPP_
+#pragma once
 
 #include "xdyn/input/YamlRadiationDamping.hpp"
 #include "xdyn/wave_models/DiscreteDirectionalWaveSpectrum.hpp"
@@ -178,5 +177,3 @@ double dynamic_pressure_factor_sh(
     const Stretching&
         stretching  //!< Dilate z-axis to properly compute orbital velocities (delta-stretching)
 );
-
-#endif /* DISCRETIZE_HPP_ */

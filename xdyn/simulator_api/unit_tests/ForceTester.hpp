@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef FORCETESTER_HPP_
-#define FORCETESTER_HPP_
+#pragma once
 
 #include "xdyn/core/Sim.hpp"
 
@@ -105,5 +104,3 @@ private:
     EnvironmentAndFrames env;
     double current_instant;
 };
-
-#endif /* FORCETESTER_HPP_ */

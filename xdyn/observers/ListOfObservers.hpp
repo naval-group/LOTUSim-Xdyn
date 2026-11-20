@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef LISTOFOBSERVERS_HPP_
-#define LISTOFOBSERVERS_HPP_
+#pragma once
 
 #include "xdyn/core/Observer.hpp"
 
@@ -66,5 +65,3 @@ public:
 private:
     std::vector<ObserverPtr> observers;
 };
-
-#endif /* LISTOFOBSERVERS_HPP_ */

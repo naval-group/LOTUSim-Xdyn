@@ -1,5 +1,4 @@
-#ifndef EXECUTABLES_INC_JSONWEBSOCKETSERVER_HPP_
-#define EXECUTABLES_INC_JSONWEBSOCKETSERVER_HPP_
+#pragma once
 
 #include <chrono>
 #include <iostream>
@@ -104,5 +103,3 @@ private:
 
     JSONHandler handler;
 };
-
-#endif /* EXECUTABLES_INC_JSONWEBSOCKETSERVER_HPP_ */

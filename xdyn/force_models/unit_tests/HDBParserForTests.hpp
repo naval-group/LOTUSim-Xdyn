@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef HDBPARSERFORTESTS_HPP_
-#define HDBPARSERFORTESTS_HPP_
+#pragma once
 
 #include "xdyn/hydro_db/HDBParser.hpp"
 
@@ -29,5 +28,3 @@ private:
     std::vector<double> Br;
     bool only_diagonal_terms;
 };
-
-#endif /* HDBPARSERFORTESTS_HPP_ */

@@ -1,5 +1,4 @@
-#ifndef H5_VERSION_H
-#define H5_VERSION_H
+#pragma once
 
 #include "hdf5.h"
 
@@ -13,6 +12,4 @@ int h5_writeFileDescriptionGivenAFileId(hid_t file);
 
 #ifdef __cplusplus
 }
-#endif
-
 #endif

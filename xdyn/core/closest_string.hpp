@@ -2,8 +2,7 @@
  * closest_string.hpp
  */
 
-#ifndef CLOSEST_STRING_HPP_
-#define CLOSEST_STRING_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -12,5 +11,3 @@
 std::string closest_string(
     const std::string& string_to_match,
     const std::vector<std::string>& strings_to_test);
-
-#endif /* CLOSEST_STRING_HPP_ */

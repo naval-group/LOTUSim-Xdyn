@@ -1,5 +1,4 @@
-#ifndef TRANSFORMTEST_HPP_
-#define TRANSFORMTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -10,5 +9,3 @@ protected:
 
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* TRANSFORMTEST_HPP_ */

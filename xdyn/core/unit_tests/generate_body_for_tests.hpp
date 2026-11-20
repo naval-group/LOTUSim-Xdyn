@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SIMULATOR_TEST_HPP_
-#define SIMULATOR_TEST_HPP_
+#pragma once
 
 #include <string>
 
@@ -15,5 +14,3 @@
 
 BodyPtr get_body(const std::string& names);
 BodyPtr get_body(const std::string& name, const VectorOfVectorOfPoints& points);
-
-#endif

@@ -1,5 +1,4 @@
-#ifndef DATAGENERATOR_HPP_
-#define DATAGENERATOR_HPP_
+#pragma once
 
 constexpr int GET_A_MIN_STRING_LENGTH = 3;
 constexpr int GET_A_MAX_STRING_LENGTH = 17;
@@ -350,5 +349,3 @@ private:
 };
 }  // namespace random_data_generator
 }  // namespace ssc
-
-#endif

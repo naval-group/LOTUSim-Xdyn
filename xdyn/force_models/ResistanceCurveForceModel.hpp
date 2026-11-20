@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef RESISTANCECURVEFORCEMODEL_HPP_
-#define RESISTANCECURVEFORCEMODEL_HPP_
+#pragma once
 
 #include <ssc/macros.hpp>
 
@@ -49,5 +48,3 @@ private:
     class Impl;
     std::unique_ptr<Impl> pimpl;
 };
-
-#endif /* RESISTANCECURVEFORCEMODEL_HPP_ */

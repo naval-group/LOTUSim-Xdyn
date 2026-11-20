@@ -5,8 +5,7 @@
  *      Author: cec
  */
 
-#ifndef ODEMOCKS_HPP_
-#define ODEMOCKS_HPP_
+#pragma once
 
 #include <boost/numeric/odeint/stepper/controlled_step_result.hpp>
 #include <functional>
@@ -260,5 +259,3 @@ private:
     ControlledStepperWithMock();
     ODEMocks& mock;
 };
-
-#endif /* ODEMOCKS_HPP_ */

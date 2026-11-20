@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef HISTORY_HPP_
-#define HISTORY_HPP_
+#pragma once
 
 #include <cstdlib>  //size_t
 #include <sstream>
@@ -108,5 +107,3 @@ public:
 };
 
 std::ostream& operator<<(std::ostream& os, const History& h);
-
-#endif /* HISTORY_HPP_ */

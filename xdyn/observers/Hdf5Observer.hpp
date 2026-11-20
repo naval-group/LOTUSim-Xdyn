@@ -1,5 +1,4 @@
-#ifndef HDF5OBSERVER_HPP_
-#define HDF5OBSERVER_HPP_
+#pragma once
 
 #include "H5Cpp.h"
 #include "Hdf5WaveObserver.hpp"
@@ -50,5 +49,3 @@ private:
     std::map<std::string, H5::DataSpace> name2dataspace;
     Hdf5WaveObserverPtr wave_serializer;
 };
-
-#endif

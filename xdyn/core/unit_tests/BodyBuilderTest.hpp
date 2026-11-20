@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef BODYBUILDERTEST_HPP_
-#define BODYBUILDERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -23,5 +22,3 @@ protected:
     ssc::random_data_generator::DataGenerator a;
     const BodyPtr& body;
 };
-
-#endif /* BODYBUILDERTEST_HPP_ */

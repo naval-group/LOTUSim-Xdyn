@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef KAHAN_SUM_HPP_
-#define KAHAN_SUM_HPP_
+#pragma once
 
 #include <boost/iterator/counting_iterator.hpp>
 #include <iterator>  // std::distance
@@ -71,4 +70,3 @@ T kahan(const std::vector<size_t>& idx, const std::vector<T>& points)
 }
 }  // namespace numeric
 }  // namespace ssc
-#endif /* KAHAN_SUM_HPP_ */

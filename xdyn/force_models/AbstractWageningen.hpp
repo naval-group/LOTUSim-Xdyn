@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef ABSTRACTWAGENINGEN_HPP_
-#define ABSTRACTWAGENINGEN_HPP_
+#pragma once
 
 #include "xdyn/core/ForceModel.hpp"
 
@@ -73,4 +72,3 @@ private:
     double D4;
     double D5;
 };
-#endif /* ABSTRACTWAGENINGEN_HPP_ */

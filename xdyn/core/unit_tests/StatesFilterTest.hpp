@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef STATESFILTERTEST_HPP_
-#define STATESFILTERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     StatesFilterTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* STATESFILTERTEST_HPP_ */

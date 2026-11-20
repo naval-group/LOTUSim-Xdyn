@@ -2,8 +2,7 @@
  * SeabedTest.hpp
  */
 
-#ifndef SEABEDTEST_HPP_
-#define SEABEDTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -15,5 +14,3 @@ protected:
     SeabedTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* SEABEDTEST_HPP_ */

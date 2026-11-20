@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef CUMULATE_HPP_
-#define CUMULATE_HPP_
+#pragma once
 
 #include "ssc/pimpl_idiom/generic_pimpl.hpp"
 
@@ -38,5 +37,3 @@ private:
 };
 }  // namespace integrate
 }  // namespace ssc
-
-#endif /* CUMULATE_HPP_ */

@@ -1,5 +1,4 @@
-#ifndef GEOMETRICTYPES3D_HPP_
-#define GEOMETRICTYPES3D_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <array>
@@ -41,5 +40,3 @@ struct Facet {
 };
 
 using VectorOfFacet = std::vector<Facet>;
-
-#endif

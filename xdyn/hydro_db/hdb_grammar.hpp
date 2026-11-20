@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef HDB_GRAMMAR_HPP_
-#define HDB_GRAMMAR_HPP_
+#pragma once
 
 #include "boost_spirit_hdb_adapters.hpp"
 
@@ -59,5 +58,3 @@ struct hdb_grammar : qi::grammar<Iterator, hdb::Ast(), SpaceType> {
 
 using grammar = hdb_grammar<std::string::const_iterator>;
 }  // namespace hdb
-
-#endif /* HDB_GRAMMAR_HPP_ */

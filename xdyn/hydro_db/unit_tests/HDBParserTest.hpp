@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef HDBPARSERTEST_HPP_
-#define HDBPARSERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     HDBParserTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* HDBPARSERTEST_HPP_ */

@@ -1,5 +1,4 @@
-#ifndef CORE_INC_WRENCH_HPP_
-#define CORE_INC_WRENCH_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <ssc/kinematics.hpp>
@@ -112,5 +111,3 @@ private:
 Wrench operator+(const Wrench& lhs, const Wrench& rhs);
 
 std::ostream& operator<<(std::ostream& os, const Wrench& w);
-
-#endif /* CORE_INC_WRENCH_HPP_ */

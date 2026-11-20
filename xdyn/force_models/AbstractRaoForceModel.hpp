@@ -3,8 +3,7 @@
  *
  */
 
-#ifndef ABSTRACTRAOFORCEMODEL_HPP_
-#define ABSTRACTRAOFORCEMODEL_HPP_
+#pragma once
 
 #include <ssc/macros.hpp>
 
@@ -41,5 +40,3 @@ private:
     AbstractRaoForceModel();
     std::shared_ptr<PhaseModuleRAOEvaluator> pimpl;
 };
-
-#endif /* ABSTRACTRAOFORCEMODEL_HPP_ */

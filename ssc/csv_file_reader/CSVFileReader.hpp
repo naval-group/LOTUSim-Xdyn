@@ -1,5 +1,4 @@
-#ifndef CSVFILEREADER_HPP_
-#define CSVFILEREADER_HPP_
+#pragma once
 
 #include <map>
 #include <string>
@@ -49,5 +48,3 @@ private:
 };
 }  // namespace csv_file_reader
 }  // namespace ssc
-
-#endif

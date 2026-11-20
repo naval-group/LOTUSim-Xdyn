@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef PARAMETER_HPP_
-#define PARAMETER_HPP_
+#pragma once
 
 #include <string>
 
@@ -23,5 +22,3 @@ class Parameter {
 public:
     std::string module_name;
 };
-
-#endif /* PARAMETER_HPP_ */

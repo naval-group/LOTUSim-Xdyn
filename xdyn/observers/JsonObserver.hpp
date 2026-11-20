@@ -1,5 +1,4 @@
-#ifndef JSONOBSERVER_HPP_
-#define JSONOBSERVER_HPP_
+#pragma once
 
 #include <ostream>
 #include <string>
@@ -19,5 +18,3 @@ private:
     bool output_to_file;
     std::ostream& os;
 };
-
-#endif

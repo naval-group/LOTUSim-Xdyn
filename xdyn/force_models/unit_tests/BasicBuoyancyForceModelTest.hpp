@@ -2,8 +2,7 @@
  * BasicBuoyancyForceModelTest.hpp
  */
 
-#ifndef BASICBUOYANCYFORCEMODELTEST_HPP_
-#define BASICBUOYANCYFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -14,5 +13,3 @@ protected:
     BasicBuoyancyForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* BASICBUOYANCYFORCEMODELTEST_HPP_ */

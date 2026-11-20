@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef EXECUTABLES_INC_MODELEXCHANGESERVICEIMPL_HPP_
-#define EXECUTABLES_INC_MODELEXCHANGESERVICEIMPL_HPP_
+#pragma once
 
 #include <grpcpp/grpcpp.h>
 
@@ -67,5 +66,3 @@ private:
     XdynForME simserver;
     ErrorReporter& error_outputter;
 };
-
-#endif /* EXECUTABLES_INC_MODELEXCHANGESERVICEIMPL_HPP_ */

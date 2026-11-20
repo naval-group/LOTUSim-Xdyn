@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef LINEARHYDROSTATICFORCEMODEL_HPP_
-#define LINEARHYDROSTATICFORCEMODEL_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <map>
@@ -46,5 +45,3 @@ private:
     double theta_eq;
     double phi_eq;
 };
-
-#endif /* LINEARHYDROSTATICFORCEMODEL_HPP_ */

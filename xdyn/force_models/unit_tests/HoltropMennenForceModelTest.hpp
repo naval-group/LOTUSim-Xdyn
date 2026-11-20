@@ -1,5 +1,4 @@
-#ifndef FORCE_MODELS_UNIT_TESTS_INC_HOLTROPMENNENFORCEMODELTEST_HPP_
-#define FORCE_MODELS_UNIT_TESTS_INC_HOLTROPMENNENFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -12,5 +11,3 @@ protected:
     ssc::random_data_generator::DataGenerator a;
     EnvironmentAndFrames env;
 };
-
-#endif /* FORCE_MODELS_UNIT_TESTS_INC_HOLTROPMENNENFORCEMODELTEST_HPP_ */

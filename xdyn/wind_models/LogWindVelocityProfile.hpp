@@ -5,8 +5,7 @@
  *      Author: mcharlou2016
  */
 
-#ifndef ENVIRONMENT_MODELS_INC_LOGWINDVELOCITYPROFILE_HPP_
-#define ENVIRONMENT_MODELS_INC_LOGWINDVELOCITYPROFILE_HPP_
+#pragma once
 
 #include "WindMeanVelocityProfile.hpp"
 
@@ -27,5 +26,3 @@ private:
     double z0;
     double z_ref;
 };
-
-#endif /* ENVIRONMENT_MODELS_INC_LOGWINDVELOCITYPROFILE_HPP_ */

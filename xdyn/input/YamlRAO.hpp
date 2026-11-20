@@ -3,8 +3,7 @@
  *
  */
 
-#ifndef YAMLRAO_HPP_
-#define YAMLRAO_HPP_
+#pragma once
 
 #include <optional>
 #include <string>
@@ -32,5 +31,3 @@ struct YamlRAO {
     std::optional<bool> use_encounter_period;
     TypeOfRao type_of_rao{TypeOfRao::DIFFRACTION_RAO};
 };
-
-#endif /* YAMLRAO_HPP_ */

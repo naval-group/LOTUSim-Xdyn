@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef BURCHERTEST_HPP_
-#define BURCHERTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     BurcherTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* BURCHERTEST_HPP_ */

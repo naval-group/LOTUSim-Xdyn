@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef VARIABLESTEPINTERPOLATION_HPP_
-#define VARIABLESTEPINTERPOLATION_HPP_
+#pragma once
 
 #include <memory>
 #include <vector>
@@ -50,5 +49,3 @@ protected:
 };
 }  // namespace interpolation
 }  // namespace ssc
-
-#endif /* VARIABLESTEPINTERPOLATION_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SURFACEFORCEMODEL_HPP_
-#define SURFACEFORCEMODEL_HPP_
+#pragma once
 
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/ForceModel.hpp"
@@ -98,5 +97,3 @@ private:
 protected:
     std::shared_ptr<ZGCalculator> zg_calculator;
 };
-
-#endif /* SURFACEFORCEMODEL_HPP_ */

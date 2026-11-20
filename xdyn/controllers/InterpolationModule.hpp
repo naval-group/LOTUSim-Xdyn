@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef INTERPOLATIONMODULE_HPP_
-#define INTERPOLATIONMODULE_HPP_
+#pragma once
 
 #include <ssc/data_source.hpp>
 #include <ssc/interpolation.hpp>
@@ -34,5 +33,3 @@ private:
     std::string yname;
     std::shared_ptr<ssc::interpolation::LinearInterpolationVariableStep> I;
 };
-
-#endif /* INTERPOLATIONMODULE_HPP_ */

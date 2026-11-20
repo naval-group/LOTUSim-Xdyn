@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef KINEMATICTREE_HPP_
-#define KINEMATICTREE_HPP_
+#pragma once
 
 #include <memory>
 #include <string>
@@ -59,5 +58,3 @@ private:
 };
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif /* KINEMATICTREE_HPP_ */

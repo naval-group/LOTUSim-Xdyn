@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef BURCHER_HPP_
-#define BURCHER_HPP_
+#pragma once
 
 #include <stddef.h>
 
@@ -31,5 +30,3 @@ private:
 };
 }  // namespace integrate
 }  // namespace ssc
-
-#endif /* BURCHER_HPP_ */

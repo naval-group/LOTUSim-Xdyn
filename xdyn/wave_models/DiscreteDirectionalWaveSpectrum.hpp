@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DISCRETEDIRECTIONALWAVESPECTRUM_HPP_
-#define DISCRETEDIRECTIONALWAVESPECTRUM_HPP_
+#pragma once
 
 #include <functional>
 #include <vector>
@@ -83,5 +82,3 @@ struct FlatDiscreteDirectionalWaveSpectrum {
     std::vector<double> get_periods()
         const;  //< Get the ray periods as a vector, from omega attribute (in s)
 };
-
-#endif /* DISCRETEDIRECTIONALWAVESPECTRUM_HPP_ */

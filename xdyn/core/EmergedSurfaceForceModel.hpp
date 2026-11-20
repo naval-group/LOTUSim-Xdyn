@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef EMERGEDSURFACEFORCEMODEL_HPP_
-#define EMERGEDSURFACEFORCEMODEL_HPP_
+#pragma once
 
 #include "SurfaceForceModel.hpp"
 
@@ -24,5 +23,3 @@ private:
     FacetIterator begin(const MeshIntersectorPtr& intersector) const override;
     FacetIterator end(const MeshIntersectorPtr& intersector) const override;
 };
-
-#endif /* EMERGEDSURFACEFORCEMODEL_HPP_ */

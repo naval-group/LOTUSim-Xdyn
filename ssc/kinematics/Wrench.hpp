@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef WRENCH_HPP_
-#define WRENCH_HPP_
+#pragma once
 
 #include "ssc/kinematics/Point.hpp"
 
@@ -160,5 +159,3 @@ std::ostream& operator<<(std::ostream& os, const Wrench& w);
 Wrench operator*(const double lambda, const Wrench& w);
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif /* WRENCH_HPP_ */

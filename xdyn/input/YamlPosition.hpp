@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLPOSITION_HPP_
-#define YAMLPOSITION_HPP_
+#pragma once
 
 #include <ostream>
 #include <string>
@@ -24,5 +23,3 @@ struct YamlPosition {
 };
 
 std::ostream& operator<<(std::ostream& os, const YamlPosition& w);
-
-#endif /* YAMLPOSITION_HPP_ */

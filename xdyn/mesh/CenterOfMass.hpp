@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef CENTEROFMASS_HPP_
-#define CENTEROFMASS_HPP_
+#pragma once
 
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 
@@ -21,5 +20,3 @@ struct CenterOfMass {
 private:
     CenterOfMass();
 };
-
-#endif /* CENTEROFMASS_HPP_ */

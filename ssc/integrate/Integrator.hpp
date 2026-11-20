@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef INTEGRATOR_HPP_
-#define INTEGRATOR_HPP_
+#pragma once
 #include <functional>
 
 using Function = std::function<double(const double&)>;
@@ -38,5 +37,3 @@ private:
 };
 }  // namespace integrate
 }  // namespace ssc
-
-#endif /* INTEGRATOR_HPP_ */

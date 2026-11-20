@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SIMPLETRACKKEEPINGCONTROLLERTEST_HPP_
-#define SIMPLETRACKKEEPINGCONTROLLERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     SimpleHeadingKeepingControllerTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* SIMPLETRACKKEEPINGCONTROLLERTEST_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: cec
  */
 
-#ifndef SOLVE_HPP_
-#define SOLVE_HPP_
+#pragma once
 
 #include <boost/numeric/odeint/stepper/controlled_step_result.hpp>
 #include <memory>
@@ -138,5 +137,3 @@ void quicksolve(
 }
 }  // namespace solver
 }  // namespace ssc
-
-#endif /* SOLVE_HPP_ */

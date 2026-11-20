@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef TWODIMENSIONALINTERPOLATIONVARIABLESTEP_HPP_
-#define TWODIMENSIONALINTERPOLATIONVARIABLESTEP_HPP_
+#pragma once
 
 #include <memory>
 #include <vector>
@@ -42,5 +41,3 @@ private:
 };
 }  // namespace interpolation
 }  // namespace ssc
-
-#endif /* TWODIMENSIONALINTERPOLATIONVARIABLESTEP_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: mcharlou2016
  */
 
-#ifndef ENVIRONMENT_MODELS_INC_POWERLAWWINDVELOCITYPROFILE_HPP_
-#define ENVIRONMENT_MODELS_INC_POWERLAWWINDVELOCITYPROFILE_HPP_
+#pragma once
 
 #include "WindMeanVelocityProfile.hpp"
 
@@ -27,5 +26,3 @@ private:
     double alpha;
     double z_ref;
 };
-
-#endif /* ENVIRONMENT_MODELS_INC_POWERLAWWINDVELOCITYPROFILE_HPP_ */

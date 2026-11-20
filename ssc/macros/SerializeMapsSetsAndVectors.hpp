@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef SERIALIZEMAPSSETSANDVECTORS_HPP_
-#define SERIALIZEMAPSSETSANDVECTORS_HPP_
+#pragma once
 
 #include <map>
 #include <ostream>
@@ -61,5 +60,3 @@ std::ostream& operator<<(std::ostream& os, const std::set<T>& m)
     os << "}";
     return os;
 }
-
-#endif

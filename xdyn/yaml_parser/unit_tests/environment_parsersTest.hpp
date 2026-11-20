@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef ENVIRONMENT_PARSERSTEST_HPP_
-#define ENVIRONMENT_PARSERSTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -28,5 +27,3 @@ protected:
 };
 
 class environment_parsers_from_external_list_of_rays_Test : public ::testing::Test {};
-
-#endif /* ENVIRONMENT_PARSERSTEST_HPP_ */

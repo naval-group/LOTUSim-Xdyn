@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef RESISTANCECURVEFORCEMODELTEST_HPP_
-#define RESISTANCECURVEFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     ResistanceCurveForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* RESISTANCECURVEFORCEMODELTEST_HPP_ */

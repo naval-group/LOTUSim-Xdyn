@@ -1,5 +1,4 @@
-#ifndef H5_ELEMENT_HPP
-#define H5_ELEMENT_HPP
+#pragma once
 
 #include "H5Cpp.h"
 
@@ -9,5 +8,3 @@ struct H5Element {
     H5::DataSet dataset;
     H5Element() : datatype(), dataset() {}
 };
-
-#endif

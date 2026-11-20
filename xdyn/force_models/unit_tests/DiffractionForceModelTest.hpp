@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DIFFRACTIONFORCEMODELTEST_HPP_
-#define DIFFRACTIONFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -26,5 +25,3 @@ protected:
     DiffractionForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* DIFFRACTIONFORCEMODELTEST_HPP_ */

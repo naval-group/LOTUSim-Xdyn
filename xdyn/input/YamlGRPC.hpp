@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef EXTERNAL_DATA_STRUCTURES_INC_YAMLGRPC_HPP_
-#define EXTERNAL_DATA_STRUCTURES_INC_YAMLGRPC_HPP_
+#pragma once
 
 #include <string>
 
@@ -18,5 +17,3 @@ struct YamlGRPC {
     /// Defines what wave data is outputted during the simulation & how it is generated
     YamlWaveOutput output;
 };
-
-#endif /* EXTERNAL_DATA_STRUCTURES_INC_YAMLGRPC_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SIMOBSERVER_HPP_
-#define SIMOBSERVER_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/solver/DiscreteSystem.hpp>
@@ -47,5 +46,3 @@ public:
 private:
     std::vector<Res> res;
 };
-
-#endif /* SIMOBSERVER_HPP_ */

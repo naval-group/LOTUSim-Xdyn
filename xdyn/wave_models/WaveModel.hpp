@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef WAVEMODEL_HPP_
-#define WAVEMODEL_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/kinematics.hpp>
@@ -140,5 +139,3 @@ protected:
 };
 
 using WaveModelPtr = std::shared_ptr<WaveModel>;
-
-#endif /* WAVEMODEL_HPP_ */

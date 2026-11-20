@@ -1,5 +1,4 @@
-#ifndef SIMULATORAPI_HPP_
-#define SIMULATORAPI_HPP_
+#pragma once
 
 #include <optional>
 #include <string>
@@ -26,5 +25,3 @@ Sim get_system(
 Sim get_system(const std::string& yaml, const double t0 = 0.0);
 
 EnvironmentAndFrames get_environment_for_wave_queries(const std::string& yaml);
-
-#endif

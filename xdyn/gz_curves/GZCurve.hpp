@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GZCURVE_HPP_
-#define GZCURVE_HPP_
+#pragma once
 
 #include <memory>
 #include <string>
@@ -34,5 +33,3 @@ private:
     double theta_eq;
 };
 }  // namespace GZ
-
-#endif /* GZCURVE_HPP_ */

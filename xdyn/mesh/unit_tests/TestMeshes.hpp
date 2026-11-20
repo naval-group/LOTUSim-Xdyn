@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef TESTMESHES_HPP_
-#define TESTMESHES_HPP_
+#pragma once
 
 #include "2DMeshDisplay.hpp"
 
@@ -33,5 +32,3 @@ TestMesh case_19();
 TestMesh case_20();
 TestMesh case_21();
 TestMesh case_22();
-
-#endif /* TESTMESHES_HPP_ */

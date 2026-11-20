@@ -1,5 +1,4 @@
-#ifndef EXTERNAL_DATA_STRUCTURES_INC_YAMLSIMSERVERINPUTS_HPP_
-#define EXTERNAL_DATA_STRUCTURES_INC_YAMLSIMSERVERINPUTS_HPP_
+#pragma once
 #include <map>
 #include <string>
 #include <vector>
@@ -14,5 +13,3 @@ struct YamlSimServerInputs {
     std::vector<std::string> requested_output;
     std::vector<YamlController> controllers;
 };
-
-#endif /* EXTERNAL_DATA_STRUCTURES_INC_YAMLSIMSERVERINPUTS_HPP_ */

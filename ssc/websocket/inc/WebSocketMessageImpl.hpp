@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef WEBSOCKETMESSAGEIMPL_HPP_
-#define WEBSOCKETMESSAGEIMPL_HPP_
+#pragma once
 
 #include <websocketpp/config/asio_no_tls.hpp>
 #include <websocketpp/server.hpp>
@@ -18,5 +17,3 @@ struct WebSocketMessageImpl {
     websocketpp::connection_hdl handle;
     message_ptr message;
 };
-
-#endif /* WEBSOCKETMESSAGEIMPL_HPP_ */

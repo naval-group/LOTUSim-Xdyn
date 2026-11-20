@@ -1,5 +1,4 @@
-#ifndef RANDOM_DATA_GENERATOR_TESTS_HPP
-#define RANDOM_DATA_GENERATOR_TESTS_HPP
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -9,5 +8,3 @@ protected:
     DataGeneratorTests() : a(ssc::random_data_generator::DataGenerator(95442)) {}
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif

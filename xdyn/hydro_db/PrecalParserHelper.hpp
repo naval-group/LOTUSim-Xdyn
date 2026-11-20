@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef PRECALPARSERHELPER_HPP_
-#define PRECALPARSERHELPER_HPP_
+#pragma once
 #include <Eigen/Dense>
 #include <map>
 #include <string>
@@ -49,5 +48,3 @@ struct PrecalFile {
 PrecalFile parse_precal_from_string(const std::string& file_contents);
 PrecalFile parse_precal_from_file(const std::string& filename);
 RAOAttributes parse_rao_attributes(const std::string& rao_attributes);
-
-#endif  // PRECALPARSERHELPER_HPP_

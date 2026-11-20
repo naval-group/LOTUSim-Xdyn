@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef CLOSINGFACETCOMPUTERTEST_HPP_
-#define CLOSINGFACETCOMPUTERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     ClosingFacetComputerTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* CLOSINGFACETCOMPUTERTEST_HPP_ */

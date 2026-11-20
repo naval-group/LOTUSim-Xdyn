@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLCOORDINATES_HPP_
-#define YAMLCOORDINATES_HPP_
+#pragma once
 
 struct YamlCoordinates {
     YamlCoordinates();
@@ -16,5 +15,3 @@ struct YamlCoordinates {
     double y;
     double z;
 };
-
-#endif /* YAMLCOORDINATES_HPP_ */

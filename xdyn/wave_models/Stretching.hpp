@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef STRETCHING_HPP_
-#define STRETCHING_HPP_
+#pragma once
 
 struct YamlStretching;
 
@@ -40,5 +39,3 @@ private:
     /// to "depth" (or 0 for no stretching)
     double h;
 };
-
-#endif /* STRETCHING_HPP_ */

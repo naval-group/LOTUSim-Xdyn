@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef TYPECOERCION_HPP_
-#define TYPECOERCION_HPP_
+#pragma once
 
 #include <cstddef>
 #include <list>
@@ -104,5 +103,3 @@ void decoerce(std::list<double>& ret, std::vector<T>& thing_to_convert)
 }
 }  // namespace data_source
 }  // namespace ssc
-
-#endif /* TYPECOERCION_HPP_ */

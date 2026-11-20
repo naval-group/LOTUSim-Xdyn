@@ -2,8 +2,7 @@
  * wind_model_table.hpp
  */
 
-#ifndef WIND_MODEL_TABLE_HPP_
-#define WIND_MODEL_TABLE_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -16,5 +15,3 @@ using WindModelFactory = WindModelPtr (*)(const std::string& yaml);
 WindModelFactory find_wind_model(const std::string& name);
 
 std::vector<std::string> wind_model_names();
-
-#endif /* WIND_MODEL_TABLE_HPP_ */

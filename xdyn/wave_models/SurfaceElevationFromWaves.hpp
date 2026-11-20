@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SURFACEELEVATIONFROMWAVES_HPP_
-#define SURFACEELEVATIONFROMWAVES_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/kinematics.hpp>
@@ -119,4 +118,3 @@ private:
 
     std::vector<WaveModelPtr> directional_spectra;
 };
-#endif /* SURFACEELEVATIONFROMWAVES_HPP_ */

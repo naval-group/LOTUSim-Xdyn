@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef KTKQFORCEMODEL_HPP_
-#define KTKQFORCEMODEL_HPP_
+#pragma once
 
 #include "AbstractWageningen.hpp"
 
@@ -41,4 +40,3 @@ private:
     class Impl;
     std::unique_ptr<Impl> pimpl;
 };
-#endif /* KTKQFORCEMODEL_HPP_ */

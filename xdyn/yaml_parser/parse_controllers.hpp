@@ -5,8 +5,7 @@
  *      Author: lincker
  */
 
-#ifndef PARSE_CONTROLLERS_HPP_
-#define PARSE_CONTROLLERS_HPP_
+#pragma once
 
 #include <yaml-cpp/yaml.h>
 
@@ -20,5 +19,3 @@ std::vector<YamlController> parse_controller_yaml(
 );
 
 void operator>>(const YAML::Node& node, YamlController& c);
-
-#endif /* PARSE_CONTROLLERS_HPP_ */

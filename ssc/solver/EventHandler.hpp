@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef EVENTHANDLER_HPP_
-#define EVENTHANDLER_HPP_
+#pragma once
 
 namespace ssc {
 namespace solver {
@@ -24,5 +23,3 @@ public:
 };
 }  // namespace solver
 }  // namespace ssc
-
-#endif /* EVENTHANDLER_HPP_ */

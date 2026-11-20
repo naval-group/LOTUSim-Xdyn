@@ -5,8 +5,7 @@
  *      Author: fbickert
  */
 
-#ifndef MMGRUDDERFORCEMODEL_HPP_
-#define MMGRUDDERFORCEMODEL_HPP_
+#pragma once
 
 #include "MMGPropellerForceModel.hpp"
 
@@ -219,5 +218,3 @@ private:
     /// Rudder tensor in NED frame
     std::unique_ptr<Wrench> m_rudder_wrench_NED_frame_at_G;
 };
-
-#endif /* MMGRUDDERFORCEMODEL_HPP_ */

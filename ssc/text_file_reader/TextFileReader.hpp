@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef TEXTFILEREADER_HPP_
-#define TEXTFILEREADER_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -38,5 +37,3 @@ private:
 };
 }  // namespace text_file_reader
 }  // namespace ssc
-
-#endif /* TEXTFILEREADER_HPP_ */

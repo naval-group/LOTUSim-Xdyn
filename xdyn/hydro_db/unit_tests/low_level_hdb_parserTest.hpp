@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef low_level_hdb_parserTest_HPP_
-#define low_level_hdb_parserTest_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     low_level_hdb_parserTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* low_level_hdb_parserTest_HPP_ */

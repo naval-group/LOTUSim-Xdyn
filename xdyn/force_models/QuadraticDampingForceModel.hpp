@@ -5,8 +5,7 @@
  *      Author: jacquenot
  */
 
-#ifndef QuadraticDampingForceModel_HPP_
-#define QuadraticDampingForceModel_HPP_
+#pragma once
 
 struct EnvironmentAndFrames;
 
@@ -28,5 +27,3 @@ private:
         const Eigen::Matrix<double, 6, 6>& D,
         const Eigen::Matrix<double, 6, 1>& W) const override;
 };
-
-#endif /* QuadraticDampingForceModel_HPP_ */

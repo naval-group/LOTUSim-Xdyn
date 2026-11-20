@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SIMTEST_HPP_
-#define SIMTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -19,5 +18,3 @@ protected:
     ssc::random_data_generator::DataGenerator a;
     const VectorOfVectorOfPoints& test_ship_stl;
 };
-
-#endif /* SIMTEST_HPP_ */

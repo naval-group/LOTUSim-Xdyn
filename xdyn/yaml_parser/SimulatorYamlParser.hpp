@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SIMULATORYAMLPARSER_HPP_
-#define SIMULATORYAMLPARSER_HPP_
+#pragma once
 
 #include <string>
 
@@ -20,5 +19,3 @@ public:
 private:
     const std::string contents;
 };
-
-#endif /* SIMULATORYAMLPARSER_HPP_ */
