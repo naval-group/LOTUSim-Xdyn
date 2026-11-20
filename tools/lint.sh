@@ -1,5 +1,5 @@
 #!/bin/sh
-# `mise run lint` and the flake's `lint` check: tabs, each module's includes and clang-format in the C and C++, zig fmt on the build files.
+# `mise run lint` and the flake's `lint` check: tabs, each module's includes, #pragma once and clang-format in the C and C++, zig fmt on the build files.
 set -eu
 cd "$(dirname "$0")/.."
 
@@ -67,6 +67,18 @@ if library_code -nE '#include [<"]yaml-cpp/' xdyn/core; then
     exit 1
 fi
 echo "Every module includes only what the include rules allow."
+
+# One line, no name to keep unique or in step with a move.
+unguarded=$(sh tools/sources.sh | grep -E '\.(h|hpp)$' | xargs awk '
+    FNR == 1 { if (NR > 1 && !ok) print prev; prev = FILENAME; seen = 0; ok = 0 }
+    !seen && /^[ \t]*#/ { seen = 1; ok = /^[ \t]*#[ \t]*pragma[ \t]+once([ \t]|$)/ }
+    END { if (NR > 0 && !ok) print prev }')
+if [ -n "$unguarded" ]; then
+    echo "$unguarded"
+    echo "These headers do not start with #pragma once as their first directive."
+    exit 1
+fi
+echo "Every header starts with #pragma once."
 
 sh tools/format.sh --dry-run --Werror
 echo "C and C++ passed clang-format."
