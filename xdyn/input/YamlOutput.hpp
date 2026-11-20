@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLOUTPUT_HPP_
-#define YAMLOUTPUT_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -19,5 +18,3 @@ struct YamlOutput {
     std::vector<std::string> data;
     bool full_output{false};
 };
-
-#endif /* YAMLOUTPUT_HPP_ */

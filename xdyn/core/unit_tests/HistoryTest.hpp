@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef HISTORYTEST_HPP_
-#define HISTORYTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     HistoryTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* HISTORYTEST_HPP_ */

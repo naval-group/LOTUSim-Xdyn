@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef ENVIRONMENT_PARSERS_HPP_
-#define ENVIRONMENT_PARSERS_HPP_
+#pragma once
 
 #include <optional>
 #include <string>
@@ -26,5 +25,3 @@ YamlBretschneider parse_bretschneider(const std::string& yaml);
 YamlCos2s parse_cos2s(const std::string& yaml);
 std::optional<int> parse_seed_of_random_number_generator(const std::string& yaml);
 YamlGRPC parse_grpc(const std::string& yaml);
-
-#endif /* ENVIRONMENT_PARSERS_HPP_ */

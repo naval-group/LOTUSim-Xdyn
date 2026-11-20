@@ -1,5 +1,4 @@
-#ifndef ROTATION_MATRIX_BUILDERS_TEST_HPP_
-#define ROTATION_MATRIX_BUILDERS_TEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -9,5 +8,3 @@ protected:
     rotation_matrix_builders_Test();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* ROTATION_MATRIX_BUILDERS_TEST_HPP_ */

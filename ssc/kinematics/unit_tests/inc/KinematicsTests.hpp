@@ -1,5 +1,4 @@
-#ifndef KINEMATICSTESTS_HPP_
-#define KINEMATICSTESTS_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -20,5 +19,3 @@ protected:
         const double theta,
         const double psi) const;
 };
-
-#endif /* KINEMATICSTESTS_HPP_ */

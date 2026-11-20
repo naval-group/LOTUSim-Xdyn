@@ -5,12 +5,10 @@
  *      Author: cady
  */
 
-#ifndef MAKE_SIM_FOR_GZ_HPP_
-#define MAKE_SIM_FOR_GZ_HPP_
+#pragma once
 
 #include "xdyn/core/Sim.hpp"
 
 namespace GZ {
 Sim make_sim(const std::string& yaml, const std::string& stl);
 }
-#endif /* MAKE_SIM_FOR_GZ_HPP_ */

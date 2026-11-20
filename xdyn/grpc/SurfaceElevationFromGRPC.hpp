@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SURFACE_ELEVATION_FROM_GRPC_HPP
-#define SURFACE_ELEVATION_FROM_GRPC_HPP
+#pragma once
 
 #include "xdyn/wave_models/SurfaceElevationInterface.hpp"
 
@@ -127,5 +126,3 @@ private:
     class Impl;
     std::unique_ptr<Impl> pimpl;
 };
-
-#endif /* SURFACE_ELEVATION_FROM_GRPC_HPP */

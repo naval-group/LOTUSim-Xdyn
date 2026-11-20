@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef FROUDEKRYLOVFORCEMODELTEST_HPP_
-#define FROUDEKRYLOVFORCEMODELTEST_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/macros.hpp>
@@ -24,5 +23,3 @@ protected:
     std::shared_ptr<WaveModel> get_wave_model() const;
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* FROUDEKRYLOVFORCEMODELTEST_HPP_ */

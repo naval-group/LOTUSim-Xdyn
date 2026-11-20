@@ -18,17 +18,16 @@
           @{
           */
 
-#ifndef BODY_HPP_
-    #define BODY_HPP_
+#pragma once
 
-    #include <ssc/kinematics.hpp>
-    #include <tuple>
+#include <ssc/kinematics.hpp>
+#include <tuple>
 
-    #include "BlockedDOF.hpp"
-    #include "BodyStates.hpp"
-    #include "State.hpp"
-    #include "StateLayout.hpp"
-    #include "StatesFilter.hpp"
+#include "BlockedDOF.hpp"
+#include "BodyStates.hpp"
+#include "State.hpp"
+#include "StateLayout.hpp"
+#include "StatesFilter.hpp"
 
 struct YamlBody;
 struct YamlRotation;
@@ -232,7 +231,5 @@ private:
 };
 
 using BodyPtr = std::shared_ptr<Body>;
-
-#endif /* BODY_HPP_ */
 
 /** @} */

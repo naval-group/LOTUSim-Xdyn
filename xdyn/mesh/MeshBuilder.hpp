@@ -1,5 +1,4 @@
-#ifndef MESHBUILDER_HPP
-#define MESHBUILDER_HPP
+#pragma once
 
 #include <map>
 
@@ -89,5 +88,3 @@ private:
     bool add_edge_if_missing(const Edge& e);
     bool add_point_if_missing(const EPoint& xyz);
 };
-
-#endif

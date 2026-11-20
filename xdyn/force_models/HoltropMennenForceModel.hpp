@@ -1,5 +1,4 @@
-#ifndef FORCE_MODELS_INC_HOLTROPMENNENFORCEMODEL_HPP_
-#define FORCE_MODELS_INC_HOLTROPMENNENFORCEMODEL_HPP_
+#pragma once
 
 #include <functional>
 #include <optional>
@@ -97,5 +96,3 @@ private:
     double Rw_a(const double Fn, const double m4) const;
     double Rw_b(const double Fn, const double m4) const;
 };
-
-#endif /* FORCE_MODELS_INC_HOLTROPMENNENFORCEMODEL_HPP_ */

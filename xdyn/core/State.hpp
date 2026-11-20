@@ -1,5 +1,4 @@
-#ifndef CORE_INC_STATE_HPP_
-#define CORE_INC_STATE_HPP_
+#pragma once
 
 #include "xdyn/core/History.hpp"
 #include "xdyn/core/StateLayout.hpp"
@@ -16,5 +15,3 @@ public:
 private:
     State();
 };
-
-#endif /* CORE_INC_STATE_HPP_ */

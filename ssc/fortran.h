@@ -1,6 +1,5 @@
 /* The types and macros f2c's output expects, with libf2c's definitions. */
-#ifndef SSC_FORTRAN_H
-#define SSC_FORTRAN_H
+#pragma once
 
 typedef int integer;
 typedef float real;
@@ -13,5 +12,3 @@ typedef long int logical;
 #define dabs(x) (doublereal) abs(x)
 #define min(a, b) ((a) <= (b) ? (a) : (b))
 #define max(a, b) ((a) >= (b) ? (a) : (b))
-
-#endif

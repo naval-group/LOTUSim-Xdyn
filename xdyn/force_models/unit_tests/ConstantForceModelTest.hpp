@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef CONSTANTFORCEMODELTEST_HPP_
-#define CONSTANTFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -26,5 +25,3 @@ protected:
     EnvironmentAndFrames get_env() const;
     BodyPtr get_body(const std::string& name) const;
 };
-
-#endif /* CONSTANTFORCEMODELTEST_HPP_ */

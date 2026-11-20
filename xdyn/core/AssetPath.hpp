@@ -4,8 +4,7 @@
  * Root against which the relative mesh and seabed paths written inside a YAML are resolved.
  */
 
-#ifndef ASSETPATH_HPP_
-#define ASSETPATH_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -26,5 +25,3 @@ void set_assets_root(const std::string& root);
  * unchanged. */
 std::string resolve_asset(const std::string& path);
 }  // namespace xdyn
-
-#endif /* ASSETPATH_HPP_ */

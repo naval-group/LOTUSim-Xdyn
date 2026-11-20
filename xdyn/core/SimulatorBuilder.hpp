@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SIMULATORBUILDER_HPP_
-#define SIMULATORBUILDER_HPP_
+#pragma once
 
 #include <map>
 #include <ssc/data_source.hpp>
@@ -93,5 +92,3 @@ private:
     ssc::data_source::DataSource command_listener;
     double t0;  //!< First time step (to initialize state history)
 };
-
-#endif /* SIMULATORBUILDER_HPP_ */

@@ -1,5 +1,4 @@
-#ifndef FORCE_MODELS_INC_AEROPOLARFORCEMODEL_HPP_
-#define FORCE_MODELS_INC_AEROPOLARFORCEMODEL_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <memory>
@@ -52,5 +51,3 @@ private:
     /// local frame).
     std::optional<std::string> angle_command;
 };
-
-#endif /* FORCE_MODELS_INC_AEROPOLARFORCEMODEL_HPP_ */

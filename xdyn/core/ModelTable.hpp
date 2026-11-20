@@ -4,8 +4,7 @@
  * A fixed table mapping each model name a YAML file may use to the factory that builds the model.
  */
 
-#ifndef MODELTABLE_HPP_
-#define MODELTABLE_HPP_
+#pragma once
 
 #include <array>
 #include <memory>
@@ -62,5 +61,3 @@ ModelEntry<Ptr (*)(const std::string&)> parsed_model()
     const std::string& kind,
     const std::string& name,
     const std::vector<std::string>& known_names);
-
-#endif /* MODELTABLE_HPP_ */

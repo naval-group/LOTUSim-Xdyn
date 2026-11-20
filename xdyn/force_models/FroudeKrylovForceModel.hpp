@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef FROUDEKRYLOVFORCEMODEL_HPP_
-#define FROUDEKRYLOVFORCEMODEL_HPP_
+#pragma once
 
 #include "xdyn/core/ImmersedSurfaceForceModel.hpp"
 
@@ -45,5 +44,3 @@ private:
         const std::vector<double>& x,
         const EnvironmentAndFrames& env) const override;
 };
-
-#endif /* FROUDEKRYLOVFORCEMODEL_HPP_ */

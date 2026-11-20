@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef RESULTANTFORCECOMPUTER_HPP_
-#define RESULTANTFORCECOMPUTER_HPP_
+#pragma once
 
 #include "GZTypes.hpp"
 #include "xdyn/core/Body.hpp"
@@ -50,5 +49,3 @@ private:
 }  // namespace GZ
 
 std::ostream& operator<<(std::ostream& os, const GZ::MinMax& m);
-
-#endif /* RESULTANTFORCECOMPUTER_HPP_ */

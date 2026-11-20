@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef CHECK_INPUT_YAML_HPP_
-#define CHECK_INPUT_YAML_HPP_
+#pragma once
 
 #include "xdyn/input/YamlSimulatorInput.hpp"
 
@@ -28,5 +27,3 @@ void check_for_redundant_models(const std::vector<YamlBody>& bodies);
 
 bool check_for_gravity_model_declaration_if_needed_by_force_models(
     const std::vector<YamlBody>& bodies);
-
-#endif /* CHECK_INPUT_YAML_HPP_ */

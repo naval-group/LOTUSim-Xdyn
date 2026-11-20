@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef KINEMATICS_HPP_
-#define KINEMATICS_HPP_
+#pragma once
 
 #include <memory>
 #include <string>
@@ -65,5 +64,3 @@ private:
 using KinematicsPtr = std::shared_ptr<Kinematics>;
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif /* KINEMATICS_HPP_ */

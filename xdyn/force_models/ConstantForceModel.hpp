@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef FORCE_MODELS_INC_CONSTANTFORCEMODEL_HPP_
-#define FORCE_MODELS_INC_CONSTANTFORCEMODEL_HPP_
+#pragma once
 
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/ForceModel.hpp"
@@ -43,5 +42,3 @@ private:
     Eigen::Matrix<double, 3, 1> force;
     Eigen::Matrix<double, 3, 1> torque;
 };
-
-#endif /* FORCE_MODELS_INC_CONSTANTFORCEMODEL_HPP_ */

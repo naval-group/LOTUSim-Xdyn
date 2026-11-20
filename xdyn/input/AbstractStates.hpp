@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef CORE_INC_ABSTRACTSTATES_HPP_
-#define CORE_INC_ABSTRACTSTATES_HPP_
+#pragma once
 
 #define OP(x, op, y) (x op y)
 
@@ -105,5 +104,3 @@ bool operator==(const AbstractStates<T>& lhs, const AbstractStates<T>& rhs)
            EQUAL(p) and EQUAL(q) and EQUAL(r) and EQUAL(qr) and EQUAL(qi) and EQUAL(qj) and
            EQUAL(qk);
 }
-
-#endif /* CORE_INC_ABSTRACTSTATES_HPP_ */

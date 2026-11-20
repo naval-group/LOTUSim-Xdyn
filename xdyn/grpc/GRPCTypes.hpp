@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GRPC_INC_GRPCTYPES_HPP_
-#define GRPC_INC_GRPCTYPES_HPP_
+#pragma once
 
 #include <vector>
 
@@ -38,5 +37,3 @@ struct WaveRequest {
     bool directions_for_rao{};
     bool need_spectrum{};
 };
-
-#endif /* GRPC_INC_GRPCTYPES_HPP_ */

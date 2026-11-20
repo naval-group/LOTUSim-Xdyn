@@ -1,5 +1,4 @@
-#ifndef OBSERVERS_AND_API_INC_SIMSERVER_HPP_
-#define OBSERVERS_AND_API_INC_SIMSERVER_HPP_
+#pragma once
 
 #include "ConfBuilder.hpp"
 #include "SimServerInputs.hpp"
@@ -28,5 +27,3 @@ private:
     Sim sim;
     const std::string solver;
 };
-
-#endif /* OBSERVERS_AND_API_INC_SIMSERVER_HPP_ */

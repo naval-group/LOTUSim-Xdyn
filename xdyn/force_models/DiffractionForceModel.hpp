@@ -3,8 +3,7 @@
  *
  */
 
-#ifndef DIFFRACTIONFORCEMODEL_HPP_
-#define DIFFRACTIONFORCEMODEL_HPP_
+#pragma once
 
 #include "AbstractRaoForceModel.hpp"
 
@@ -37,5 +36,3 @@ public:
 private:
     DiffractionForceModel();
 };
-
-#endif /* DIFFRACTIONFORCEMODEL_HPP_ */

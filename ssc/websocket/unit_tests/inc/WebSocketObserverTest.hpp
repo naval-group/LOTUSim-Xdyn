@@ -1,5 +1,4 @@
-#ifndef WEBSOCKETOBSERVERTEST_HPP_
-#define WEBSOCKETOBSERVERTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -9,5 +8,3 @@ protected:
     WebSocketObserverTest() : a(ssc::random_data_generator::DataGenerator(42272)) {}
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif

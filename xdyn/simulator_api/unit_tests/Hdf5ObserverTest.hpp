@@ -1,5 +1,4 @@
-#ifndef HDF5OBSERVERTEST_HPP_
-#define HDF5OBSERVERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -10,5 +9,3 @@ protected:
     Hdf5ObserverTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif

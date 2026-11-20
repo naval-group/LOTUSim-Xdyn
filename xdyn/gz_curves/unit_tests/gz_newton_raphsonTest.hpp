@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GZ_NEWTON_RAPHSONTEST_HPP_
-#define GZ_NEWTON_RAPHSONTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     gz_newton_raphsonTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* GZ_NEWTON_RAPHSONTEST_HPP_ */

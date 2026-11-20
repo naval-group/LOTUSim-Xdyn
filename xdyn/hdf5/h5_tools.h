@@ -1,5 +1,4 @@
-#ifndef H5_TOOLS_H
-#define H5_TOOLS_H
+#pragma once
 
 #include <stddef.h>
 #include <stdio.h>
@@ -36,6 +35,4 @@ herr_t h5_H5Tclose(hid_t type_id);
 
 #ifdef __cplusplus
 }
-#endif
-
 #endif

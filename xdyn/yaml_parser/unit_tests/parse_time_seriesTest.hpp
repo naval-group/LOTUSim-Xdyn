@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef PARSE_TIME_SERIESTEST_HPP_
-#define PARSE_TIME_SERIESTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     parse_time_seriesTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* PARSE_TIME_SERIESTEST_HPP_ */

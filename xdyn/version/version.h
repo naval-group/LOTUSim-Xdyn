@@ -1,5 +1,4 @@
-#ifndef XDYN_VERSION_H
-#define XDYN_VERSION_H
+#pragma once
 
 #ifdef __cplusplus
 extern "C" {
@@ -12,6 +11,4 @@ const char* xdyn_commit(void);
 
 #ifdef __cplusplus
 }
-#endif
-
 #endif

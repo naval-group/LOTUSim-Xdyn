@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef EXACTHYDROSTATICFORCEMODEL_HPP_
-#define EXACTHYDROSTATICFORCEMODEL_HPP_
+#pragma once
 
 #include "FastHydrostaticForceModel.hpp"
 
@@ -24,5 +23,3 @@ private:
         const BodyStates& states,
         const double zG) const override;
 };
-
-#endif /* EXACTHYDROSTATICFORCEMODEL_HPP_ */

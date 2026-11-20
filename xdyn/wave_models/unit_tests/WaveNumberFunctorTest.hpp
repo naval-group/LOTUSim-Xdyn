@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef WAVENUMBERFUNCTORTEST_HPP_
-#define WAVENUMBERFUNCTORTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     WaveNumberFunctorTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* WAVENUMBERFUNCTORTEST_HPP_ */

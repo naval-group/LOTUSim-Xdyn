@@ -1,5 +1,4 @@
-#ifndef OBSERVERS_AND_API_UNIT_TESTS_JSONSERIALIZERTEST_HPP_
-#define OBSERVERS_AND_API_UNIT_TESTS_JSONSERIALIZERTEST_HPP_
+#pragma once
 
 #include <gtest/gtest.h>
 
@@ -12,5 +11,3 @@ public:
     ssc::random_data_generator::DataGenerator a;
     const std::string yaml;
 };
-
-#endif /* OBSERVERS_AND_API_UNIT_TESTS_JSONSERIALIZERTEST_HPP_ */

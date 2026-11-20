@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef CLENSHAWCURTISCOSINE_HPP_
-#define CLENSHAWCURTISCOSINE_HPP_
+#pragma once
 
 #include "ssc/integrate/ClenshawCurtis.hpp"
 
@@ -23,5 +22,3 @@ private:
 };
 }  // namespace integrate
 }  // namespace ssc
-
-#endif /* CLENSHAWCURTISCOSINE_HPP_ */

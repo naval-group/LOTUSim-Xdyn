@@ -5,8 +5,7 @@
  *      Author: mcharlou2016
  */
 
-#ifndef ENVIRONMENT_MODELS_UNIT_TESTS_INC_DEFAULTWINDMODELTEST_HPP_
-#define ENVIRONMENT_MODELS_UNIT_TESTS_INC_DEFAULTWINDMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     DefaultWindModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* ENVIRONMENT_MODELS_UNIT_TESTS_INC_DEFAULTWINDMODELTEST_HPP_ */

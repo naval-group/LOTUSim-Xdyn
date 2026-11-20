@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef RESULTANTFORCECOMPUTERTEST_HPP_
-#define RESULTANTFORCECOMPUTERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -19,5 +18,3 @@ protected:
     ssc::random_data_generator::DataGenerator a;
     Sim& sim;
 };
-
-#endif /* RESULTANTFORCECOMPUTERTEST_HPP_ */

@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef CUMULATETEST_HPP_
-#define CUMULATETEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     CumulateTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* CUMULATETEST_HPP_ */

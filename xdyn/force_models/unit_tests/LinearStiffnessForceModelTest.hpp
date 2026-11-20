@@ -1,5 +1,4 @@
-#ifndef LINEARSTIFFNESSFORCEMODELTEST_HPP_
-#define LINEARSTIFFNESSFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -10,5 +9,3 @@ protected:
     LinearStiffnessForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* LINEARSTIFFNESSFORCEMODELTEST_HPP_ */

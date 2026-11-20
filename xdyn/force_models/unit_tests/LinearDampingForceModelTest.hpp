@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef LINEARDAMPINGFORCEMODELTEST_HPP_
-#define LINEARDAMPINGFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     LinearDampingForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* LINEARDAMPINGFORCEMODELTEST_HPP_ */

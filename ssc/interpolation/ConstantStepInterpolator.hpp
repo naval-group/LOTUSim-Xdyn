@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef CONSTANTSTEPINTERPOLATOR_HPP_
-#define CONSTANTSTEPINTERPOLATOR_HPP_
+#pragma once
 
 #include <cstddef>
 #include <vector>
@@ -53,4 +52,3 @@ private:
 };
 }  // namespace interpolation
 }  // namespace ssc
-#endif /* CONSTANTSTEPINTERPOLATOR_HPP_ */

@@ -1,5 +1,4 @@
-#ifndef GRPCERROROUTPUTTERHPP
-#define GRPCERROROUTPUTTERHPP
+#pragma once
 
 #include <grpcpp/grpcpp.h>
 
@@ -146,5 +145,3 @@ void throw_if_invalid_status(
         }
     }
 }
-
-#endif

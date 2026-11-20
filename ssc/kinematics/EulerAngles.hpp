@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef EULERANGLES_HPP_
-#define EULERANGLES_HPP_
+#pragma once
 
 namespace ssc {
 namespace kinematics {
@@ -29,5 +28,3 @@ public:
 };
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif /* EULERANGLES_HPP_ */

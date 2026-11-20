@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef WEBSOCKETENDPOINT_HPP_
-#define WEBSOCKETENDPOINT_HPP_
+#pragma once
 
 #include <memory>
 #include <string>
@@ -47,5 +46,3 @@ private:
 };
 }  // namespace websocket
 }  // namespace ssc
-
-#endif /* WEBSOCKETENDPOINT_HPP_ */

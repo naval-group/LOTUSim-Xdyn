@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef WEBSOCKETOBSERVEREXCEPTION_HPP_
-#define WEBSOCKETOBSERVEREXCEPTION_HPP_
+#pragma once
 
 #include "ssc/exception_handling/Exception.hpp"
 
@@ -25,5 +24,3 @@ public:
 };
 }  // namespace websocket
 }  // namespace ssc
-
-#endif /* WEBSOCKETOBSERVEREXCEPTION_HPP_ */

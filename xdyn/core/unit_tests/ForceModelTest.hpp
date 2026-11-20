@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef FORCEMODELTEST_HPP_
-#define FORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     ForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* FORCEMODELTEST_HPP_ */

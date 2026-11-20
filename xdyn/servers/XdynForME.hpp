@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef OBSERVERS_AND_API_INC_XDYNFORME_HPP_
-#define OBSERVERS_AND_API_INC_XDYNFORME_HPP_
+#pragma once
 
 #include <string>
 
@@ -25,5 +24,3 @@ private:
     XdynForME();
     ConfBuilder builder;
 };
-
-#endif /* OBSERVERS_AND_API_INC_XDYNFORME_HPP_ */

@@ -1,5 +1,4 @@
-#ifndef FORCE_MODELS_INC_HYDROPOLARFORCEMODEL_HPP_
-#define FORCE_MODELS_INC_HYDROPOLARFORCEMODEL_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <memory>
@@ -68,5 +67,3 @@ private:
     /// Angle of attack (rad) = alpha
     const std::unique_ptr<double> angle_of_attack;
 };
-
-#endif /* FORCE_MODELS_INC_HYDROPOLARFORCEMODEL_HPP_ */

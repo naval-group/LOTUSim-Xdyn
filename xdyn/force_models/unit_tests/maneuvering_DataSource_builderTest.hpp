@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MANEUVERINGDATASOURCEBUILDERTEST_HPP_
-#define MANEUVERINGDATASOURCEBUILDERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     maneuvering_DataSource_builderTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* MANEUVERINGDATASOURCEBUILDERTEST_HPP_ */

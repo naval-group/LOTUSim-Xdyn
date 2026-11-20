@@ -1,5 +1,4 @@
-#ifndef STL_READER_TEST_HPP
-#define STL_READER_TEST_HPP
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -11,5 +10,3 @@ protected:
     std::string random_string_of_size(const size_t n);
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif

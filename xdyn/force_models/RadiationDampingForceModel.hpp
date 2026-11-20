@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef RadiationDampingForceModel_HPP_
-#define RadiationDampingForceModel_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/macros.hpp>
@@ -43,5 +42,3 @@ private:
     class Impl;
     std::unique_ptr<Impl> pimpl;
 };
-
-#endif /* RadiationDampingForceModel_HPP_ */

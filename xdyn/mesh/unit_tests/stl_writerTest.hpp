@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef STL_WRITERTEST_HPP_
-#define STL_WRITERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     stl_writerTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* STL_WRITERTEST_HPP_ */

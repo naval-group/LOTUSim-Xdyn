@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLSPEED_HPP_
-#define YAMLSPEED_HPP_
+#pragma once
 
 #include <string>
 
@@ -20,5 +19,3 @@ struct YamlSpeed {
     double q{0};
     double r{0};
 };
-
-#endif /* YAMLSPEED_HPP_ */

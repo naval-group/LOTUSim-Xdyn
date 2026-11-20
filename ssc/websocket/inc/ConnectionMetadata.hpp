@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef CONNECTION_METADATA_HPP_
-#define CONNECTION_METADATA_HPP_
+#pragma once
 
 #include <list>
 #include <websocketpp/client.hpp>
@@ -38,5 +37,3 @@ private:
     std::string error_reason;
     std::vector<std::string> messages;
 };
-
-#endif /* CONNECTION_METADATA_HPP_ */

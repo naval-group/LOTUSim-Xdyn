@@ -1,5 +1,4 @@
-#ifndef MESH_HPP
-#define MESH_HPP
+#pragma once
 
 #include <memory>
 #include <ssc/macros.hpp>
@@ -98,5 +97,3 @@ public:
 
 using MeshPtr = std::shared_ptr<Mesh>;
 using const_MeshPtr = std::shared_ptr<const Mesh>;
-
-#endif  // MESH_HPP

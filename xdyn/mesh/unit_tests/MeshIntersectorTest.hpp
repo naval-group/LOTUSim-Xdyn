@@ -1,5 +1,4 @@
-#ifndef MESH_INTERSECTOR_TEST_HPP
-#define MESH_INTERSECTOR_TEST_HPP
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -11,5 +10,3 @@ protected:
     MeshIntersectorTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif

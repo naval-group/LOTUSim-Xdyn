@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef STRING2VECTOR_HPP_
-#define STRING2VECTOR_HPP_
+#pragma once
 
 #include <cstring>  //memcpy
 #include <string>
@@ -32,5 +31,3 @@ typename std::vector<T> convert_string_to_vector(const std::string& s)
     }
     return res;
 }
-
-#endif /* STRING2VECTOR_HPP_ */

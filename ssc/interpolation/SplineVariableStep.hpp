@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef SPLINEVARIABLESTEP_HPP_
-#define SPLINEVARIABLESTEP_HPP_
+#pragma once
 
 #include <memory>
 #include <vector>
@@ -58,5 +57,3 @@ private:
 };
 }  // namespace interpolation
 }  // namespace ssc
-
-#endif /* SPLINEVARIABLESTEP_HPP_ */

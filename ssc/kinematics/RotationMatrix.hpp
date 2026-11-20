@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef ROTATIONMATRIX_HPP_
-#define ROTATIONMATRIX_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 
@@ -15,5 +14,3 @@ namespace kinematics {
 using RotationMatrix = Eigen::Matrix<double, 3, 3>;
 }
 }  // namespace ssc
-
-#endif /* ROTATIONMATRIX_HPP_ */

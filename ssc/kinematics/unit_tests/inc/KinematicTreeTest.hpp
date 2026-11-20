@@ -1,5 +1,4 @@
-#ifndef KINEMATICTREETEST_HPP_
-#define KINEMATICTREETEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -9,5 +8,3 @@ protected:
     KinematicTreeTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* KINEMATICTREETEST_HPP_ */

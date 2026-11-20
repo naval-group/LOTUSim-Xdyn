@@ -5,8 +5,7 @@
  *      Author: sirehna
  */
 
-#ifndef OBSERVERS_AND_API_INC_CONFBUILDER_HPP_
-#define OBSERVERS_AND_API_INC_CONFBUILDER_HPP_
+#pragma once
 
 #include <string>
 
@@ -20,4 +19,3 @@ public:
     Sim sim;
     const double Tmax;
 };
-#endif /* OBSERVERS_AND_API_INC_CONFBUILDER_HPP_ */

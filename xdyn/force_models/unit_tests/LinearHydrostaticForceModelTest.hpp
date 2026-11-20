@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef LINEARHYDROSTATICFORCEMODELTEST_HPP_
-#define LINEARHYDROSTATICFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     LinearHydrostaticForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* LINEARHYDROSTATICFORCEMODELTEST_HPP_ */

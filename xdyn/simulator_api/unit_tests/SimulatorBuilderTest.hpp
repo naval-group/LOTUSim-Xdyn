@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SIMULATORBUILDERTEST_HPP_
-#define SIMULATORBUILDERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -24,5 +23,3 @@ protected:
     const YamlSimulatorInput& input;
     SimulatorBuilder builder;
 };
-
-#endif /* SIMULATORBUILDERTEST_HPP_ */

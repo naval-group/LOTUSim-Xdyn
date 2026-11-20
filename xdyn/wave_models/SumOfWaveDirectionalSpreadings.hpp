@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef SUMOFWAVEDIRECTIONALSPREADINGS_HPP_
-#define SUMOFWAVEDIRECTIONALSPREADINGS_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/macros.hpp>
@@ -40,5 +39,3 @@ private:
     SumOfWaveDirectionalSpreadings();  // Disabled
     std::vector<std::shared_ptr<WaveDirectionalSpreading>> terms;
 };
-
-#endif /* SUMOFWAVEDIRECTIONALSPREADINGS_HPP_ */

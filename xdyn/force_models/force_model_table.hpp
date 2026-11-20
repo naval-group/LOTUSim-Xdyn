@@ -2,8 +2,7 @@
  * force_model_table.hpp
  */
 
-#ifndef FORCE_MODEL_TABLE_HPP_
-#define FORCE_MODEL_TABLE_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -19,5 +18,3 @@ using ForceModelFactory = ForcePtr (*)(
 ForceModelFactory find_force_model(const std::string& name);
 
 std::vector<std::string> force_model_names();
-
-#endif /* FORCE_MODEL_TABLE_HPP_ */

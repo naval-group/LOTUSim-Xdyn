@@ -4,8 +4,7 @@
  * Base class for underwater current models, following the WindModel pattern.
  */
 
-#ifndef ENVIRONMENT_MODELS_INC_UWCURRENTMODEL_HPP_
-#define ENVIRONMENT_MODELS_INC_UWCURRENTMODEL_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <memory>
@@ -23,5 +22,3 @@ public:
         const double t,
         const double wave_height) const = 0;
 };
-
-#endif /* ENVIRONMENT_MODELS_INC_UWCURRENTMODEL_HPP_ */

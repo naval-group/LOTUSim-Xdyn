@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef PIECEWISECONSTANTVARIABLESTEPTEST_HPP_
-#define PIECEWISECONSTANTVARIABLESTEPTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     PiecewiseConstantVariableStepTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* PIECEWISECONSTANTVARIABLESTEPTEST_HPP_ */

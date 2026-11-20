@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef ALMOST_EQUALTEST_HPP_
-#define ALMOST_EQUALTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -20,5 +19,3 @@ protected:
     double five_ULP_less(double x) const;
     double five_ULP_more(double x) const;
 };
-
-#endif /* ALMOST_EQUALTEST_HPP_ */

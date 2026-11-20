@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MANEUVERING_COMPILERTEST_HPP_
-#define MANEUVERING_COMPILERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     maneuvering_parserTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* MANEUVERING_COMPILERTEST_HPP_ */

@@ -1,5 +1,4 @@
-#ifndef XDYN_PARSE_UNIT_VALUE_HPP_
-#define XDYN_PARSE_UNIT_VALUE_HPP_
+#pragma once
 
 #include <yaml-cpp/yaml.h>
 
@@ -18,5 +17,3 @@ void parse_uv(const YAML::Node& node, double& d);
 void parse_uv(const YAML::Node& node, std::vector<double>& d);
 }  // namespace yaml_parser
 }  // namespace xdyn
-
-#endif /* XDYN_PARSE_UNIT_VALUE_HPP_ */

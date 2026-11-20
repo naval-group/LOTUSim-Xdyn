@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef JONSWAPSPECTRUM_HPP_
-#define JONSWAPSPECTRUM_HPP_
+#pragma once
 
 #include "xdyn/wave_models/WaveSpectralDensity.hpp"
 
@@ -59,5 +58,3 @@ private:
     double sigma_b;
     double coeff;
 };
-
-#endif /* JONSWAPSPECTRUM_HPP_ */

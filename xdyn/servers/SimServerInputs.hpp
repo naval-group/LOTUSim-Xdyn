@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef OBSERVERS_AND_API_INC_SIMSERVERINPUTS_HPP_
-#define OBSERVERS_AND_API_INC_SIMSERVERINPUTS_HPP_
+#pragma once
 
 struct YamlSimServerInputs;
 
@@ -31,5 +30,3 @@ struct SimServerInputs {
 private:
     SimServerInputs();  // Disabled
 };
-
-#endif /* OBSERVERS_AND_API_INC_SIMSERVERINPUTS_HPP_ */

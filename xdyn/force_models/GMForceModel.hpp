@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GMFORCEMODEL_HPP_
-#define GMFORCEMODEL_HPP_
+#pragma once
 
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/ImmersedSurfaceForceModel.hpp"
@@ -64,5 +63,3 @@ private:
     mutable double GM;
     mutable double GZ;
 };
-
-#endif /* GMFORCEMODEL_HPP_ */

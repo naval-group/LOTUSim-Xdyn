@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef XDYNFORCSCOMMANDLINEARGUMENTS_HPP_
-#define XDYNFORCSCOMMANDLINEARGUMENTS_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -26,5 +25,3 @@ struct XdynForCSCommandLineArguments {
     bool show_websocket_debug_information{false};
     bool grpc{false};
 };
-
-#endif /* XDYNFORCSCOMMANDLINEARGUMENTS_HPP_ */

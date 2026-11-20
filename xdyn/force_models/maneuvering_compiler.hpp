@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MANEUVERING_COMPILER_HPP_
-#define MANEUVERING_COMPILER_HPP_
+#pragma once
 
 #include "ManeuveringInternal.hpp"
 
@@ -15,5 +14,3 @@ NodePtr compile(const std::string& expression, const YamlRotation& rot);
 std::string print(const std::string& expression);
 double get_Tmax(const NodePtr& node);
 }  // namespace maneuvering
-
-#endif /* MANEUVERING_COMPILER_HPP_ */

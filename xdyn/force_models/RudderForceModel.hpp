@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef RUDDERFORCEMODEL_HPP_
-#define RUDDERFORCEMODEL_HPP_
+#pragma once
 
 #include <memory>
 
@@ -223,5 +222,3 @@ private:
     /// Rudder tensor in NED frame
     std::unique_ptr<Wrench> m_rudder_wrench_NED_frame_at_G;
 };
-
-#endif /* RUDDERFORCEMODEL_HPP_ */

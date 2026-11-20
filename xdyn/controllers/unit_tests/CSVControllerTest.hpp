@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef CSVCONTROLLERTEST_HPP_
-#define CSVCONTROLLERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -20,5 +19,3 @@ protected:
     TempFile csv;
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* CSVCONTROLLERTEST_HPP_ */

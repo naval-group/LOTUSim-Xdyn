@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DAMPINGFORCEMODEL_HPP_
-#define DAMPINGFORCEMODEL_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 
@@ -39,5 +38,3 @@ private:
     /// 6x6 matrix corresponding to the quadratic damping matrix expressed in the body frame
     Eigen::Matrix<double, 6, 6> D;
 };
-
-#endif /* DAMPINGFORCEMODEL_HPP_ */

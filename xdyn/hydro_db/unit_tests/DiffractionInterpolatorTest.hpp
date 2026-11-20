@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DIFFRACTIONINTERPOLATORTEST_HPP_
-#define DIFFRACTIONINTERPOLATORTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     DiffractionInterpolatorTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* DIFFRACTIONINTERPOLATORTEST_HPP_ */

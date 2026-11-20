@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef PIECEWISECONSTANTVARIABLESTEP_HPP_
-#define PIECEWISECONSTANTVARIABLESTEP_HPP_
+#pragma once
 
 #include <vector>
 
@@ -112,5 +111,3 @@ private:
 };
 }  // namespace interpolation
 }  // namespace ssc
-
-#endif /* PIECEWISECONSTANTVARIABLESTEP_HPP_ */

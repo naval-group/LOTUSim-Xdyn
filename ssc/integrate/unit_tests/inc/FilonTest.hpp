@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef FILONTEST_HPP_
-#define FILONTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     FilonTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* FILONTEST_HPP_ */

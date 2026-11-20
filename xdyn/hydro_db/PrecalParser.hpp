@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef PRECALPARSER_HPP_
-#define PRECALPARSER_HPP_
+#pragma once
 
 #include <boost/variant.hpp>
 
@@ -127,5 +126,3 @@ private:
     std::vector<double> directions;
     std::vector<std::pair<size_t, double>> sorted_indexed_frequencies;
 };
-
-#endif

@@ -1,5 +1,4 @@
-#ifndef JSONOBSERVERTEST_HPP_
-#define JSONOBSERVERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -10,5 +9,3 @@ protected:
     JsonObserverTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif

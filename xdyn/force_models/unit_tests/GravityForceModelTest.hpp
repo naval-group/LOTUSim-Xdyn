@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GRAVITYFORCEMODELTEST_HPP_
-#define GRAVITYFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     GravityForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* GRAVITYFORCEMODELTEST_HPP_ */

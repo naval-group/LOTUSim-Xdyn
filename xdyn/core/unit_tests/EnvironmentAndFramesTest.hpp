@@ -5,11 +5,8 @@
  *      Author: mcharlou2016
  */
 
-#ifndef CORE_UNIT_TESTS_INC_ENVIRONMENTANDFRAMESTEST_HPP_
-#define CORE_UNIT_TESTS_INC_ENVIRONMENTANDFRAMESTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 
 class EnvironmentAndFramesTest : public ::testing::Test {};
-
-#endif /* CORE_UNIT_TESTS_INC_ENVIRONMENTANDFRAMESTEST_HPP_ */

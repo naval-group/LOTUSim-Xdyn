@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef TEXTFILEREADERTEST_HPP_
-#define TEXTFILEREADERTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     TextFileReaderTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* TEXTFILEREADERTEST_HPP_ */

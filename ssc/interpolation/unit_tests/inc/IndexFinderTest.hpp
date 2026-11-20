@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef INDEXFINDERTEST_HPP_
-#define INDEXFINDERTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     IndexFinderTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* INDEXFINDERTEST_HPP_ */

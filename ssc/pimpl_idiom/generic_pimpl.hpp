@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef GENERIC_PIMPL_HPP_
-#define GENERIC_PIMPL_HPP_
+#pragma once
 
 // From http://herbsutter.com/gotw/_101/
 
@@ -25,5 +24,3 @@ public:
     T* operator->();
     T& operator*();
 };
-
-#endif /* GENERIC_PIMPL_HPP_ */

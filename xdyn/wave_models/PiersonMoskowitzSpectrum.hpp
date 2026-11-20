@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef PIERSONMOSKOWITZSPECTRUM_HPP_
-#define PIERSONMOSKOWITZSPECTRUM_HPP_
+#pragma once
 
 #include "JonswapSpectrum.hpp"
 
@@ -42,5 +41,3 @@ public:
 private:
     PiersonMoskowitzSpectrum();  // Disabled
 };
-
-#endif /* PIERSONMOSKOWITZSPECTRUM_HPP_ */

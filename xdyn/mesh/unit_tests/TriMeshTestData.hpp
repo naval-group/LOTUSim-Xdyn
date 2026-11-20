@@ -1,5 +1,4 @@
-#ifndef TRIMESHTESTDATA_HPP
-#define TRIMESHTESTDATA_HPP
+#pragma once
 
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 
@@ -19,5 +18,3 @@ VectorOfVectorOfPoints
 tetrahedron_clockwise(const double a, const double x0, const double y0, const double z0);
 VectorOfVectorOfPoints L();
 VectorOfVectorOfPoints U();
-
-#endif

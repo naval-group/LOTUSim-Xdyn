@@ -1,5 +1,4 @@
-#ifndef OBSERVERS_AND_API_INC_SIMULATIONSERVEROBSERVER_HPP_
-#define OBSERVERS_AND_API_INC_SIMULATIONSERVEROBSERVER_HPP_
+#pragma once
 
 #include "xdyn/core/Observer.hpp"
 #include "xdyn/input/YamlState.hpp"
@@ -25,5 +24,3 @@ private:
     void flush_after_write() override;
     void flush_value_during_write() override;
 };
-
-#endif /* OBSERVERS_AND_API_INC_SIMULATIONSERVEROBSERVER_HPP_ */

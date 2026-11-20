@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MESH_MANIPULATIONSTEST_HPP_
-#define MESH_MANIPULATIONSTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -20,5 +19,3 @@ protected:
     Matrix3x get_rectangle(const double w, const double h) const;
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* MESH_MANIPULATIONSTEST_HPP_ */

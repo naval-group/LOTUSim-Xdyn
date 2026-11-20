@@ -4,8 +4,7 @@
  * For the tests that give their one body its mesh directly rather than through the YAML.
  */
 
-#ifndef SIM_WITH_MESH_HPP_
-#define SIM_WITH_MESH_HPP_
+#pragma once
 
 #include <optional>
 #include <string>
@@ -48,5 +47,3 @@ inline Sim sim_with_mesh(
 {
     return sim_with_mesh(yaml, read_stl(stl), t0, commands);
 }
-
-#endif /* SIM_WITH_MESH_HPP_ */

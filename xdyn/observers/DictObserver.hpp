@@ -1,5 +1,4 @@
-#ifndef DICTOBSERVER_HPP_
-#define DICTOBSERVER_HPP_
+#pragma once
 
 #include <map>
 #include <sstream>
@@ -47,5 +46,3 @@ private:
     void serializeDictMap2Wrenches();
     void serializeDictSurfaceElevationGrid();
 };
-
-#endif

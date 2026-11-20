@@ -1,5 +1,4 @@
-#ifndef ERRORREPORTER_HPP
-#define ERRORREPORTER_HPP
+#pragma once
 
 #include <functional>
 #include <sstream>
@@ -44,5 +43,3 @@ private:
     std::stringstream ss;
     Status status{Status::OK};
 };
-
-#endif

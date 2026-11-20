@@ -1,5 +1,4 @@
-#ifndef HDF5WAVESPECTRUMOBSERVER_HPP_
-#define HDF5WAVESPECTRUMOBSERVER_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -23,5 +22,3 @@ void hdf5WaveSpectrumObserver(
     const std::string& fileName,
     const std::string& datasetName,
     const FlatDiscreteDirectionalWaveSpectrum& s);
-
-#endif

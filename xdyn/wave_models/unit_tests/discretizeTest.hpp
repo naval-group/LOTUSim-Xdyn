@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DISCRETIZETEST_HPP_
-#define DISCRETIZETEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -18,5 +17,3 @@ protected:
     std::vector<double> random_increasing_vector_of_size(const size_t n) const;
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* DISCRETIZETEST_HPP_ */

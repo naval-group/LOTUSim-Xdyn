@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef RECTANGLETEST_HPP_
-#define RECTANGLETEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     RectangleTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* RECTANGLETEST_HPP_ */

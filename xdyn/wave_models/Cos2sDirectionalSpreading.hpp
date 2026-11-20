@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef COS2SDIRECTIONALSPREADING_HPP_
-#define COS2SDIRECTIONALSPREADING_HPP_
+#pragma once
 
 #include "xdyn/wave_models/WaveDirectionalSpreading.hpp"
 
@@ -36,5 +35,3 @@ private:
     double s;
     double Fs{0};
 };
-
-#endif /* COS2SDIRECTIONALSPREADING_HPP_ */

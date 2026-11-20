@@ -1,5 +1,4 @@
-#ifndef RAOINTERPOLATOR_HPP_
-#define RAOINTERPOLATOR_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <ssc/interpolation.hpp>
@@ -74,5 +73,3 @@ public:
     Eigen::Vector3d rao_calculation_point;
     bool use_encounter_period;
 };
-
-#endif

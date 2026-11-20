@@ -1,5 +1,4 @@
-#ifndef CSVLINEBYLINEREADERHPP
-#define CSVLINEBYLINEREADERHPP
+#pragma once
 
 #include <fstream>
 #include <unordered_map>
@@ -76,5 +75,3 @@ private:
     const DateValues zero;
     double max_date_so_far;
 };
-
-#endif  // CSVLINEBYLINEREADERHPP

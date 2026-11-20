@@ -1,5 +1,4 @@
-#ifndef POINTMATRIX_HPP_
-#define POINTMATRIX_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <memory>
@@ -30,5 +29,3 @@ void swap(PointMatrix& one, PointMatrix& the_other) noexcept;
 using PointMatrixPtr = std::shared_ptr<PointMatrix>;
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif

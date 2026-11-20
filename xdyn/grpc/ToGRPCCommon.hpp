@@ -1,5 +1,4 @@
-#ifndef GRPC_INC_TOGRPCCOMMON_HPP_
-#define GRPC_INC_TOGRPCCOMMON_HPP_
+#pragma once
 
 #include <grpcpp/grpcpp.h>
 
@@ -18,5 +17,3 @@ void copy_from_double_vector(
 void copy_from_string_vector(
     const std::vector<std::string>& origin,
     ::google::protobuf::RepeatedPtrField<std::string>* destination);
-
-#endif /* GRPC_INC_TOGRPCCOMMON_HPP_ */

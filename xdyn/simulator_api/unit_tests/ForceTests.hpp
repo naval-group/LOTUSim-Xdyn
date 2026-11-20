@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef FORCETESTS_HPP_
-#define FORCETESTS_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -31,5 +30,3 @@ protected:
     std::string get_diffraction_conf(const double x, const double y, const double z) const;
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* FORCETESTS_HPP_ */

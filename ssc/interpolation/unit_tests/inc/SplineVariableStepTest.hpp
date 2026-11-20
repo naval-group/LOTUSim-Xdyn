@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef SPLINEVARIABLESTEPTEST_HPP_
-#define SPLINEVARIABLESTEPTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     SplineVariableStepTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* SPLINEVARIABLESTEPTEST_HPP_ */

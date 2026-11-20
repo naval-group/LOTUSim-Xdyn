@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef AIRY_HPP_
-#define AIRY_HPP_
+#pragma once
 
 #include <ssc/kinematics.hpp>
 
@@ -113,5 +112,3 @@ private:
         const double t                   //!< Current time instant (in seconds)
     ) const override;
 };
-
-#endif /* AIRY_HPP_ */

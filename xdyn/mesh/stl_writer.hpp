@@ -1,5 +1,4 @@
-#ifndef STL_WRITER_HPP_
-#define STL_WRITER_HPP_
+#pragma once
 
 #include <ostream>
 #include <string>
@@ -13,5 +12,3 @@ std::string write_stl(const VectorOfVectorOfPoints& mesh);
 /**  \brief Writes a mesh to output stream, in binary STL format
  */
 void write_binary_stl(const VectorOfVectorOfPoints& stl, std::ostream& os);
-
-#endif /* STL_WRITER_HPP_ */

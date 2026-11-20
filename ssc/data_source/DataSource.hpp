@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef DATASOURCE_HPP_
-#define DATASOURCE_HPP_
+#pragma once
 
 #include <memory>
 #include <set>
@@ -681,4 +680,3 @@ private:
 };
 }  // namespace data_source
 }  // namespace ssc
-#endif /* DATASOURCE_HPP_ */

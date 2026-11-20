@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef WAGENINGENCONTROLLEDFORCEMODEL_HPP_
-#define WAGENINGENCONTROLLEDFORCEMODEL_HPP_
+#pragma once
 
 #include "AbstractWageningen.hpp"
 
@@ -63,5 +62,3 @@ private:
     /// Exponents for number of blades for Kq for the Wageningen B-series
     const size_t vq[NB_COEFF_KQ];
 };
-
-#endif /* WAGENINGENCONTROLLEDFORCEMODEL_HPP_ */

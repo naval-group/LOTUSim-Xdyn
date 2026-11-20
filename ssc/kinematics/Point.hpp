@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef POINT_HPP_
-#define POINT_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <ostream>
@@ -70,5 +69,3 @@ std::ostream& operator<<(std::ostream& os, const Point& P);
 void swap(Point& a, Point& b) noexcept;  // provide non-member for ADL
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif /* POINT_HPP_ */

@@ -16,8 +16,7 @@
  * over these templates due to C++ overload resolution rules.
  */
 
-#ifndef YAML_COMPAT_H_
-#define YAML_COMPAT_H_
+#pragma once
 
 #include <yaml-cpp/yaml.h>
 
@@ -63,5 +62,3 @@ inline void operator>>(const YAML::Node& node, std::vector<T>& vec)
         vec.push_back(std::move(val));
     }
 }
-
-#endif /* YAML_COMPAT_H_ */

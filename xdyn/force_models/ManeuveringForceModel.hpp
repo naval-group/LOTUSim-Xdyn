@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MANEUVERINGFORCEMODEL_HPP_
-#define MANEUVERINGFORCEMODEL_HPP_
+#pragma once
 
 #include <map>
 #include <memory>
@@ -46,5 +45,3 @@ private:
     std::map<std::string, maneuvering::NodePtr> m;
     std::shared_ptr<ssc::data_source::DataSource> ds;
 };
-
-#endif /* MANEUVERINGFORCEMODEL_HPP_ */

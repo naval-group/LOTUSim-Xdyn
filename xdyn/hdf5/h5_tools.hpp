@@ -1,5 +1,4 @@
-#ifndef H5_TOOLS_HPP
-#define H5_TOOLS_HPP
+#pragma once
 
 #include <iostream>
 #include <sstream>
@@ -182,5 +181,3 @@ H5::H5File openEmptyHdf5File(const std::string& filename);
  */
 H5::H5File openOrCreateAHdf5File(const std::string& filename);
 }  // namespace H5_Tools
-
-#endif

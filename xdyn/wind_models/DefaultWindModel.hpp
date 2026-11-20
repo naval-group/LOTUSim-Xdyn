@@ -5,8 +5,7 @@
  *      Author: mcharlou2016
  */
 
-#ifndef ENVIRONMENT_MODELS_INC_DEFAULTWINDMODEL_HPP_
-#define ENVIRONMENT_MODELS_INC_DEFAULTWINDMODEL_HPP_
+#pragma once
 
 #include <string>
 
@@ -22,5 +21,3 @@ public:
     static std::string model_name();
     static int parse(const std::string&);
 };
-
-#endif /* ENVIRONMENT_MODELS_INC_DEFAULTWINDMODEL_HPP_ */

@@ -2,8 +2,7 @@
  * EkmanUWCurrentTest.hpp
  */
 
-#ifndef EKMANUWCURRENTTEST_HPP_
-#define EKMANUWCURRENTTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -14,5 +13,3 @@ protected:
     EkmanUWCurrentTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* EKMANUWCURRENTTEST_HPP_ */

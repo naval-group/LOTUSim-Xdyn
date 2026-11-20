@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef LINEARFROUDEKRYLOVFORCEMODELTEST_HPP_
-#define LINEARFROUDEKRYLOVFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -18,5 +17,3 @@ protected:
     double small_relative_error(const double val) const;
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* LINEARFROUDEKRYLOVFORCEMODELTEST_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: fbickert
  */
 
-#ifndef MMGPROPELLERFORCEMODELTEST_HPP_
-#define MMGPROPELLERFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -19,5 +18,3 @@ protected:
     ssc::random_data_generator::DataGenerator a;
     EnvironmentAndFrames get_env();
 };
-
-#endif /* MMGPROPELLERFORCEMODELTEST_HPP_ */

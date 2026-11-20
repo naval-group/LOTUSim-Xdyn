@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef VALIDATEAGAINSTCSVTEST_HPP_
-#define VALIDATEAGAINSTCSVTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     CSVFileReaderTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* VALIDATEAGAINSTCSVTEST_HPP_ */

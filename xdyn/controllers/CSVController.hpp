@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef CSVCONTROLLER_HPP_
-#define CSVCONTROLLER_HPP_
+#pragma once
 
 #include <map>
 #include <string>
@@ -86,5 +85,3 @@ private:
     double tstart;
     bool got_tstart{false};
 };
-
-#endif /* CSVCONTROLLER_HPP_ */

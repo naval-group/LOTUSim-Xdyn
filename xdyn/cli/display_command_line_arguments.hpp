@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef EXECUTABLES_INC_DISPLAY_COMMAND_LINE_ARGUMENTS_HPP_
-#define EXECUTABLES_INC_DISPLAY_COMMAND_LINE_ARGUMENTS_HPP_
+#pragma once
 
 #include <fstream>  // std::cout
 #include <string>
@@ -32,5 +31,3 @@ void print_usage(
 BooleanArguments parse_input(int argc, char** argv, const po::options_description& desc);
 po::options_description assets_path_option(std::string& assets_path);
 void copy_stream(const std::ostream& from_stream, std::ostream& to_stream);
-
-#endif /* EXECUTABLES_INC_DISPLAY_COMMAND_LINE_ARGUMENTS_HPP_ */

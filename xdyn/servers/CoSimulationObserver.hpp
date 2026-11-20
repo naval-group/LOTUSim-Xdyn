@@ -1,5 +1,4 @@
-#ifndef OBSERVERS_AND_API_COSIMULATIONOBSERVER_HPP_
-#define OBSERVERS_AND_API_COSIMULATIONOBSERVER_HPP_
+#pragma once
 
 #include "SimulationServerObserver.hpp"
 
@@ -15,5 +14,3 @@ private:
 
     const std::string body_name;
 };
-
-#endif /* OBSERVERS_AND_API_COSIMULATIONOBSERVER_HPP_ */

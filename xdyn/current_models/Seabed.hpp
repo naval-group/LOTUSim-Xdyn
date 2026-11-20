@@ -4,8 +4,7 @@
  * Seabed height map with bilinear interpolation, read from a grey-level image.
  */
 
-#ifndef SEABED_HPP_
-#define SEABED_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <map>
@@ -35,5 +34,3 @@ private:
     double yoffset;
     InterpolationWeights calculateWeights(const double, const double) const;
 };
-
-#endif /* SEABED_HPP_ */

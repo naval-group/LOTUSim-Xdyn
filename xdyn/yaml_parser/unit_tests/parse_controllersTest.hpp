@@ -5,8 +5,7 @@
  *      Author: lincker
  */
 
-#ifndef PARSE_CONTROLLERSTEST_HPP_
-#define PARSE_CONTROLLERSTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     parse_controllersTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* PARSE_CONTROLLERSTEST_HPP_ */

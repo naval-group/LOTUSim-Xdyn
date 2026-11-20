@@ -17,18 +17,17 @@
  * - Telling which states are forced (forcing matrices)
  * @{ */
 
-#ifndef BLOCKEDDOF_HPP_
-    #define BLOCKEDDOF_HPP_
+#pragma once
 
-    #include <Eigen/Dense>
-    #include <map>
-    #include <memory>
-    #include <ssc/kinematics.hpp>
-    #include <string>
-    #include <vector>
+#include <Eigen/Dense>
+#include <map>
+#include <memory>
+#include <ssc/kinematics.hpp>
+#include <string>
+#include <vector>
 
-    #include "xdyn/core/StateLayout.hpp"
-    #include "xdyn/input/YamlBody.hpp"
+#include "xdyn/core/StateLayout.hpp"
+#include "xdyn/input/YamlBody.hpp"
 
 std::ostream& operator<<(std::ostream& os, const BlockableState& s);
 
@@ -128,7 +127,5 @@ private:
     struct Impl;
     std::shared_ptr<Impl> pimpl;
 };
-
-#endif /* BLOCKEDDOF_HPP_ */
 
 /** @} */

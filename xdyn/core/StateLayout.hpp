@@ -1,5 +1,4 @@
-#ifndef CORE_STATELAYOUT_HPP_
-#define CORE_STATELAYOUT_HPP_
+#pragma once
 
 #include <cstddef>
 #include <stdexcept>
@@ -118,5 +117,3 @@ private:
 
 using BodyStateView = BodyStateViewOf<StateType>;
 using ConstBodyStateView = BodyStateViewOf<const StateType>;
-
-#endif /* CORE_STATELAYOUT_HPP_ */

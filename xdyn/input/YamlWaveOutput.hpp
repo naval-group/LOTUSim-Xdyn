@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef EXTERNAL_DATA_STRUCTURES_INC_YAMLWAVEOUTPUT_HPP_
-#define EXTERNAL_DATA_STRUCTURES_INC_YAMLWAVEOUTPUT_HPP_
+#pragma once
 
 #include <string>
 
@@ -27,5 +26,3 @@ struct YamlWaveOutput {
     /// Discretization of the mesh along the y axis (number of different x values)
     size_t ny{0};
 };
-
-#endif /* EXTERNAL_DATA_STRUCTURES_INC_YAMLWAVEOUTPUT_HPP_ */

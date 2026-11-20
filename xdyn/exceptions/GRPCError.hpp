@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef EXCEPTIONS_INC_GRPCEXCEPTION_HPP_
-#define EXCEPTIONS_INC_GRPCEXCEPTION_HPP_
+#pragma once
 
 #include <ssc/exception_handling.hpp>
 
@@ -21,5 +20,3 @@ public:
     {
     }
 };
-
-#endif /* EXCEPTIONS_INC_GRPCEXCEPTION_HPP_ */

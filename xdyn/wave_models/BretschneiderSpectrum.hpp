@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef BRETSCHNEIDERSPECTRUM_HPP_
-#define BRETSCHNEIDERSPECTRUM_HPP_
+#pragma once
 
 #include "xdyn/wave_models/WaveSpectralDensity.hpp"
 
@@ -51,5 +50,3 @@ private:
     double Tp;
     double omega0;
 };
-
-#endif /* BRETSCHNEIDERSPECTRUM_HPP_ */

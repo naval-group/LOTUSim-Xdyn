@@ -1,7 +1,4 @@
-#ifndef MMGMANEUVERINGFORCEMODELTEST_HPP_
-#define MMGMANEUVERINGFORCEMODELTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 class MMGManeuveringForceModelTest : public ::testing::Test {};
-
-#endif /* MMGMANEUVERINGFORCEMODELTEST_HPP_ */

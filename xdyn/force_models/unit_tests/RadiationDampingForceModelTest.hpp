@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef RADIATIONDAMPINGFORCEMODELTEST_HPP_
-#define RADIATIONDAMPINGFORCEMODELTEST_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/macros.hpp>
@@ -27,5 +26,3 @@ protected:
 
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* RADIATIONDAMPINGFORCEMODELTEST_HPP_ */

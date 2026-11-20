@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef EXTRA_TEST_ASSERTIONS_HPP_
-#define EXTRA_TEST_ASSERTIONS_HPP_
+#pragma once
 
 #include <cmath>
 
@@ -24,5 +23,3 @@
     ASSERT_GT(                                           \
         std::abs((expected) - (actual)),                 \
         std::abs(expected) * (tol) > (tol) ? std::abs(expected) * (tol) : (tol))
-
-#endif /* EXTRA_TEST_ASSERTIONS_HPP_ */

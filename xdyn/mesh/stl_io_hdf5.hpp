@@ -1,5 +1,4 @@
-#ifndef STL_IO_HDF5_CPP_
-#define STL_IO_HDF5_CPP_
+#pragma once
 
 #include "H5Cpp.h"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
@@ -40,5 +39,3 @@ void writeMeshToHdf5File(
     const std::string& datasetName,
     const Matrix3x& nodes,
     const std::vector<Facet>& facets);
-
-#endif

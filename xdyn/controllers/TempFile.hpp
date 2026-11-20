@@ -1,5 +1,4 @@
-#ifndef TEMPFILEHPP
-#define TEMPFILEHPP
+#pragma once
 
 #include <fstream>
 #include <string>
@@ -24,5 +23,3 @@ private:
     std::string filename;
     std::ofstream csv;
 };
-
-#endif

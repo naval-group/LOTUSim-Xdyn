@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MANEUVERING_GRAMMAR_HPP_
-#define MANEUVERING_GRAMMAR_HPP_
+#pragma once
 
 #include <boost/version.hpp>
 
@@ -132,5 +131,3 @@ struct ArithmeticGrammar : qi::grammar<std::string::const_iterator, Expr(), Spac
     qi::rule<std::string::const_iterator, Identifier(), SpaceType> identifier;
 };
 }  // namespace maneuvering
-
-#endif /* MANEUVERING_GRAMMAR_HPP_ */

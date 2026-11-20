@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef RADIATIONDAMPINGBUILDER_HPP_
-#define RADIATIONDAMPINGBUILDER_HPP_
+#pragma once
 
 #include <functional>
 #include <vector>
@@ -133,5 +132,3 @@ private:
     TypeOfQuadrature type_of_quadrature_for_convolution;
     TypeOfQuadrature type_of_quadrature_for_cos_transform;
 };
-
-#endif /* RADIATIONDAMPINGBUILDER_HPP_ */

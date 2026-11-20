@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef HDB_PARSER_INTERNAL_DATA_STRUCTURES_HPP_
-#define HDB_PARSER_INTERNAL_DATA_STRUCTURES_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -60,5 +59,3 @@ struct AST {
     std::vector<ListOfMatrixSectionsWithId> lists_of_matrix_sections_with_id;
 };
 }  // namespace hdb
-
-#endif /* HDB_PARSER_INTERNAL_DATA_STRUCTURES_HPP_ */

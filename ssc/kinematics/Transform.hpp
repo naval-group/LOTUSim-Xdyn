@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef TRANSFORM_HPP_
-#define TRANSFORM_HPP_
+#pragma once
 
 #include <ostream>
 
@@ -70,5 +69,3 @@ std::ostream& operator<<(std::ostream& os, const Transform& T);
 Transform identity(const std::string& frame);
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif /* TRANSFORM_HPP_ */

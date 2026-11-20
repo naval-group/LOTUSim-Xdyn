@@ -1,5 +1,4 @@
-#ifndef FORCE_MODELS_INC_MMGMANOEUVRINGFORCEMODEL_HPP_
-#define FORCE_MODELS_INC_MMGMANOEUVRINGFORCEMODEL_HPP_
+#pragma once
 
 #include "xdyn/core/ForceModel.hpp"
 #include "xdyn/input/YamlCoordinates.hpp"
@@ -83,5 +82,3 @@ public:
 private:
     Input input;
 };
-
-#endif /* FORCE_MODELS_INC_MMGMANOEUVRINGFORCEMODEL_HPP_ */

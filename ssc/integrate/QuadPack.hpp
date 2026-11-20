@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef QUADPACK_HPP_
-#define QUADPACK_HPP_
+#pragma once
 
 #include "ssc/integrate/Integrator.hpp"
 
@@ -40,5 +39,3 @@ double integrand(void* obj, double* x)
 }
 }  // namespace integrate
 }  // namespace ssc
-
-#endif /* QUADPACK_HPP_ */

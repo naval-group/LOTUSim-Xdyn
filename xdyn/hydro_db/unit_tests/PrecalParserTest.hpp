@@ -5,11 +5,8 @@
  *      Author: cady
  */
 
-#ifndef PRECALPARSERTEST_HPP_
-#define PRECALPARSERTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 
 class PrecalParserTest : public ::testing::Test {};
-
-#endif /* PRECALPARSERTEST_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: jacquenot
  */
 
-#ifndef H5_INTERFACE_TESTS_HPP
-#define H5_INTERFACE_TESTS_HPP
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     H5InterfaceTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif

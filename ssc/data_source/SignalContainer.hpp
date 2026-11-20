@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef SIGNALCONTAINER_HPP_
-#define SIGNALCONTAINER_HPP_
+#pragma once
 
 #include <map>
 #include <typeinfo>
@@ -241,4 +240,3 @@ template <>
 void SignalContainer::coerce_type<PhysicalQuantity>(std::list<double>& ret) const;
 }  // namespace data_source
 }  // namespace ssc
-#endif /* SIGNALCONTAINER_HPP_ */

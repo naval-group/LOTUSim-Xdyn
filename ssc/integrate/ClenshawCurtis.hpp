@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef CLENSHAWCURTIS_HPP_
-#define CLENSHAWCURTIS_HPP_
+#pragma once
 
 #include "ssc/integrate/QuadPack.hpp"
 
@@ -38,5 +37,3 @@ private:
 };
 }  // namespace integrate
 }  // namespace ssc
-
-#endif /* CLENSHAWCURTIS_HPP_ */

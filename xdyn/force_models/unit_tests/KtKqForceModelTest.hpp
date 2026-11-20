@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef KTKQFORCEMODELTEST_HPP_
-#define KTKQFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     KtKqForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* KTKQFORCEMODELTEST_HPP_ */

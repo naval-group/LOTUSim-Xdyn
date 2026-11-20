@@ -5,8 +5,7 @@
  *      Author: fbickert
  */
 
-#ifndef MMGPROPELLERFORCEMODEL_HPP_
-#define MMGPROPELLERFORCEMODEL_HPP_
+#pragma once
 
 #include "AbstractWageningen.hpp"
 
@@ -85,4 +84,3 @@ private:
     /// maximum J value to have K_T>=0
     double m_Jmax;
 };
-#endif /* MMGPROPELLERFORCEMODEL_HPP */

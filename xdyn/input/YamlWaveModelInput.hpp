@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLWAVEMODELINPUT_HPP_
-#define YAMLWAVEMODELINPUT_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -140,5 +139,3 @@ struct YamlDefaultWaveModel {
     /// Defines what wave data is outputted during the simulation & how it is generated
     YamlWaveOutput output;
 };
-
-#endif /* YAMLWAVEMODELINPUT_HPP_ */

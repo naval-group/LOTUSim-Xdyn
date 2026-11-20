@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef STRETCHINGTEST_HPP_
-#define STRETCHINGTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     StretchingTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* STRETCHINGTEST_HPP_ */

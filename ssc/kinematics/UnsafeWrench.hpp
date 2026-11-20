@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef UNSAFEWRENCH_HPP_
-#define UNSAFEWRENCH_HPP_
+#pragma once
 
 #include "ssc/kinematics/Wrench.hpp"
 
@@ -38,5 +37,3 @@ public:
 };
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif /* UNSAFEWRENCH_HPP_ */

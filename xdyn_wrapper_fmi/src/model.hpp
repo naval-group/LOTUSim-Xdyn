@@ -1,5 +1,4 @@
-#ifndef XDYN_WRAPPER_FMI_MODEL_HPP
-#define XDYN_WRAPPER_FMI_MODEL_HPP
+#pragma once
 
 #include <array>
 #include <mutex>
@@ -72,5 +71,3 @@ std::string model_description(
     double dt,
     const std::string& solver);
 }  // namespace xdyn_fmu
-
-#endif

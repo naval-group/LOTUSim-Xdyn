@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef EXTERNAL_DATA_STRUCTURES_PARSERS_HPP_
-#define EXTERNAL_DATA_STRUCTURES_PARSERS_HPP_
+#pragma once
 
 #include "xdyn/input/YamlSimulatorInput.hpp"
 // The templates below extract with node >> value. That operator is a global-namespace
@@ -58,5 +57,3 @@ void parse_optional(const YAML::Node& node, const std::string& key, std::optiona
         opt = value;
     }
 }
-
-#endif /* EXTERNAL_DATA_STRUCTURES_PARSERS_HPP_ */

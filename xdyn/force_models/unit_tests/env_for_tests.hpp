@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef ENV_FOR_TESTS_HPP_
-#define ENV_FOR_TESTS_HPP_
+#pragma once
 
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 
@@ -15,5 +14,3 @@
 class WaveModel;
 
 EnvironmentAndFrames get_environment_and_frames(const std::shared_ptr<WaveModel>& wave_model);
-
-#endif /* ENV_FOR_TESTS_HPP_ */

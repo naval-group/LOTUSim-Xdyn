@@ -1,8 +1,5 @@
-#ifndef LISTOFOBSERVERSTEST_HPP_
-#define LISTOFOBSERVERSTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 
 class ListOfObserversTest : public ::testing::Test {};
-
-#endif

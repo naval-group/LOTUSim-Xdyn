@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLROTATION_HPP_
-#define YAMLROTATION_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -17,5 +16,3 @@ struct YamlRotation {
     std::string order_by;
     std::vector<std::string> convention;
 };
-
-#endif /* YAMLROTATION_HPP_ */

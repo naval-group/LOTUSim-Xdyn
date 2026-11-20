@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef PHYSICALQUANTITY_HPP_
-#define PHYSICALQUANTITY_HPP_
+#pragma once
 
 #include <list>
 #include <vector>
@@ -37,5 +36,3 @@ protected:
 };
 }  // namespace data_source
 }  // namespace ssc
-
-#endif /* PHYSICALQUANTITY_HPP_ */

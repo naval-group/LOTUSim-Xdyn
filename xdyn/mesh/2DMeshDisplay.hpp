@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DMESHDISPLAY_HPP_
-#define DMESHDISPLAY_HPP_
+#pragma once
 
 #include "ClosingFacetComputer.hpp"
 
@@ -44,5 +43,3 @@ std::vector<std::string> make_mesh(
     const std::vector<Line>& lines,
     const std::set<size_t>& idx_to_display);
 std::ostream& operator<<(std::ostream& os, const TestMesh& mesh);
-
-#endif /* DMESHDISPLAY_HPP_ */

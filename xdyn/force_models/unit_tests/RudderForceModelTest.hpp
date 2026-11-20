@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef RUDDERFORCEMODELTEST_HPP_
-#define RUDDERFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/macros.hpp>
 #include <ssc/random_data_generator/DataGenerator.hpp>
@@ -20,5 +19,3 @@ protected:
     EnvironmentAndFrames get_env();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* RUDDERFORCEMODELTEST_HPP_ */

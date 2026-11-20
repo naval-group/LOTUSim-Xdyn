@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef CORIOLIS_AND_CENTRIPETALTEST_HPP_
-#define CORIOLIS_AND_CENTRIPETALTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     coriolis_and_centripetalTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* CORIOLIS_AND_CENTRIPETALTEST_HPP_ */

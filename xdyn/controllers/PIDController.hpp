@@ -5,8 +5,7 @@
  *      Author: lincker
  */
 
-#ifndef PIDCONTROLLER_HPP_
-#define PIDCONTROLLER_HPP_
+#pragma once
 
 #include <ssc/solver.hpp>
 #include <string>
@@ -74,5 +73,3 @@ private:
     /// Previous value of the integral term
     double integral_term{0};
 };
-
-#endif /* PIDCONTROLLER_HPP_ */

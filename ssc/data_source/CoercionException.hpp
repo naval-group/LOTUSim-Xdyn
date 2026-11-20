@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef COERCIONEXCEPTION_HPP_
-#define COERCIONEXCEPTION_HPP_
+#pragma once
 
 #include "ssc/exception_handling/Exception.hpp"
 
@@ -25,5 +24,3 @@ public:
 };
 }  // namespace data_source
 }  // namespace ssc
-
-#endif /* COERCIONEXCEPTION_HPP_ */

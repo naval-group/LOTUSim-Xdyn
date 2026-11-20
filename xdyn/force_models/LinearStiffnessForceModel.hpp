@@ -1,5 +1,4 @@
-#ifndef LINEARSTIFFNESSFORCEMODEL_HPP_
-#define LINEARSTIFFNESSFORCEMODEL_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 #include <optional>
@@ -31,5 +30,3 @@ private:
     Eigen::Matrix<double, 6, 6> K;  //!< 6x6 linear stiffness matrix expressed in the body frame
     std::optional<YamlPosition> equilibrium_position;
 };
-
-#endif /* LINEARSTIFFNESSFORCEMODEL_HPP_ */

@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DEFAULTSURFACELEVATION_HPP_
-#define DEFAULTSURFACELEVATION_HPP_
+#pragma once
 
 #include <ssc/kinematics.hpp>
 
@@ -78,5 +77,3 @@ private:
 
     double zwave;
 };
-
-#endif /* DEFAULTSURFACELEVATION_HPP_ */

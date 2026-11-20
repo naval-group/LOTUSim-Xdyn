@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef INTEGRATOREXCEPTION_HPP_
-#define INTEGRATOREXCEPTION_HPP_
+#pragma once
 
 #include "ssc/exception_handling/Exception.hpp"
 
@@ -21,5 +20,3 @@ public:
     {
     }
 };
-
-#endif /* INTEGRATOREXCEPTION_HPP_ */

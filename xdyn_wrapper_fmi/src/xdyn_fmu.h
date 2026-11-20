@@ -1,5 +1,4 @@
-#ifndef XDYN_WRAPPER_FMI_XDYN_FMU_H
-#define XDYN_WRAPPER_FMI_XDYN_FMU_H
+#pragma once
 
 #include "fmi2Functions.h"
 
@@ -21,6 +20,4 @@ FMI2_Export const char* xdyn_fmu_error(void);
 
 #ifdef __cplusplus
 }
-#endif
-
 #endif

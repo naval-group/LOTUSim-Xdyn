@@ -1,3 +1,5 @@
+#pragma once
+
 #include "ssc/exception_handling/Exception.hpp"
 
 namespace ssc {

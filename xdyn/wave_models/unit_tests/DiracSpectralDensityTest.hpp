@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DIRACSPECTRALDENSITYTEST_HPP_
-#define DIRACSPECTRALDENSITYTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     DiracSpectralDensityTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* DIRACSPECTRALDENSITYTEST_HPP_ */

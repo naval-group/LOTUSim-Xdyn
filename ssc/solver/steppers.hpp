@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef STEPPERS_HPP_
-#define STEPPERS_HPP_
+#pragma once
 
 #include <boost/numeric/odeint/stepper/euler.hpp>
 #include <boost/numeric/odeint/stepper/runge_kutta4.hpp>
@@ -20,5 +19,3 @@ using RK4Stepper = ::boost::numeric::odeint::runge_kutta4<std::vector<double>>;
 using RKCK = ::boost::numeric::odeint::runge_kutta_cash_karp54<std::vector<double>>;
 }  // namespace solver
 }  // namespace ssc
-
-#endif /* STEPPERS_HPP_ */

@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef RECTANGLE_HPP_
-#define RECTANGLE_HPP_
+#pragma once
 
 #include "ssc/integrate/Integrator.hpp"
 
@@ -22,4 +21,3 @@ private:
 };
 }  // namespace integrate
 }  // namespace ssc
-#endif /* RECTANGLE_HPP_ */

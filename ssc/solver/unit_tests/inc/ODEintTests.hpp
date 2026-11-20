@@ -1,5 +1,4 @@
-#ifndef ODEINTTESTS_HPP_
-#define ODEINTTESTS_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -9,5 +8,3 @@ protected:
     ODEintTests();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* ODEINTTESTS_HPP_ */

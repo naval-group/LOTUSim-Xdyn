@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef WAGENINGENCONTROLLEDFORCEMODELTEST_HPP_
-#define WAGENINGENCONTROLLEDFORCEMODELTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     WageningenControlledForceModelTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* WAGENINGENCONTROLLEDFORCEMODELTEST_HPP_ */

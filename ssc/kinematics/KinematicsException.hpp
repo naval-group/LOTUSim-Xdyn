@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef KINEMATICSEXCEPTION_HPP_
-#define KINEMATICSEXCEPTION_HPP_
+#pragma once
 
 #include "ssc/exception_handling/Exception.hpp"
 
@@ -25,5 +24,3 @@ public:
 };
 }  // namespace kinematics
 }  // namespace ssc
-
-#endif /* KINEMATICSEXCEPTION_HPP_ */

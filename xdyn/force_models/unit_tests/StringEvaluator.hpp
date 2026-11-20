@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef STRINGEVALUATOR_HPP_
-#define STRINGEVALUATOR_HPP_
+#pragma once
 
 #include <sstream>
 
@@ -41,5 +40,3 @@ template <>
 void StringEvaluator::operator()(const maneuvering::FunctionCall& d);
 template <>
 void StringEvaluator::operator()(const maneuvering::Atom& d);
-
-#endif /* STRINGEVALUATOR_HPP_ */

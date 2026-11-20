@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GZTYPES_HPP_
-#define GZTYPES_HPP_
+#pragma once
 
 #include <Eigen/Dense>
 
@@ -19,5 +18,3 @@ struct Resultant {
     double gz{0};
 };
 }  // namespace GZ
-
-#endif /* GZTYPES_HPP_ */

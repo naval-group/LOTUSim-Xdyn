@@ -2,8 +2,7 @@
  * current_model_table.hpp
  */
 
-#ifndef CURRENT_MODEL_TABLE_HPP_
-#define CURRENT_MODEL_TABLE_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -16,5 +15,3 @@ using UWCurrentModelFactory = UWCurrentModelPtr (*)(const std::string& yaml);
 UWCurrentModelFactory find_current_model(const std::string& name);
 
 std::vector<std::string> current_model_names();
-
-#endif /* CURRENT_MODEL_TABLE_HPP_ */

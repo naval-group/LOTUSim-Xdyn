@@ -1,5 +1,4 @@
-#ifndef EXCEPTIONS_INC_NUMERICALERROREXCEPTION_HPP_
-#define EXCEPTIONS_INC_NUMERICALERROREXCEPTION_HPP_
+#pragma once
 
 #include <ssc/exception_handling.hpp>
 
@@ -14,5 +13,3 @@ public:
     {
     }
 };
-
-#endif  // EXCEPTIONS_INC_NUMERICALERROREXCEPTION_HPP_

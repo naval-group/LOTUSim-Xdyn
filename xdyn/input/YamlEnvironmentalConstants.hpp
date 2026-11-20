@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLENVIRONMENTALCONSTANTS_HPP_
-#define YAMLENVIRONMENTALCONSTANTS_HPP_
+#pragma once
 
 #include <optional>
 
@@ -16,5 +15,3 @@ struct YamlEnvironmentalConstants {
     std::optional<double> rho_air;
     double nu{0};
 };
-
-#endif /* YAMLENVIRONMENTALCONSTANTS_HPP_ */

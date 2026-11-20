@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef DATASOURCEDRAWER_HPP_
-#define DATASOURCEDRAWER_HPP_
+#pragma once
 
 #include <map>
 #include <set>
@@ -69,4 +68,3 @@ private:
 };
 }  // namespace data_source
 }  // namespace ssc
-#endif /* DATASOURCEDRAWER_HPP_ */

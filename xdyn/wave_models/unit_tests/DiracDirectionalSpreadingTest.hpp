@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef DIRACDIRECTIONALSPREADINGTEST_HPP_
-#define DIRACDIRECTIONALSPREADINGTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     DiracDirectionalSpreadingTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* DIRACDIRECTIONALSPREADINGTEST_HPP_ */

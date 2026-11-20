@@ -1,5 +1,4 @@
-#ifndef WEBSOCKETOBSERVER_HPP_
-#define WEBSOCKETOBSERVER_HPP_
+#pragma once
 
 #include <memory>
 #include <ssc/macros.hpp>
@@ -28,5 +27,3 @@ private:
     WebSocketPtr socket;
     void flush_after_write() override;
 };
-
-#endif /* WEBSOCKETOBSERVER_HPP_ */

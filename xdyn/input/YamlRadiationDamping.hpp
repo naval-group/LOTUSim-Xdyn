@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLRADIATIONDAMPING_HPP_
-#define YAMLRADIATIONDAMPING_HPP_
+#pragma once
 
 #include <string>
 
@@ -54,5 +53,3 @@ struct YamlRadiationDamping {
     /// Should a forward speed correction be applied (if the HDB results are at zero forward speed)
     bool forward_speed_correction{false};
 };
-
-#endif /* YAMLRADIATIONDAMPING_HPP_ */

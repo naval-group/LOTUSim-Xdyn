@@ -1,5 +1,4 @@
-#ifndef MESHEXCEPTION_HPP_
-#define MESHEXCEPTION_HPP_
+#pragma once
 
 #include <ssc/exception_handling.hpp>
 
@@ -14,5 +13,3 @@ public:
     {
     }
 };
-
-#endif

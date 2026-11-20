@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef ENVIRONMENTANDFRAMES_HPP_
-#define ENVIRONMENTANDFRAMES_HPP_
+#pragma once
 
 #include <optional>
 #include <ssc/kinematics.hpp>
@@ -45,5 +44,3 @@ struct EnvironmentAndFrames {
 private:
     std::optional<double> rho_air;
 };
-
-#endif /* ENVIRONMENTANDFRAMES_HPP_ */

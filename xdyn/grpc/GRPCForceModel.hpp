@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GRPC_INC_GRPCFORCEMODEL_HPP_
-#define GRPC_INC_GRPCFORCEMODEL_HPP_
+#pragma once
 
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/ForceModel.hpp"
@@ -44,5 +43,3 @@ private:
         const std::string& body_name,
         const EnvironmentAndFrames& env);
 };
-
-#endif /* GRPC_INC_GRPCFORCEMODEL_HPP_ */

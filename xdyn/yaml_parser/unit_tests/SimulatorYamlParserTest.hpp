@@ -1,5 +1,4 @@
-#ifndef SIMULATORYAMLPARSERTEST_HPP_
-#define SIMULATORYAMLPARSERTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -12,5 +11,3 @@ protected:
     const YamlSimulatorInput& yaml;
     const YamlSimulatorInput& old_yaml;
 };
-
-#endif /* SIMULATORYAMLPARSERTEST_HPP_ */

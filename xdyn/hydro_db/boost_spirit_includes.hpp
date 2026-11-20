@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef BOOST_SPIRIT_INCLUDES_HPP_
-#define BOOST_SPIRIT_INCLUDES_HPP_
+#pragma once
 
 #include <boost/config/warning_disable.hpp>
 #include <boost/foreach.hpp>
@@ -42,5 +41,3 @@ using phoenix::at_c;
 using phoenix::construct;
 using phoenix::push_back;
 using phoenix::val;
-
-#endif /* BOOST_SPIRIT_INCLUDES_HPP_ */

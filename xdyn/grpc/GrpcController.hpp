@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef GRPCCONTROLLER_HPP_
-#define GRPCCONTROLLER_HPP_
+#pragma once
 
 #include "xdyn/controllers/Controller.hpp"
 #include "xdyn/grpc/GrpcControllerInterface.hpp"
@@ -44,5 +43,3 @@ private:
     std::shared_ptr<GrpcControllerInterface> grpc;
     std::string name;
 };
-
-#endif /* GRPCCONTROLLER_HPP_ */

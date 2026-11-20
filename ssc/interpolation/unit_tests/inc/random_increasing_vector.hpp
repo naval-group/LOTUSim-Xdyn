@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef RANDOM_INCREASING_VECTOR_HPP_
-#define RANDOM_INCREASING_VECTOR_HPP_
+#pragma once
 
 #include <cstddef>
 #include <vector>
@@ -20,5 +19,3 @@ class DataGenerator;
 std::vector<double> a_random_vector_of_doubles_in_increasing_order_of_size(
     const ssc::random_data_generator::DataGenerator& a,
     const size_t& n);
-
-#endif /* RANDOM_INCREASING_VECTOR_HPP_ */

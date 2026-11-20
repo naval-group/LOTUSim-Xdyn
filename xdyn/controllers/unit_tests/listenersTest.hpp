@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef LISTENERSTEST_HPP_
-#define LISTENERSTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator/DataGenerator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     listenersTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* LISTENERSTEST_HPP_ */

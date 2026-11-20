@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef SPLINESEXCEPTION_HPP_
-#define SPLINESEXCEPTION_HPP_
+#pragma once
 
 #include "ssc/exception_handling/Exception.hpp"
 
@@ -25,5 +24,3 @@ public:
 };
 }  // namespace interpolation
 }  // namespace ssc
-
-#endif /* SPLINESEXCEPTION_HPP_ */

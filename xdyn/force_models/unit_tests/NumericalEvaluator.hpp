@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef NUMERICALEVALUATOR_HPP_
-#define NUMERICALEVALUATOR_HPP_
+#pragma once
 
 #include "maneuvering_grammar.hpp"
 
@@ -35,5 +34,3 @@ template <>
 double NumericalEvaluator::operator()(const maneuvering::Atom& d) const;
 template <>
 double NumericalEvaluator::operator()(const maneuvering::FunctionCall& d) const;
-
-#endif /* NUMERICALEVALUATOR_HPP_ */

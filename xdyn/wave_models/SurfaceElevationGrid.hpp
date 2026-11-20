@@ -1,5 +1,4 @@
-#ifndef SURFACEELEVATIONGRID_HPP_
-#define SURFACEELEVATIONGRID_HPP_
+#pragma once
 
 #include <Eigen/Core>
 
@@ -31,5 +30,3 @@ struct SurfaceElevationGrid {
     {
     }
 };
-
-#endif /* SURFACEELEVATIONGRID_HPP_ */

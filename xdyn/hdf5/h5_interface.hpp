@@ -1,5 +1,4 @@
-#ifndef H5_INTERFACE_HPP
-#define H5_INTERFACE_HPP
+#pragma once
 
 #include <string>
 #include <vector>
@@ -149,5 +148,3 @@ public:
         return res;
     }
 };
-
-#endif

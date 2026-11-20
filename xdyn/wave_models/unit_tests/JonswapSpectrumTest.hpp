@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef JONSWAPSPECTRUMTEST_HPP_
-#define JONSWAPSPECTRUMTEST_HPP_
+#pragma once
 
 #include <ssc/random_data_generator.hpp>
 
@@ -17,5 +16,3 @@ protected:
     JonswapSpectrumTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* JONSWAPSPECTRUMTEST_HPP_ */

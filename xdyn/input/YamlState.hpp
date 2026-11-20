@@ -1,5 +1,4 @@
-#ifndef EXTERNAL_DATA_STRUCTURES_INC_YAMLSTATE_HPP_
-#define EXTERNAL_DATA_STRUCTURES_INC_YAMLSTATE_HPP_
+#pragma once
 
 #include <map>
 #include <string>
@@ -34,5 +33,3 @@ struct YamlState : AbstractStates<double> {
 };
 
 bool operator==(const YamlState& state1, const YamlState& state2);
-
-#endif /* EXTERNAL_DATA_STRUCTURES_INC_YAMLSTATE_HPP_ */

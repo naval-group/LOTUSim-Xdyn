@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MANEUVERINGINTERNAL_HPP_
-#define MANEUVERINGINTERNAL_HPP_
+#pragma once
 
 #include <functional>
 #include <ssc/data_source.hpp>
@@ -389,5 +388,3 @@ private:
     double Tmax{0};
 };
 }  // namespace maneuvering
-
-#endif /* MANEUVERINGINTERNAL_HPP_ */

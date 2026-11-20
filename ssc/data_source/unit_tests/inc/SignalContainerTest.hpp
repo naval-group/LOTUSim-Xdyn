@@ -5,8 +5,7 @@
  * \author cec
  */
 
-#ifndef SIGNALCONTAINERTEST_HPP_
-#define SIGNALCONTAINERTEST_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -16,5 +15,3 @@ protected:
     SignalContainerTest();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* SIGNALCONTAINERTEST_HPP_ */

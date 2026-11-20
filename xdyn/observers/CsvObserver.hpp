@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef CSVOBSERVER_HPP_
-#define CSVOBSERVER_HPP_
+#pragma once
 
 #include <ostream>
 #include <unordered_map>
@@ -37,5 +36,3 @@ private:
     std::function<void()> get_serializer(const double val, const DataAddressing& address) override;
     std::function<void()> get_initializer(const double val, const DataAddressing& address) override;
 };
-
-#endif /* CSVOBSERVER_HPP_ */

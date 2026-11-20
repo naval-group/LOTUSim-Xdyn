@@ -1,5 +1,4 @@
-#ifndef ADAPTIVE_STEP_STEPPER_ARCHITECTURE_TESTS_HPP_
-#define ADAPTIVE_STEP_STEPPER_ARCHITECTURE_TESTS_HPP_
+#pragma once
 
 #include "gtest/gtest.h"
 #include "ssc/random_data_generator/DataGenerator.hpp"
@@ -9,5 +8,3 @@ protected:
     adaptive_step_stepper_architecture_tests();
     ssc::random_data_generator::DataGenerator a;
 };
-
-#endif /* ADAPTIVE_STEP_STEPPER_ARCHITECTURE_TESTS_HPP_ */

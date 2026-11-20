@@ -1,5 +1,4 @@
-#ifndef XDYN_WRAPPER_FMI_INSTANCE_HPP
-#define XDYN_WRAPPER_FMI_INSTANCE_HPP
+#pragma once
 
 #include <array>
 #include <limits>
@@ -106,5 +105,3 @@ fmi2Status guarded(fmi2Component c, const char* what, F f)
     return fmi2Error;
 }
 }  // namespace xdyn_fmu
-
-#endif

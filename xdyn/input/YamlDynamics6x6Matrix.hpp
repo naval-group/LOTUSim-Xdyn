@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef YAMLDYNAMICS6X6MATRIX_HPP_
-#define YAMLDYNAMICS6X6MATRIX_HPP_
+#pragma once
 
 #include <string>
 #include <vector>
@@ -24,5 +23,3 @@ struct YamlDynamics6x6Matrix {
     std::vector<double> row_5;
     std::vector<double> row_6;
 };
-
-#endif /* YAMLDYNAMICS6X6MATRIX_HPP_ */

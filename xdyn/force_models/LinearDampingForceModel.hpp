@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef LINEARDAMPINGFORCEMODEL_HPP_
-#define LINEARDAMPINGFORCEMODEL_HPP_
+#pragma once
 
 struct EnvironmentAndFrames;
 
@@ -39,5 +38,3 @@ private:
         const Eigen::Matrix<double, 6, 6>& D,
         const Eigen::Matrix<double, 6, 1>& W) const override;
 };
-
-#endif /* LINEARDAMPINGFORCEMODEL_HPP_ */

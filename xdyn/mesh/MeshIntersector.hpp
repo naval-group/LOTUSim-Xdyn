@@ -1,5 +1,4 @@
-#ifndef MESH_INTERSECTOR_HPP
-#define MESH_INTERSECTOR_HPP
+#pragma once
 
 #include <set>
 #include <ssc/kinematics.hpp>
@@ -304,5 +303,3 @@ private:
 
 using MeshIntersectorPtr = std::shared_ptr<MeshIntersector>;
 using const_MeshIntersectorPtr = std::shared_ptr<const MeshIntersector>;
-
-#endif

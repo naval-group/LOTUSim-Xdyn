@@ -1,5 +1,4 @@
-#ifndef HDB_INTERPOLATORS_UNIT_TESTS_ANALYTICAL_RADIATION_DAMPING_HPP_
-#define HDB_INTERPOLATORS_UNIT_TESTS_ANALYTICAL_RADIATION_DAMPING_HPP_
+#pragma once
 
 #include <cmath>
 
@@ -16,5 +15,3 @@ inline double analytical_K(const double tau)
     return std::exp(-0.1 * tau) * std::cos(0.5 * tau);
 }
 }  // namespace test_data
-
-#endif

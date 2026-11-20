@@ -1,6 +1,5 @@
 /* The Fortran-derived quadrature routines, callable from C and C++. */
-#ifndef SSC_INTEGRATE_QUADRATURE_H
-#define SSC_INTEGRATE_QUADRATURE_H
+#pragma once
 
 #ifdef __cplusplus
 extern "C" {
@@ -138,6 +137,4 @@ int filon(
 
 #ifdef __cplusplus
 }
-#endif
-
 #endif

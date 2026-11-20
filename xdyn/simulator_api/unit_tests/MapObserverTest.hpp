@@ -5,8 +5,7 @@
  *      Author: cady
  */
 
-#ifndef MAPOBSERVERTEST_HPP_
-#define MAPOBSERVERTEST_HPP_
+#pragma once
 
 #include <map>
 #include <ssc/random_data_generator/DataGenerator.hpp>
@@ -24,5 +23,3 @@ protected:
 };
 
 std::map<std::string, std::vector<double>> get_map(const ListOfObservers& observers);
-
-#endif /* MAPOBSERVERTEST_HPP_ */
