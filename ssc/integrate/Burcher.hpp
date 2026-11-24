@@ -7,8 +7,6 @@
 
 #pragma once
 
-#include <stddef.h>
-
 #include <cstddef>
 #include <vector>
 

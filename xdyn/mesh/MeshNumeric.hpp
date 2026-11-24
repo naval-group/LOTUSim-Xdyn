@@ -1,7 +1,5 @@
 #pragma once
 
-#include <math.h>
-
 #include <limits>
 
 #ifndef MESH_EPSILON

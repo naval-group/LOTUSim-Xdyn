@@ -3,9 +3,8 @@
 constexpr int GET_A_MIN_STRING_LENGTH = 3;
 constexpr int GET_A_MAX_STRING_LENGTH = 17;
 
-#include <math.h>    // For floor
-#include <stdlib.h>  // For size_t
-
+#include <cmath>
+#include <cstdlib>
 #include <memory>
 #include <set>
 #include <string>
