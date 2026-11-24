@@ -1,32 +1,7 @@
 #include "ssc/random_data_generator/unit_tests/inc/random_data_generator_tests.hpp"
 
-#include <math.h>  // And *not* cmath: otherwise isnan won't work
-
+#include <cmath>
 #include <set>
-
-#if defined(__MINGW32__)
-    /*
-    With MinGW and GCC, isnan macro is creating some compilation problems
-
-    error: conversion to 'float' from 'int' may alter its value [-Werror=conversion]
-    if (isnan((float)min_bound))                                  return NAN;
-        ^
-    compilation terminated due to -Wfatal-errors.
-
-    To workaround this error, we use default isnan
-    macro
-
-    With GCC 6.1.0, this was fixed
-    URL related to this bug
-    https://sourceforge.net/p/mingw-w64/bugs/481/
-    https://github.com/cpputest/cpputest/issues/669
-    */
-    #undef isnan
-    #define isnan(x)                                 \
-        (sizeof(x) == sizeof(float)    ? __isnanf(x) \
-         : sizeof(x) == sizeof(double) ? __isnan(x)  \
-                                       : __isnanl(x))
-#endif
 
 constexpr int NB_OF_TRIALS = 100;
 
@@ -203,10 +178,10 @@ TEST_F(DataGeneratorTests, bug_detected_in_EONAV)
 TEST_F(DataGeneratorTests, crash_detected_in_EONAV_when_one_of_the_interval_bounds_is_nan)
 {
     const double x = a.random<double>();
-    ASSERT_TRUE(isnan((float)a.random<double>().between(x, NAN)()));
-    ASSERT_TRUE(isnan((float)a.random<double>().between(NAN, x)()));
-    ASSERT_TRUE(isnan((float)a.random<double>().outside(x, NAN)()));
-    ASSERT_TRUE(isnan((float)a.random<double>().outside(NAN, x)()));
+    ASSERT_TRUE(std::isnan((float)a.random<double>().between(x, NAN)()));
+    ASSERT_TRUE(std::isnan((float)a.random<double>().between(NAN, x)()));
+    ASSERT_TRUE(std::isnan((float)a.random<double>().outside(x, NAN)()));
+    ASSERT_TRUE(std::isnan((float)a.random<double>().outside(NAN, x)()));
 }
 
 TEST_F(DataGeneratorTests, bug_in_greater_than_detected_in_EONAV)

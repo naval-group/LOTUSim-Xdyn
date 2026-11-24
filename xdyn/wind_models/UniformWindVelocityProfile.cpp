@@ -7,7 +7,7 @@
 
 #include "xdyn/wind_models/UniformWindVelocityProfile.hpp"
 
-#include <math.h>
+#include <cmath>
 
 UniformWindVelocityProfile::UniformWindVelocityProfile(const Input& input)
     : WindMeanVelocityProfile(input)

@@ -30,7 +30,6 @@
 #include "xdyn/yaml_parser/check_input_yaml.hpp"
 #include "xdyn/yaml_parser/parse_output.hpp"
 #define PI M_PI
-#include <math.h>  // isnan
 
 constexpr double EPS = 1E-10;
 #define SQUARE(x) ((x) * (x))

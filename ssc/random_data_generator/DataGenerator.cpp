@@ -1,36 +1,11 @@
 #include "ssc/random_data_generator/DataGenerator.hpp"
 
-#include <math.h>  // And *not* cmath: otherwise isnan won't work
-
+#include <cmath>
 #include <cstddef>  // size_t
 #include <iostream>
 #include <random>
 
 constexpr int MAX_RAND_INT = 2147483647;
-
-#if defined(__MINGW32__)
-    /*
-    With MinGW and GCC, isnan macro is creating some compilation problems
-
-    error: conversion to 'float' from 'int' may alter its value [-Werror=conversion]
-    if (isnan((float)min_bound))                                  return NAN;
-        ^
-    compilation terminated due to -Wfatal-errors.
-
-    To workaround this error, we use default isnan
-    macro
-
-    With GCC 6.1.0, this was fixed
-    URL related to this bug
-    https://sourceforge.net/p/mingw-w64/bugs/481/
-    https://github.com/cpputest/cpputest/issues/669
-    */
-    #undef isnan
-    #define isnan(x)                                 \
-        (sizeof(x) == sizeof(float)    ? __isnanf(x) \
-         : sizeof(x) == sizeof(double) ? __isnan(x)  \
-                                       : __isnanl(x))
-#endif
 
 using namespace ssc::random_data_generator;
 
@@ -185,13 +160,13 @@ namespace random_data_generator {
 template <>
 double ssc::random_data_generator::TypedScalarDataGenerator<double>::get() const
 {
-    if (isnan((float)min_bound))
+    if (std::isnan((float)min_bound))
         return NAN;
-    if (isnan((float)max_bound))
+    if (std::isnan((float)max_bound))
         return NAN;
-    if (isnan((float)forbidden_min))
+    if (std::isnan((float)forbidden_min))
         return NAN;
-    if (isnan((float)forbidden_max))
+    if (std::isnan((float)forbidden_max))
         return NAN;
     if ((forbidden_min == min_bound) && (forbidden_max == max_bound))
         return 0;

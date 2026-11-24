@@ -7,7 +7,7 @@
 
 #include "xdyn/wave_models/WaveNumberFunctor.hpp"
 
-#include <math.h>
+#include <cmath>
 
 WaveNumberFunctor::WaveNumberFunctor(
     const double h_,     //!< Water depth (in meters)
