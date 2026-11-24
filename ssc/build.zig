@@ -62,10 +62,9 @@ pub fn addUmbrellas(b: *std.Build) *std.Build.Step.WriteFile {
     const files = b.addWriteFiles();
     for (umbrellas) |name| {
         var text: std.ArrayList(u8) = .empty;
-        text.print(b.allocator, "/*\n{s}*/\n#ifndef {s}_guard\n#define {s}_guard\n\n", .{ notice, name, name }) catch @panic("OOM");
+        text.print(b.allocator, "/*\n{s}*/\n#pragma once\n\n", .{notice}) catch @panic("OOM");
         for (headersIn(b, b.pathJoin(&.{ "ssc", name }))) |header|
             text.print(b.allocator, "#include \"ssc/{s}/{s}\"\n", .{ name, header }) catch @panic("OOM");
-        text.appendSlice(b.allocator, "\n\n#endif\n") catch @panic("OOM");
         _ = files.add(b.fmt("ssc/{s}.hpp", .{name}), text.items);
     }
     return files;
