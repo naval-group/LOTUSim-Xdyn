@@ -1,0 +1,21 @@
+# Mechanical rewrites blame skips. Locally: git config blame.ignoreRevsFile .git-blame-ignore-revs
+491142b1c7fe4da6f02e6f985163e9bec62f623d  # 🎨 Reformat the C and C++ with clang-format
+8056ccaa913d2cac1fbcf3e24a095662b40375c3  # 🎨 Move trailing comments to their own line where they force a wrap
+0a8062c3e4b97bbf9e331c08bfd7f60dbbba6b00  # ♻️ Use nullptr for every null pointer
+cf229aa008c22a188def4d0eb8ddaf36497fcd44  # ♻️ Declare type aliases with using
+b63bdf17df546ce02f97f59bd01f3d5cf2500269  # ♻️ Allocate shared objects with std::make_shared
+a3e5308eb60b5eb5fdbc4c4ce835f217c26ed536  # ♻️ Allocate unique objects with std::make_unique
+1db8504f46214c50272ef62c70b9e8f568ad19a4  # ♻️ Use std::shared_ptr and std::unordered_map in place of the TR1 macros
+e941cb9c4dc129d58bd6f2cb10a6236bf0a40b3b  # ♻️ Use std::optional in place of boost::optional
+2f9d7d8e694813afc456f41024b1d2c712b73684  # ♻️ Declare numeric constants constexpr in place of #define
+0b0f3eb5cbca35e27c2981865e9871b71bb0d866  # ♻️ Initialize members where they are declared
+aaf3cb3818db0d9bf06c50dc3790c7c9f90c7542  # ♻️ Drop member initializers that repeat the default
+494695ec1bcd048f626fc0959a904457d7b2edf4  # ♻️ Default the special members that do nothing
+aab5a33dcf929111e5ed0b2a5a168051d9b6a38d  # 🚨 Mark overriding functions override
+9b3eab7ab04f5f2c430a5ed90fa4d9a326592c92  # 🚨 Iterate over ranges by reference where the loop only reads
+bda22de0bff8bfbe3a7d302f6305f02b54e85e92  # 🚨 Bind const copies by reference where the source outlives them
+ae044b77b08f810e5a74e942e8889918a90becb3  # 🚨 Search for a single character with a char literal
+96c87b0ab215bdcd81c23fa5cf444fa0ab9dc0f1  # 🚨 Mark single-argument constructors explicit
+42d386b2cb7f878748a201ee14c2c921e4672122  # 🚨 Pass read-only parameters by const reference
+cd3d7b111be1161e5f925a71b524aadd00866ff5  # 🚨 Rename reserved identifiers
+917293bafa357618bc355b9c0a0da176bec77808  # 🚚 Give each xdyn module a folder named after what it holds
