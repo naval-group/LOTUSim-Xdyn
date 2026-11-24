@@ -1,8 +1,8 @@
 #!/bin/sh
-# The first-party C and C++. rapidjson and the FMI headers are vendored in place and keep their upstream's style.
+# The first-party C and C++. The FMI headers are vendored in place and keep their upstream's style.
 set -eu
 cd "$(dirname "$0")/.."
 
 find xdyn ssc xdyn_wrapper_python xdyn_wrapper_fmi integration_tests \
-    \( -path ssc/json/rapidjson -o -path xdyn_wrapper_fmi/fmi2 \) -prune \
+    -path xdyn_wrapper_fmi/fmi2 -prune \
     -o -type f \( -name '*.cpp' -o -name '*.hpp' -o -name '*.c' -o -name '*.h' \) -print

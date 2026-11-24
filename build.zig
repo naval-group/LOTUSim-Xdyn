@@ -97,6 +97,7 @@ pub const Ctx = struct {
         m.addSystemIncludePath(b.path("external/thirdparty/eigen3-hdf5"));
         m.addSystemIncludePath(b.path("external/thirdparty"));
         m.addSystemIncludePath(b.path("external/stb"));
+        m.addSystemIncludePath(b.path("external/rapidjson"));
         m.addSystemIncludePath(.{ .cwd_relative = ctx.eigen_include });
         return m;
     }

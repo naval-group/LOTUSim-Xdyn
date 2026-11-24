@@ -1,8 +1,8 @@
 #include "JSONSerializer.hpp"
 
-#include <ssc/json/rapidjson/document.h>
-#include <ssc/json/rapidjson/stringbuffer.h>
-#include <ssc/json/rapidjson/writer.h>
+#include <rapidjson/document.h>
+#include <rapidjson/stringbuffer.h>
+#include <rapidjson/writer.h>
 
 #include <iomanip>  // std::setprecision
 #include <ssc/json.hpp>
