@@ -5,10 +5,10 @@
  *      Author: cady
  */
 
-#include "maneuvering_DataSource_builderTest.hpp"
+#include "xdyn/force_models/unit_tests/maneuvering_DataSource_builderTest.hpp"
 
-#include "maneuvering_DataSource_builder.hpp"
-#include "maneuvering_compiler.hpp"
+#include "xdyn/force_models/maneuvering_DataSource_builder.hpp"
+#include "xdyn/force_models/maneuvering_compiler.hpp"
 
 maneuvering_DataSource_builderTest::maneuvering_DataSource_builderTest()
     : a(ssc::random_data_generator::DataGenerator(123545))

@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "VelocityTest.hpp"
+#include "ssc/kinematics/unit_tests/inc/VelocityTest.hpp"
 
 #include "ssc/kinematics/KinematicsException.hpp"
 #include "ssc/kinematics/Velocity.hpp"

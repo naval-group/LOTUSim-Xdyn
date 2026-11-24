@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "YamlAngle.hpp"
+#include "xdyn/input/YamlAngle.hpp"
 
 YamlAngle::YamlAngle() : phi(0), theta(0), psi(0) {}
 

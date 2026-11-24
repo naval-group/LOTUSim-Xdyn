@@ -7,10 +7,10 @@
 
 #pragma once
 
-#include <ssc/macros.hpp>
-#include <ssc/random_data_generator/DataGenerator.hpp>
+#include <gtest/gtest.h>
 
-#include "gtest/gtest.h"
+#include "ssc/macros.hpp"
+#include "ssc/random_data_generator/DataGenerator.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 
 class MMGRudderForceModelTest : public ::testing::Test {

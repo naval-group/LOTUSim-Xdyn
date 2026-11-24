@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "random_kinematics.hpp"
+#include "ssc/kinematics/unit_tests/inc/random_kinematics.hpp"
 
 #include <cmath>  // For atan
 

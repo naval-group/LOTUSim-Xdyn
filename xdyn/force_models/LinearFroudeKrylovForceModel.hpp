@@ -5,7 +5,7 @@
 
 #pragma once
 
-#include "AbstractRaoForceModel.hpp"
+#include "xdyn/force_models/AbstractRaoForceModel.hpp"
 
 /** \brief Linear Froude-Krylov forces, from RAO
  *  \details

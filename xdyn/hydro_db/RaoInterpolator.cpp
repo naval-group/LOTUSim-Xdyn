@@ -1,9 +1,9 @@
-#include "RaoInterpolator.hpp"
+#include "xdyn/hydro_db/RaoInterpolator.hpp"
 
 #include <cmath>
 
-#include "HydroDBParser.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
+#include "xdyn/hydro_db/HydroDBParser.hpp"
 #include "xdyn/input/YamlRAO.hpp"
 #define PI M_PI
 

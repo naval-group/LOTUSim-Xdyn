@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "JonswapSpectrum.hpp"
+#include "xdyn/wave_models/JonswapSpectrum.hpp"
 
 #include <cmath>
 

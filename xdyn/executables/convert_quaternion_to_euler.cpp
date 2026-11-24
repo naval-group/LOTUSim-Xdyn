@@ -7,8 +7,9 @@
 
 #include <cmath>
 #include <iostream>
-#include <ssc/kinematics.hpp>
 #include <string>
+
+#include "ssc/kinematics.hpp"
 #define PI M_PI
 
 constexpr double RAD2DEG = 180. / PI;

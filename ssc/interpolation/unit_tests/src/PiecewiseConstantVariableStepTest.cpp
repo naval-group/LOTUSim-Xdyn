@@ -5,11 +5,11 @@
  * \author cec
  */
 
-#include "PiecewiseConstantVariableStepTest.hpp"
+#include "ssc/interpolation/unit_tests/inc/PiecewiseConstantVariableStepTest.hpp"
 
-#include "random_increasing_vector.hpp"
 #include "ssc/interpolation/IndexFinder.hpp"
 #include "ssc/interpolation/PiecewiseConstantVariableStep.hpp"
+#include "ssc/interpolation/unit_tests/inc/random_increasing_vector.hpp"
 
 using namespace ssc::interpolation;
 

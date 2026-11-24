@@ -5,9 +5,9 @@
  *      Author: cady
  */
 
-#include "WaveSpectralDensityTest.hpp"
+#include "xdyn/wave_models/unit_tests/WaveSpectralDensityTest.hpp"
 
-#include "WaveSpectralDensity.hpp"
+#include "xdyn/wave_models/WaveSpectralDensity.hpp"
 
 WaveSpectralDensityTest::WaveSpectralDensityTest()
     : a(ssc::random_data_generator::DataGenerator(3215))

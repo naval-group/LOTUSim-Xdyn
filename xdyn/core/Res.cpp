@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "Res.hpp"
+#include "xdyn/core/Res.hpp"
 
 Res::Res() : t(0) {}
 

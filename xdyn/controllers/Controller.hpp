@@ -7,10 +7,10 @@
 
 #pragma once
 
-#include <ssc/solver/ContinuousSystem.hpp>
-#include <ssc/solver/DiscreteSystem.hpp>
 #include <string>
 
+#include "ssc/solver/ContinuousSystem.hpp"
+#include "ssc/solver/DiscreteSystem.hpp"
 #include "xdyn/core/Sim.hpp"
 /**
  * @brief Constant step controller.

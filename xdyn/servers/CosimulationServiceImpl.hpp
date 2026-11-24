@@ -9,12 +9,12 @@
 
 #include <grpcpp/grpcpp.h>
 
-#include "ErrorReporter.hpp"
 #include "cosimulation.grpc.pb.h"
 #include "cosimulation.pb.h"
-#include "gRPCChecks.hpp"
+#include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/input/YamlSimServerInputs.hpp"
 #include "xdyn/servers/XdynForCS.hpp"
+#include "xdyn/servers/gRPCChecks.hpp"
 
 template <typename Request>
 void check_states_size(const Request* request);

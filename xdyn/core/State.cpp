@@ -1,4 +1,4 @@
-#include "State.hpp"
+#include "xdyn/core/State.hpp"
 
 State::State(const AbstractStates<double>& vals, const double t0)
 {

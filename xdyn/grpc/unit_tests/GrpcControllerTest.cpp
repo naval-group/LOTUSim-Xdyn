@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "GrpcControllerTest.hpp"
+#include "xdyn/grpc/unit_tests/GrpcControllerTest.hpp"
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/grpc/GrpcController.hpp"

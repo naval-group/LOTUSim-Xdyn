@@ -1,4 +1,4 @@
-#include "stl_writer.hpp"
+#include "xdyn/mesh/stl_writer.hpp"
 
 #include <sstream>
 

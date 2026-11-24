@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "DiffractionForceModel.hpp"
+#include "xdyn/force_models/DiffractionForceModel.hpp"
 
 DiffractionForceModel::DiffractionForceModel(
     const DiffractionForceModel::Input& data,

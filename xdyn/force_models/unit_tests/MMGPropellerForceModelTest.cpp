@@ -5,14 +5,14 @@
  *      Author: fbickert
  */
 
-#include "MMGPropellerForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/MMGPropellerForceModelTest.hpp"
 
 #include <cmath>
 #include <memory>
 
-#include "MMGPropellerForceModel.hpp"
 #include "xdyn/core/BodyBuilder.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/force_models/MMGPropellerForceModel.hpp"
 #define PI M_PI
 
 constexpr double EPS = 1E-6;

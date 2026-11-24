@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "GaussKronrod.hpp"
+#include "ssc/integrate/GaussKronrod.hpp"
 
 constexpr int LIMIT = 2500;
 constexpr int LENW = 16010;

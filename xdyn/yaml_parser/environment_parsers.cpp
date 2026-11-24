@@ -5,17 +5,17 @@
  *      Author: cady
  */
 
-#include "environment_parsers.hpp"
+#include "xdyn/yaml_parser/environment_parsers.hpp"
 
-#include <ssc/csv_file_reader.hpp>
 #include <sstream>
 
-#include "input_parsers.hpp"
-#include "parse_output.hpp"
+#include "ssc/csv_file_reader.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlGRPC.hpp"
+#include "xdyn/yaml_parser/input_parsers.hpp"
+#include "xdyn/yaml_parser/parse_output.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
-#include "yaml_compat.h"
+#include "xdyn/yaml_parser/yaml_compat.h"
 
 void operator>>(const YAML::Node& node, YamlDiscretization& g);
 void operator>>(const YAML::Node& node, YamlRays& rays);

@@ -5,11 +5,11 @@
  *      Author: cady
  */
 
-#include "DefaultSurfaceElevationTest.hpp"
+#include "xdyn/wave_models/unit_tests/DefaultSurfaceElevationTest.hpp"
 
 #include <memory>
-#include <ssc/kinematics.hpp>
 
+#include "ssc/kinematics.hpp"
 #include "xdyn/wave_models/DefaultSurfaceElevation.hpp"
 
 DefaultSurfaceElevationTest::DefaultSurfaceElevationTest()

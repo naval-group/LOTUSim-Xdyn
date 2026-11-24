@@ -9,13 +9,13 @@
 
 #include <Eigen/Dense>
 #include <memory>
-#include <ssc/kinematics.hpp>
-#include <ssc/macros.hpp>
 #include <tuple>
 
-#include "StateLayout.hpp"
-#include "StatesFilter.hpp"
+#include "ssc/kinematics.hpp"
+#include "ssc/macros.hpp"
 #include "xdyn/core/History.hpp"
+#include "xdyn/core/StateLayout.hpp"
+#include "xdyn/core/StatesFilter.hpp"
 #include "xdyn/input/AbstractStates.hpp"
 #include "xdyn/input/YamlRotation.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"

@@ -5,13 +5,13 @@
  *      Author: cady
  */
 
-#include "SimpleHeadingKeepingControllerTest.hpp"
+#include "xdyn/force_models/unit_tests/SimpleHeadingKeepingControllerTest.hpp"
 
 #include <cmath>
 
-#include "SimpleHeadingKeepingController.hpp"
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/force_models/SimpleHeadingKeepingController.hpp"
 #define PI M_PI
 
 constexpr double EPS = 1E-14;

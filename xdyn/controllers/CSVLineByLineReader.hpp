@@ -4,7 +4,7 @@
 #include <unordered_map>
 #include <vector>
 
-#include "CSVYaml.hpp"
+#include "xdyn/controllers/CSVYaml.hpp"
 
 class CSVLineByLineReader {
 public:

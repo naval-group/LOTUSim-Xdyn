@@ -1,10 +1,9 @@
-#include "SimulationServerObserverTest.hpp"
+#include "xdyn/servers/unit_tests/SimulationServerObserverTest.hpp"
 
-#include <ssc/solver/solve.hpp>
-#include <ssc/solver/steppers.hpp>
-
-#include "SimulationServerObserver.hpp"
+#include "ssc/solver/solve.hpp"
+#include "ssc/solver/steppers.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/servers/SimulationServerObserver.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"
 #include "xdyn/yaml_parser/parse_output.hpp"
 

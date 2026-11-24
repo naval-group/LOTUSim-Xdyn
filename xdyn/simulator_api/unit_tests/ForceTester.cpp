@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "ForceTester.hpp"
+#include "xdyn/simulator_api/unit_tests/ForceTester.hpp"
 
 #include "xdyn/core/StateLayout.hpp"
 #include "xdyn/force_models/DiffractionForceModel.hpp"

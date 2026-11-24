@@ -5,13 +5,13 @@
  * \author cec
  */
 
-#include "LinearInterpolationVariableStepTest.hpp"
+#include "ssc/interpolation/unit_tests/inc/LinearInterpolationVariableStepTest.hpp"
 
-#include "random_increasing_vector.hpp"
 #include "ssc/interpolation/IndexFinder.hpp"
 #include "ssc/interpolation/InterpolatorException.hpp"
 #include "ssc/interpolation/LinearInterpolationVariableStep.hpp"
 #include "ssc/interpolation/PiecewiseConstantVariableStep.hpp"
+#include "ssc/interpolation/unit_tests/inc/random_increasing_vector.hpp"
 #include "ssc/macros/extra_test_assertions.hpp"
 
 constexpr double EPS = 3e-3;

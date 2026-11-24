@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "EmergedSurfaceForceModel.hpp"
+#include "xdyn/core/EmergedSurfaceForceModel.hpp"
 
 EmergedSurfaceForceModel::EmergedSurfaceForceModel(
     const std::string& name_,

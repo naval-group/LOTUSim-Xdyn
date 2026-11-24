@@ -1,9 +1,10 @@
-#include "RapidJSON.hpp"
+#include "ssc/json/RapidJSON.hpp"
 
-#include "JSONException.hpp"
-#include "rapidjson/error/en.h"
-#include "rapidjson/stringbuffer.h"
-#include "rapidjson/writer.h"
+#include <rapidjson/error/en.h>
+#include <rapidjson/stringbuffer.h>
+#include <rapidjson/writer.h>
+
+#include "ssc/json/JSONException.hpp"
 
 using namespace ssc::json;
 

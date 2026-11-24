@@ -11,7 +11,7 @@
 #include <string>
 namespace po = boost::program_options;
 
-#include "XdynForCSCommandLineArguments.hpp"
+#include "xdyn/cli/XdynForCSCommandLineArguments.hpp"
 
 bool invalid(const XdynForCSCommandLineArguments& input);
 po::options_description get_options_description(XdynForCSCommandLineArguments& input_data);

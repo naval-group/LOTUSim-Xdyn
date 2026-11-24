@@ -1,13 +1,13 @@
-#include "MMGManeuveringForceModel.hpp"
+#include "xdyn/force_models/MMGManeuveringForceModel.hpp"
 
 #include <Eigen/Dense>
 #include <cmath>
-#include <ssc/kinematics.hpp>
 
-#include "MMGPropellerForceModel.hpp"
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
+#include "xdyn/force_models/MMGPropellerForceModel.hpp"
 #include "xdyn/input/YamlPosition.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"

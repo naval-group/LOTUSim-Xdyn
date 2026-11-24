@@ -5,7 +5,7 @@
  *      Author: mcharlou2016
  */
 
-#include "PowerLawWindVelocityProfile.hpp"
+#include "xdyn/wind_models/PowerLawWindVelocityProfile.hpp"
 
 #include <cmath>
 

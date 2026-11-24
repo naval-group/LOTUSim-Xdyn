@@ -1,6 +1,6 @@
-#include "parse_unit_value.hpp"
+#include "xdyn/yaml_parser/parse_unit_value.hpp"
 
-#include <ssc/decode_unit/DecodeUnit.h>
+#include "ssc/decode_unit/DecodeUnit.h"
 
 void xdyn::yaml_parser::parse_uv(const YAML::Node& node, std::vector<double>& d)
 {

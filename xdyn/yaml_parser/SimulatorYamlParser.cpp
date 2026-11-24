@@ -5,13 +5,13 @@
  *      Author: cady
  */
 
-#include "SimulatorYamlParser.hpp"
+#include "xdyn/yaml_parser/SimulatorYamlParser.hpp"
 
-#include "input_parsers.hpp"
-#include "parse_controllers.hpp"
-#include "parse_time_series.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
-#include "yaml_compat.h"
+#include "xdyn/yaml_parser/input_parsers.hpp"
+#include "xdyn/yaml_parser/parse_controllers.hpp"
+#include "xdyn/yaml_parser/parse_time_series.hpp"
+#include "xdyn/yaml_parser/yaml_compat.h"
 
 SimulatorYamlParser::SimulatorYamlParser(const std::string& data) : contents(data) {}
 

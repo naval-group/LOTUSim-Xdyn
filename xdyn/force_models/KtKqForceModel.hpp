@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "AbstractWageningen.hpp"
+#include "xdyn/force_models/AbstractWageningen.hpp"
 
 /** \details This class was created to
  *  \addtogroup module

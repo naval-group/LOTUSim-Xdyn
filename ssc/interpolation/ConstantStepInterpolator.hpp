@@ -10,7 +10,7 @@
 #include <cstddef>
 #include <vector>
 
-#include "Interpolator.hpp"
+#include "ssc/interpolation/Interpolator.hpp"
 
 namespace ssc {
 namespace interpolation {

@@ -1,6 +1,6 @@
-#include "build_observers_description.hpp"
+#include "xdyn/cli/build_observers_description.hpp"
 
-#include "XdynCommandLineArguments.hpp"
+#include "xdyn/cli/XdynCommandLineArguments.hpp"
 #include "xdyn/core/Sim.hpp"
 #include "xdyn/hdf5/h5_tools.hpp"
 #include "xdyn/mesh/stl_io_hdf5.hpp"

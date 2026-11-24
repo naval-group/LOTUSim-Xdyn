@@ -2,7 +2,7 @@
  * current_model_table.cpp
  */
 
-#include "current_model_table.hpp"
+#include "xdyn/current_models/current_model_table.hpp"
 
 #include <array>
 

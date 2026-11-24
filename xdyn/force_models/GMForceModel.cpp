@@ -5,15 +5,15 @@
  *      Author: cady
  */
 
-#include "GMForceModel.hpp"
+#include "xdyn/force_models/GMForceModel.hpp"
 
-#include "ExactHydrostaticForceModel.hpp"
-#include "FastHydrostaticForceModel.hpp"
-#include "calculate_gz.hpp"
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/BodyWithSurfaceForces.hpp"
 #include "xdyn/core/Observer.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/force_models/ExactHydrostaticForceModel.hpp"
+#include "xdyn/force_models/FastHydrostaticForceModel.hpp"
+#include "xdyn/force_models/calculate_gz.hpp"
 #include "xdyn/yaml_parser/environment_parsers.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"

@@ -5,14 +5,13 @@
  *      Author: jacquenot
  */
 
-#include "QuadraticDampingForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/QuadraticDampingForceModelTest.hpp"
 
-#include <ssc/kinematics.hpp>
-
-#include "QuadraticDampingForceModel.hpp"
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
+#include "xdyn/force_models/QuadraticDampingForceModel.hpp"
 
 #define BODY "body 1"
 

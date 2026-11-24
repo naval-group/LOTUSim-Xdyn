@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "random_kinematics.hpp"
+#include "xdyn/core/unit_tests/random_kinematics.hpp"
 
 #include <cmath>  // For atan
 

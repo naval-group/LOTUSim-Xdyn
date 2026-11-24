@@ -4,8 +4,7 @@
 
 #include <gtest/gtest.h>
 
-#include <ssc/solver/Scheduler.hpp>
-
+#include "ssc/solver/Scheduler.hpp"
 #include "xdyn/controllers/PIDController.hpp"
 #include "xdyn/controllers/controller_table.hpp"
 #include "xdyn/core/Sim.hpp"

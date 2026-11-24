@@ -8,9 +8,9 @@
 #include <cmath>
 #define PI M_PI
 
-#include "PiersonMoskowitzSpectrum.hpp"
-#include "PiersonMoskowitzSpectrumTest.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/wave_models/PiersonMoskowitzSpectrum.hpp"
+#include "xdyn/wave_models/unit_tests/PiersonMoskowitzSpectrumTest.hpp"
 
 constexpr int NB_TRIALS = 10;
 

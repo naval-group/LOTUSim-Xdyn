@@ -1,4 +1,4 @@
-#include "model.hpp"
+#include "xdyn_wrapper_fmi/src/model.hpp"
 
 #include <yaml-cpp/yaml.h>
 

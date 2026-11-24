@@ -1,9 +1,9 @@
 #pragma once
 
 #include <Eigen/Dense>
-#include <ssc/interpolation.hpp>
 #include <vector>
 
+#include "ssc/interpolation.hpp"
 #include "xdyn/input/YamlRAO.hpp"
 
 using Interpolator = ssc::interpolation::TwoDimensionalInterpolationVariableStep;

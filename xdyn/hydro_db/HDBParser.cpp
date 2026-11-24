@@ -4,7 +4,7 @@
  *  Created on: Nov 13, 2014
  *      Author: cady
  */
-#include "HDBParser.hpp"
+#include "xdyn/hydro_db/HDBParser.hpp"
 
 #include <algorithm>
 #include <boost/algorithm/string/predicate.hpp>
@@ -14,10 +14,10 @@
 #include <limits>
 #include <list>
 #include <set>
-#include <ssc/interpolation.hpp>
-#include <ssc/text_file_reader.hpp>
 #include <sstream>
 
+#include "ssc/interpolation.hpp"
+#include "ssc/text_file_reader.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/hydro_db/hdb_parser_internal_data_structures.hpp"
 #include "xdyn/hydro_db/hdb_to_ast.hpp"

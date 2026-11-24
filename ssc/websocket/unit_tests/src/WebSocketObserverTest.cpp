@@ -1,4 +1,4 @@
-#include "WebSocketObserverTest.hpp"
+#include "ssc/websocket/unit_tests/inc/WebSocketObserverTest.hpp"
 
 #include <iostream>
 #include <memory>

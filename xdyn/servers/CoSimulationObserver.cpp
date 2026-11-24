@@ -1,4 +1,4 @@
-#include "CoSimulationObserver.hpp"
+#include "xdyn/servers/CoSimulationObserver.hpp"
 
 std::vector<std::string> add_CS_data_to_optional_data(
     const std::vector<std::string>& optional_data,

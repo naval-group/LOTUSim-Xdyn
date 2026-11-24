@@ -4,7 +4,7 @@
 #include <string>
 #include <vector>
 
-#include "DictObserver.hpp"
+#include "xdyn/observers/DictObserver.hpp"
 
 class JsonObserver : public DictObserver {
 public:

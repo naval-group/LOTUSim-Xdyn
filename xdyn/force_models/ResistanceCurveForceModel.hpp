@@ -7,8 +7,7 @@
 
 #pragma once
 
-#include <ssc/macros.hpp>
-
+#include "ssc/macros.hpp"
 #include "xdyn/core/ForceModel.hpp"
 
 struct EnvironmentAndFrames;

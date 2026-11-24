@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "TrapezoidalIntegration.hpp"
+#include "ssc/integrate/TrapezoidalIntegration.hpp"
 
 #include <cmath>
 

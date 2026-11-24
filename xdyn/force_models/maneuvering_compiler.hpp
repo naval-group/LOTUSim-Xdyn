@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "ManeuveringInternal.hpp"
+#include "xdyn/force_models/ManeuveringInternal.hpp"
 
 namespace maneuvering {
 NodePtr compile(const std::string& expression, const YamlRotation& rot);

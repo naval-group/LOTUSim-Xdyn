@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "ConnectionMetadata.hpp"
+#include "ssc/websocket/inc/ConnectionMetadata.hpp"
 
 #include <utility>
 

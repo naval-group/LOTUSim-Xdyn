@@ -1,6 +1,6 @@
 #pragma once
 
-#include "fmi2Functions.h"
+#include <fmi2Functions.h>
 
 #ifdef __cplusplus
 extern "C" {

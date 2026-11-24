@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "StringEvaluator.hpp"
+#include "xdyn/force_models/unit_tests/StringEvaluator.hpp"
 
 StringEvaluator::StringEvaluator(std::stringstream& os_) : os(os_) {}
 

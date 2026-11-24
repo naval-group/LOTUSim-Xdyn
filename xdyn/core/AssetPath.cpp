@@ -2,7 +2,7 @@
  * AssetPath.cpp
  */
 
-#include "AssetPath.hpp"
+#include "xdyn/core/AssetPath.hpp"
 
 #include <cstdlib>
 #include <filesystem>

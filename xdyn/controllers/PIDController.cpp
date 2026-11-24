@@ -5,7 +5,7 @@
  *      Author: lincker
  */
 
-#include "PIDController.hpp"
+#include "xdyn/controllers/PIDController.hpp"
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/check_input_yaml.hpp"

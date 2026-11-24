@@ -5,7 +5,7 @@
  *      Author: fbickert
  */
 
-#include "MMGRudderForceModel.hpp"
+#include "xdyn/force_models/MMGRudderForceModel.hpp"
 
 #include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"

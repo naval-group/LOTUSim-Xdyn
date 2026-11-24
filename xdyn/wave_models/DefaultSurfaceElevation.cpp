@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "DefaultSurfaceElevation.hpp"
+#include "xdyn/wave_models/DefaultSurfaceElevation.hpp"
 
 DefaultSurfaceElevation::DefaultSurfaceElevation(
     const double wave_height_,

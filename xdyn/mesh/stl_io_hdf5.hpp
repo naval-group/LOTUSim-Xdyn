@@ -1,6 +1,7 @@
 #pragma once
 
-#include "H5Cpp.h"
+#include <H5Cpp.h>
+
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 
 struct SVectorOfVectorOfPoints {

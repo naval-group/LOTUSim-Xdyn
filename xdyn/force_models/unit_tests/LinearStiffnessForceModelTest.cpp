@@ -1,9 +1,9 @@
-#include "LinearStiffnessForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/LinearStiffnessForceModelTest.hpp"
 
 #include <cmath>
 
-#include "LinearStiffnessForceModel.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
+#include "xdyn/force_models/LinearStiffnessForceModel.hpp"
 
 LinearStiffnessForceModelTest::LinearStiffnessForceModelTest()
     : a(ssc::random_data_generator::DataGenerator(16752))

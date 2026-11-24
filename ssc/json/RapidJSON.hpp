@@ -1,8 +1,8 @@
 #pragma once
 
-#include <string>
+#include <rapidjson/document.h>
 
-#include "rapidjson/document.h"
+#include <string>
 
 namespace ssc {
 namespace json {

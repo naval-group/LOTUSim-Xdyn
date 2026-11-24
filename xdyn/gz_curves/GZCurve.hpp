@@ -11,7 +11,7 @@
 #include <string>
 #include <vector>
 
-#include "GZTypes.hpp"
+#include "xdyn/gz_curves/GZTypes.hpp"
 
 class Sim;
 

@@ -1,6 +1,6 @@
-#include "MMGManeuveringForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/MMGManeuveringForceModelTest.hpp"
 
-#include "MMGManeuveringForceModel.hpp"
+#include "xdyn/force_models/MMGManeuveringForceModel.hpp"
 
 #define PI M_PI
 constexpr double EPS = 1E-6;

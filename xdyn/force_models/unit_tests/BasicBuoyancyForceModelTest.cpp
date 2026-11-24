@@ -2,16 +2,16 @@
  * BasicBuoyancyForceModelTest.cpp
  */
 
-#include "BasicBuoyancyForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/BasicBuoyancyForceModelTest.hpp"
 
 #include <cmath>
 #include <memory>
-#include <ssc/kinematics.hpp>
 
-#include "BasicBuoyancyForceModel.hpp"
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/force_models/BasicBuoyancyForceModel.hpp"
 
 #define BODY "body 1"
 

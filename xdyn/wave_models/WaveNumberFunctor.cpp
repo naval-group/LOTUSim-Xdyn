@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "WaveNumberFunctor.hpp"
+#include "xdyn/wave_models/WaveNumberFunctor.hpp"
 
 #include <math.h>
 

@@ -7,10 +7,10 @@
 
 #pragma once
 
-#include <ssc/random_data_generator.hpp>
+#include <gtest/gtest.h>
 
-#include "Body.hpp"
-#include "gtest/gtest.h"
+#include "ssc/random_data_generator.hpp"
+#include "xdyn/core/Body.hpp"
 
 class BodyBuilderTest : public ::testing::Test {
 public:

@@ -5,12 +5,11 @@
  *      Author: cady
  */
 
-#include "ForceTests.hpp"
+#include "xdyn/simulator_api/unit_tests/ForceTests.hpp"
 
-#include <ssc/macros.hpp>
+#include <gmock/gmock.h>
 
-#include "ForceTester.hpp"
-#include "gmock/gmock.h"
+#include "ssc/macros.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/force_models/BasicBuoyancyForceModel.hpp"
 #include "xdyn/force_models/ExactHydrostaticForceModel.hpp"
@@ -21,6 +20,7 @@
 #include "xdyn/mesh/stl_writer.hpp"
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"
+#include "xdyn/simulator_api/unit_tests/ForceTester.hpp"
 #include "xdyn/simulator_api/unit_tests/sim_with_mesh.hpp"
 #include "xdyn/yaml_parser/SimulatorYamlParser.hpp"
 

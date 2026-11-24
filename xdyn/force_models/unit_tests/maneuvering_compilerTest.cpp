@@ -5,9 +5,9 @@
  *      Author: cady
  */
 
-#include "maneuvering_compilerTest.hpp"
+#include "xdyn/force_models/unit_tests/maneuvering_compilerTest.hpp"
 
-#include "maneuvering_compiler.hpp"
+#include "xdyn/force_models/maneuvering_compiler.hpp"
 
 maneuvering_compilerTest::maneuvering_compilerTest()
     : a(ssc::random_data_generator::DataGenerator(2121545))

@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "WindMeanVelocityProfile.hpp"
+#include "xdyn/wind_models/WindMeanVelocityProfile.hpp"
 
 class LogWindVelocityProfile : public WindMeanVelocityProfile {
 public:

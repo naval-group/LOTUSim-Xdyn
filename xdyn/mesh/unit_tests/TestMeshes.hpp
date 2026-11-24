@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "2DMeshDisplay.hpp"
+#include "xdyn/mesh/2DMeshDisplay.hpp"
 
 TestMesh case_0();
 TestMesh case_1();

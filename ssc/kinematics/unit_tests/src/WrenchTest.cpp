@@ -5,14 +5,14 @@
  * \author cec
  */
 
-#include "WrenchTest.hpp"
+#include "ssc/kinematics/unit_tests/inc/WrenchTest.hpp"
 
 #include <cmath>
 
-#include "random_kinematics.hpp"
 #include "ssc/kinematics/KinematicsException.hpp"
 #include "ssc/kinematics/Wrench.hpp"
 #include "ssc/kinematics/rotation_matrix_builders.hpp"
+#include "ssc/kinematics/unit_tests/inc/random_kinematics.hpp"
 #include "ssc/macros/extra_test_assertions.hpp"
 
 const double PI = 4. * atan(1.);

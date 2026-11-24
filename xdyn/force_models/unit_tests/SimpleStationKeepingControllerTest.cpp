@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "SimpleStationKeepingControllerTest.hpp"
+#include "xdyn/force_models/unit_tests/SimpleStationKeepingControllerTest.hpp"
 
 #include <cmath>
 
-#include "SimpleStationKeepingController.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/force_models/SimpleStationKeepingController.hpp"
 #define PI M_PI
 
 constexpr double EPS = 1E-14;

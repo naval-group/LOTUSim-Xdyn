@@ -7,9 +7,8 @@
 
 #pragma once
 
-#include <ssc/data_source.hpp>
-
-#include "ManeuveringInternal.hpp"
+#include "ssc/data_source.hpp"
+#include "xdyn/force_models/ManeuveringInternal.hpp"
 
 namespace maneuvering {
 void build_ds(

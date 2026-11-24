@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "YamlRotation.hpp"
+#include "xdyn/input/YamlRotation.hpp"
 
 YamlRotation::YamlRotation() : order_by("") {}
 

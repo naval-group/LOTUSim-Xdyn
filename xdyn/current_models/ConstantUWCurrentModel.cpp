@@ -2,7 +2,7 @@
  * ConstantUWCurrentModel.cpp
  */
 
-#include "ConstantUWCurrentModel.hpp"
+#include "xdyn/current_models/ConstantUWCurrentModel.hpp"
 
 #include <cmath>
 

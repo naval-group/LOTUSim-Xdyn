@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "pretty_print_hdb.hpp"
+#include "xdyn/hydro_db/pretty_print_hdb.hpp"
 
 #include <ostream>
 

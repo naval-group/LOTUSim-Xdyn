@@ -1,4 +1,4 @@
-#include "gRPCProtoBufServer.hpp"
+#include "xdyn/servers/gRPCProtoBufServer.hpp"
 
 #include <grpcpp/grpcpp.h>
 

@@ -3,8 +3,8 @@
 #include <Eigen/Dense>
 #include <memory>
 #include <optional>
-#include <ssc/interpolation.hpp>
 
+#include "ssc/interpolation.hpp"
 #include "xdyn/core/ForceModel.hpp"
 
 class AeroPolarForceModel : public ForceModel {

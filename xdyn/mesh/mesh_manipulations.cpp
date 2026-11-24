@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "mesh_manipulations.hpp"
+#include "xdyn/mesh/mesh_manipulations.hpp"
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/MeshException.hpp"

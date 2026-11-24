@@ -5,10 +5,10 @@
  *      Author: cec
  */
 
-#include "constant_step_stepper_architecture_tests.hpp"
+#include "ssc/solver/unit_tests/inc/constant_step_stepper_architecture_tests.hpp"
 
-#include "ODEMocks.hpp"
 #include "ssc/solver/solve.hpp"
+#include "ssc/solver/unit_tests/inc/ODEMocks.hpp"
 
 using ::testing::InSequence;
 using ::testing::NiceMock;

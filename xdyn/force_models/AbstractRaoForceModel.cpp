@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "AbstractRaoForceModel.hpp"
+#include "xdyn/force_models/AbstractRaoForceModel.hpp"
 
 #include "xdyn/core/Body.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"

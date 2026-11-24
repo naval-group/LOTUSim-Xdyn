@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "Observer.hpp"
+#include "xdyn/core/Observer.hpp"
 
 #include <algorithm>
 
-#include "Sim.hpp"
-#include "closest_string.hpp"
+#include "xdyn/core/Sim.hpp"
+#include "xdyn/core/closest_string.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/wave_models/SurfaceElevationGrid.hpp"
 

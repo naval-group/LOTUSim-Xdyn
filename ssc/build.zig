@@ -36,7 +36,7 @@ fn flags(ctx: *const root.Ctx) Flags {
         // SSC's 11 misleading-indentation sites are all in .cpp files, so suppressing them here stays out of xdyn's headers.
         .cpp = root.concat(b, ctx.cpp_flags, &.{"-Wno-misleading-indentation"}),
         .ws = ctx.withDebug(&([_][]const u8{ "-std=gnu++17", "-Wall", "-Wextra", "-Werror", "-fPIC" } ++ websocketpp_defines ++
-            [_][]const u8{ "-Issc/websocket/inc", "-isystem", "external/websocketpp" })),
+            [_][]const u8{ "-isystem", "external/websocketpp" })),
     };
 }
 
@@ -92,9 +92,7 @@ pub fn addTests(ctx: *const root.Ctx, libxdyn: *std.Build.Step.Compile, test_ste
     const m = ctx.module(.{});
     m.addSystemIncludePath(b.path("external/websocketpp"));
     for (tested) |name| {
-        const dir = b.pathJoin(&.{ "ssc", name, "unit_tests" });
-        m.addIncludePath(b.path(b.pathJoin(&.{ dir, "inc" })));
-        const src = b.pathJoin(&.{ dir, "src" });
+        const src = b.pathJoin(&.{ "ssc", name, "unit_tests", "src" });
         const cpp = if (std.mem.eql(u8, name, "websocket")) root.concat(b, f.cpp, &websocketpp_defines) else f.cpp;
         m.addCSourceFiles(.{ .root = b.path(src), .files = root.sourcesIn(b, src, ".cpp"), .flags = cpp });
         m.addCSourceFiles(.{ .root = b.path(src), .files = root.sourcesIn(b, src, ".c"), .flags = ctx.c_flags });

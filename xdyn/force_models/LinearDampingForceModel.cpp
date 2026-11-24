@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "LinearDampingForceModel.hpp"
+#include "xdyn/force_models/LinearDampingForceModel.hpp"
 
 #include <Eigen/Dense>
 

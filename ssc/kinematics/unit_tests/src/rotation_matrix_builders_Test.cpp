@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "rotation_matrix_builders_Test.hpp"
+#include "ssc/kinematics/unit_tests/inc/rotation_matrix_builders_Test.hpp"
 
 #include <cmath>
 

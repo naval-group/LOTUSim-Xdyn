@@ -5,16 +5,16 @@
  *      Author: cady
  */
 
-#include "GZCurve.hpp"
+#include "xdyn/gz_curves/GZCurve.hpp"
 
 #include <cmath>
 #include <sstream>
 
-#include "ResultantForceComputer.hpp"
-#include "gz_newton_raphson.hpp"
 #include "xdyn/core/Sim.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/gz_curves/ResultantForceComputer.hpp"
+#include "xdyn/gz_curves/gz_newton_raphson.hpp"
 
 struct GZ::Curve::Impl {
     explicit Impl(const Sim& sim)

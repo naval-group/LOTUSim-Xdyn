@@ -1,8 +1,9 @@
 #pragma once
 
-#include "H5Cpp.h"
-#include "Hdf5WaveObserver.hpp"
+#include <H5Cpp.h>
+
 #include "xdyn/core/Observer.hpp"
+#include "xdyn/observers/Hdf5WaveObserver.hpp"
 #include "xdyn/wave_models/DiscreteDirectionalWaveSpectrum.hpp"
 
 struct Hdf5Addressing {

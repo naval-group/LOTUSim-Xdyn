@@ -5,14 +5,14 @@
  *      Author: cady
  */
 
-#include "GravityForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/GravityForceModelTest.hpp"
 
 #include <memory>
-#include <ssc/kinematics.hpp>
 
-#include "GravityForceModel.hpp"
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
+#include "xdyn/force_models/GravityForceModel.hpp"
 
 #define BODY "body 1"
 

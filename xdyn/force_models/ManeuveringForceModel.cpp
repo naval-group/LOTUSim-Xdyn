@@ -5,13 +5,13 @@
  *      Author: cady
  */
 
-#include "ManeuveringForceModel.hpp"
+#include "xdyn/force_models/ManeuveringForceModel.hpp"
 
-#include "maneuvering_DataSource_builder.hpp"
-#include "maneuvering_compiler.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/force_models/maneuvering_DataSource_builder.hpp"
+#include "xdyn/force_models/maneuvering_compiler.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"
 

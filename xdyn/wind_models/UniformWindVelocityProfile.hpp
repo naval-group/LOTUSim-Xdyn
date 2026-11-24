@@ -10,7 +10,7 @@
 #include <Eigen/Dense>
 #include <string>
 
-#include "WindMeanVelocityProfile.hpp"
+#include "xdyn/wind_models/WindMeanVelocityProfile.hpp"
 
 class UniformWindVelocityProfile : public WindMeanVelocityProfile {
 public:

@@ -4,12 +4,12 @@
  *  Created on: Jul 31, 2014
  *      Author: cady
  */
-#include "Cos2sDirectionalSpreadingTest.hpp"
+#include "xdyn/wave_models/unit_tests/Cos2sDirectionalSpreadingTest.hpp"
 
 #include <cmath>
 
-#include "Cos2sDirectionalSpreading.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/wave_models/Cos2sDirectionalSpreading.hpp"
 #define PI M_PI
 constexpr int NB_TRIALS = 10;
 

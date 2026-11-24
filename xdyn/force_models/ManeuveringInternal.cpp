@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "ManeuveringInternal.hpp"
+#include "xdyn/force_models/ManeuveringInternal.hpp"
 
 using namespace maneuvering;
 

@@ -5,22 +5,22 @@
  *      Author: cady
  */
 
-#include "GRPCForceModel.hpp"
+#include "xdyn/grpc/GRPCForceModel.hpp"
 
 #include <memory>
 #include <memory>  // std::make_shared
-#include <ssc/kinematics.hpp>
-#include <ssc/macros.hpp>
 #include <vector>
 
-#include "FromGRPC.hpp"
-#include "GRPCTypes.hpp"
-#include "ToGRPC.hpp"
 #include "force.grpc.pb.h"
 #include "force.pb.h"
-#include "grpc_error_outputter.hpp"
+#include "ssc/kinematics.hpp"
+#include "ssc/macros.hpp"
 #include "xdyn/core/Body.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/grpc/FromGRPC.hpp"
+#include "xdyn/grpc/GRPCTypes.hpp"
+#include "xdyn/grpc/ToGRPC.hpp"
+#include "xdyn/grpc/grpc_error_outputter.hpp"
 #include "xdyn/hydro_db/HydroDBParser.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"

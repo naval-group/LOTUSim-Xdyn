@@ -1,11 +1,12 @@
-#include "AeroPolarForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/AeroPolarForceModelTest.hpp"
+
+#include <gmock/gmock.h>
 
 #include <cmath>
 #include <memory>
 
-#include "AeroPolarForceModel.hpp"
-#include "gmock/gmock.h"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/force_models/AeroPolarForceModel.hpp"
 #include "xdyn/wind_models/UniformWindVelocityProfile.hpp"
 
 TEST_F(AeroPolarForceModelTest, can_parse)

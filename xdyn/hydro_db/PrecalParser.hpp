@@ -9,8 +9,8 @@
 
 #include <boost/variant.hpp>
 
-#include "HydroDBParser.hpp"
-#include "PrecalParserHelper.hpp"
+#include "xdyn/hydro_db/HydroDBParser.hpp"
+#include "xdyn/hydro_db/PrecalParserHelper.hpp"
 
 class PrecalParser : public HydroDBParser {
 public:

@@ -1,11 +1,11 @@
 #pragma once
 
 #include <memory>
-#include <ssc/macros.hpp>
 #include <string>
 #include <vector>
 
-#include "DictObserver.hpp"
+#include "ssc/macros.hpp"
+#include "xdyn/observers/DictObserver.hpp"
 
 namespace ssc {
 namespace websocket {

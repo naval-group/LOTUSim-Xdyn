@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "KinematicTreeTest.hpp"
+#include "ssc/kinematics/unit_tests/inc/KinematicTreeTest.hpp"
 
 #include "ssc/kinematics/KinematicTree.hpp"
 

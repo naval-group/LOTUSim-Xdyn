@@ -1,4 +1,4 @@
-#include "EnvironmentTest.hpp"
+#include "xdyn/simulator_api/unit_tests/EnvironmentTest.hpp"
 
 #include <cmath>
 #include <fstream>

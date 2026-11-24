@@ -10,8 +10,8 @@
 #include <memory>
 #include <sstream>
 
-#include "instance.hpp"
-#include "xdyn_fmu.h"
+#include "xdyn_wrapper_fmi/src/instance.hpp"
+#include "xdyn_wrapper_fmi/src/xdyn_fmu.h"
 
 #ifdef __linux__
     #include <dlfcn.h>

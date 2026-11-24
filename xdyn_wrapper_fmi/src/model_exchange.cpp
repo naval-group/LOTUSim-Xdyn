@@ -7,7 +7,7 @@
 #include <cmath>
 #include <map>
 
-#include "instance.hpp"
+#include "xdyn_wrapper_fmi/src/instance.hpp"
 
 using namespace xdyn_fmu;
 

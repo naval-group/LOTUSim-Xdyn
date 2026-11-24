@@ -1,11 +1,12 @@
-#include "HydroPolarForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/HydroPolarForceModelTest.hpp"
+
+#include <gmock/gmock.h>
 
 #include <cmath>
 
-#include "HydroPolarForceModel.hpp"
-#include "gmock/gmock.h"
 #include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/force_models/HydroPolarForceModel.hpp"
 
 std::string get_yaml_input();
 std::string get_yaml_input()

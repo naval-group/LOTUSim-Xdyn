@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "SumOfWaveSpectralDensities.hpp"
+#include "xdyn/wave_models/SumOfWaveSpectralDensities.hpp"
 
 #include <list>
 #include <set>

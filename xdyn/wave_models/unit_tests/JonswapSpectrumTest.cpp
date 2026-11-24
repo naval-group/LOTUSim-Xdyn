@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "JonswapSpectrumTest.hpp"
+#include "xdyn/wave_models/unit_tests/JonswapSpectrumTest.hpp"
 
 #include <cmath>
 
-#include "JonswapSpectrum.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/wave_models/JonswapSpectrum.hpp"
 #define PI M_PI
 
 constexpr int NB_TRIALS = 10;

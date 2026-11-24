@@ -5,13 +5,13 @@
  *      Author: cady
  */
 
-#include "WaveModel.hpp"
+#include "xdyn/wave_models/WaveModel.hpp"
 
 #include <cmath>  // For isnan
 #include <cmath>
 
-#include "discretize.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
+#include "xdyn/wave_models/discretize.hpp"
 
 WaveModel::WaveModel(const DiscreteDirectionalWaveSpectrum& spectrum)
     : flat_spectrum(flatten(spectrum))

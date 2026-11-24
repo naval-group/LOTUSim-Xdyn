@@ -10,7 +10,7 @@
 #include <Eigen/Dense>
 #include <functional>
 
-#include "GZTypes.hpp"
+#include "xdyn/gz_curves/GZTypes.hpp"
 
 namespace GZ {
 using FType = std::function<Resultant(const ::GZ::State&)>;

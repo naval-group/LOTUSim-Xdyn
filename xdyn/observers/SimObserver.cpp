@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "SimObserver.hpp"
+#include "xdyn/observers/SimObserver.hpp"
 
 #include "xdyn/core/Sim.hpp"
 

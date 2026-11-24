@@ -7,8 +7,8 @@
 
 #pragma once
 
-#include "MapObserver.hpp"
 #include "xdyn/core/Res.hpp"
+#include "xdyn/observers/MapObserver.hpp"
 
 class EverythingObserver : public MapObserver {
 public:

@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "DiscreteDirectionalWaveSpectrum.hpp"
+#include "xdyn/wave_models/DiscreteDirectionalWaveSpectrum.hpp"
 
 #include <cmath>
 

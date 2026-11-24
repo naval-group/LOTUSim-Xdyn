@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "maneuvering_grammar.hpp"
+#include "xdyn/force_models/maneuvering_grammar.hpp"
 
 class NumericalEvaluator : public boost::static_visitor<double> {
 public:

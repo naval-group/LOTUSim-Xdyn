@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "CumulateTest.hpp"
+#include "ssc/integrate/unit_tests/inc/CumulateTest.hpp"
 
 #include "ssc/integrate/Cumulate.hpp"
 

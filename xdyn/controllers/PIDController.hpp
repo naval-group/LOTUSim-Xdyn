@@ -7,10 +7,10 @@
 
 #pragma once
 
-#include <ssc/solver.hpp>
 #include <string>
 
-#include "Controller.hpp"
+#include "ssc/solver.hpp"
+#include "xdyn/controllers/Controller.hpp"
 #include "xdyn/core/State.hpp"
 
 class PIDController : public Controller {

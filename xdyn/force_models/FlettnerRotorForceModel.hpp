@@ -3,12 +3,12 @@
 #include <Eigen/Dense>
 #include <map>
 #include <memory>  // std::unique_ptr
-#include <ssc/interpolation.hpp>
-#include <ssc/kinematics.hpp>
 #include <string>
 #include <utility>  // std::pair
 #include <vector>
 
+#include "ssc/interpolation.hpp"
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/ForceModel.hpp"
 

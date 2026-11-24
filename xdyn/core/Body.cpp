@@ -5,15 +5,15 @@
  *      Author: cady
  */
 
-#include "Body.hpp"
+#include "xdyn/core/Body.hpp"
 
 #include <cmath>
 #include <iostream>
 
-#include "EnvironmentAndFrames.hpp"
-#include "Observer.hpp"
+#include "xdyn/core/EnvironmentAndFrames.hpp"
+#include "xdyn/core/Observer.hpp"
+#include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/exceptions/NumericalErrorException.hpp"
-#include "yaml2eigen.hpp"
 
 Body::Body(
     const size_t i,

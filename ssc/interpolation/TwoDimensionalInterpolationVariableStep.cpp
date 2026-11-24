@@ -4,7 +4,7 @@
  * \date Dec 17, 2014
  * \author cec
  */
-#include "TwoDimensionalInterpolationVariableStep.hpp"
+#include "ssc/interpolation/TwoDimensionalInterpolationVariableStep.hpp"
 
 ssc::interpolation::TwoDimensionalInterpolationVariableStep::
     TwoDimensionalInterpolationVariableStep(

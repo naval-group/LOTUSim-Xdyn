@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "ResistanceCurveForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/ResistanceCurveForceModelTest.hpp"
 
-#include "ResistanceCurveForceModel.hpp"
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/force_models/ResistanceCurveForceModel.hpp"
 
 constexpr double EPS = 1E-6;
 

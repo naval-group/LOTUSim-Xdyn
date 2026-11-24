@@ -1,14 +1,15 @@
-#include "HoltropMennenForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/HoltropMennenForceModelTest.hpp"
+
+#include <gmock/gmock.h>
 
 #include <cmath>
 #include <sstream>
 #include <string>
 #include <vector>
 
-#include "HoltropMennenForceModel.hpp"
-#include "gmock/gmock.h"
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
+#include "xdyn/force_models/HoltropMennenForceModel.hpp"
 
 HoltropMennenForceModelTest::HoltropMennenForceModelTest()
     : a(ssc::random_data_generator::DataGenerator(45454)), env()

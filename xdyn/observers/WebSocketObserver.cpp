@@ -1,6 +1,6 @@
-#include "WebSocketObserver.hpp"
+#include "xdyn/observers/WebSocketObserver.hpp"
 
-#include <ssc/websocket.hpp>
+#include "ssc/websocket.hpp"
 
 WebSocketObserver::WebSocketObserver(const std::string& address, const short unsigned int port)
     : socket(new ssc::websocket::Client(address, port))

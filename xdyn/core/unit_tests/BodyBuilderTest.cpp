@@ -5,9 +5,9 @@
  *      Author: cady
  */
 
-#include "BodyBuilderTest.hpp"
+#include "xdyn/core/unit_tests/BodyBuilderTest.hpp"
 
-#include "BodyBuilder.hpp"
+#include "xdyn/core/BodyBuilder.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlDynamics6x6Matrix.hpp"

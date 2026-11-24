@@ -1,7 +1,6 @@
-#include "LinearStiffnessForceModel.hpp"
+#include "xdyn/force_models/LinearStiffnessForceModel.hpp"
 
-#include <ssc/kinematics.hpp>
-
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"

@@ -5,13 +5,13 @@
  *      Author: cady
  */
 
-#include "parse_XdynForMECommandLineArguments.hpp"
+#include "xdyn/cli/parse_XdynForMECommandLineArguments.hpp"
 
 #include <cstdlib>  // EXIT_FAILURE, EXIT_SUCCESS
 #include <iostream>
 
-#include "XdynForMECommandLineArguments.hpp"
-#include "display_command_line_arguments.hpp"
+#include "xdyn/cli/XdynForMECommandLineArguments.hpp"
+#include "xdyn/cli/display_command_line_arguments.hpp"
 
 bool invalid(const XdynForMECommandLineArguments& input)
 {

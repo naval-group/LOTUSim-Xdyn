@@ -1,4 +1,4 @@
-#include "Hdf5WaveObserverBuilder.hpp"
+#include "xdyn/observers/Hdf5WaveObserverBuilder.hpp"
 
 #include "xdyn/hdf5/h5_interface.hpp"
 

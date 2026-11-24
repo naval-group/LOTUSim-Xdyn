@@ -4,12 +4,12 @@
  *  Created on: Jul 31, 2014
  *      Author: cady
  */
-#include "WaveDirectionalSpreading.hpp"
+#include "xdyn/wave_models/WaveDirectionalSpreading.hpp"
 
 #include <algorithm>
 #include <cmath>
 
-#include "SumOfWaveDirectionalSpreadings.hpp"
+#include "xdyn/wave_models/SumOfWaveDirectionalSpreadings.hpp"
 #define PI M_PI
 
 WaveDirectionalSpreading::WaveDirectionalSpreading() : psi0(0) {}

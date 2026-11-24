@@ -1,8 +1,8 @@
-#include "h5_version.h"
+#include "xdyn/hdf5/h5_version.h"
 
 #include <stdio.h>
 
-#include "h5_tools.h"
+#include "xdyn/hdf5/h5_tools.h"
 #include "xdyn/version/version.h"
 
 /**

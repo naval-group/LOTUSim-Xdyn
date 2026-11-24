@@ -7,12 +7,13 @@
 
 #pragma once
 
+#include <gmock/gmock.h>
+
 #include <boost/numeric/odeint/stepper/controlled_step_result.hpp>
 #include <functional>
 #include <memory>
 #include <vector>
 
-#include "gmock/gmock.h"
 #include "ssc/solver/ContinuousSystem.hpp"
 #include "ssc/solver/DiscreteSystem.hpp"
 #include "ssc/solver/EventHandler.hpp"

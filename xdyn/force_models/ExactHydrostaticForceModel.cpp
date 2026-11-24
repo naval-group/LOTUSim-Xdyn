@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "ExactHydrostaticForceModel.hpp"
+#include "xdyn/force_models/ExactHydrostaticForceModel.hpp"
 
 #include "xdyn/core/Body.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"

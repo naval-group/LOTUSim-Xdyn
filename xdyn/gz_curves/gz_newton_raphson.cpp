@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "gz_newton_raphson.hpp"
+#include "xdyn/gz_curves/gz_newton_raphson.hpp"
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
 

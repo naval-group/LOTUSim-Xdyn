@@ -5,11 +5,11 @@
  *      Author: cady
  */
 
-#include "GRPCForceModelTest.hpp"
+#include "xdyn/grpc/unit_tests/GRPCForceModelTest.hpp"
 
-#include "GRPCForceModel.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/grpc/GRPCForceModel.hpp"
 
 TEST_F(GRPCForceModelTest, can_parse_reference_frame)
 {

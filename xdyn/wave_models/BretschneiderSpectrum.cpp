@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "BretschneiderSpectrum.hpp"
+#include "xdyn/wave_models/BretschneiderSpectrum.hpp"
 
 #include <cmath>
 

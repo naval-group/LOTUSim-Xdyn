@@ -5,16 +5,16 @@
  *      Author: cady
  */
 
-#include "RadiationDampingBuilderTest.hpp"
+#include "xdyn/hydro_db/unit_tests/RadiationDampingBuilderTest.hpp"
 
 #include <cmath>
-#include <ssc/integrate.hpp>
-#include <ssc/macros.hpp>
 
-#include "RadiationDampingBuilder.hpp"
-#include "hdb_test.hpp"
+#include "ssc/integrate.hpp"
+#include "ssc/macros.hpp"
 #include "xdyn/core/History.hpp"
+#include "xdyn/hydro_db/RadiationDampingBuilder.hpp"
 #include "xdyn/hydro_db/unit_tests/analytical_radiation_damping.hpp"
+#include "xdyn/hydro_db/unit_tests/hdb_test.hpp"
 #define PI M_PI
 
 constexpr double EPS = 1E-10;

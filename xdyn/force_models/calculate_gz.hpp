@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include <ssc/kinematics.hpp>
+#include "ssc/kinematics.hpp"
 
 double calculate_gz(
     const ssc::kinematics::Transform& body2ned,

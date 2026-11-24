@@ -7,8 +7,7 @@
 
 #pragma once
 
-#include <ssc/kinematics.hpp>
-
+#include "ssc/kinematics.hpp"
 #include "xdyn/wave_models/SurfaceElevationInterface.hpp"
 
 /** \brief Flat sea surface.

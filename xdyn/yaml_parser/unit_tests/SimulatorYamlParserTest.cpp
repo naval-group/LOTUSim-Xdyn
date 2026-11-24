@@ -5,20 +5,21 @@
  *      Author: cady
  */
 
-#include "SimulatorYamlParserTest.hpp"
+#include "xdyn/yaml_parser/unit_tests/SimulatorYamlParserTest.hpp"
+
+#include <gmock/gmock.h>
 
 #include <boost/algorithm/string.hpp>  // For boost::replace_all
 
-#include "check_input_yaml.hpp"
-#include "gmock/gmock.h"
-#include "parse_controllers.hpp"
-#include "parse_time_series.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlSimulatorInput.hpp"
 #include "xdyn/input/YamlWaveModelInput.hpp"
 #include "xdyn/yaml_parser/SimulatorYamlParser.hpp"
+#include "xdyn/yaml_parser/check_input_yaml.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
+#include "xdyn/yaml_parser/parse_controllers.hpp"
+#include "xdyn/yaml_parser/parse_time_series.hpp"
 
 using namespace testing;  // So we can use 'ElementsAre' unqualified
 

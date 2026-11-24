@@ -1,4 +1,4 @@
-#include "ConfBuilder.hpp"
+#include "xdyn/servers/ConfBuilder.hpp"
 
 #include "xdyn/simulator_api/simulator_api.hpp"
 #include "xdyn/yaml_parser/SimulatorYamlParser.hpp"

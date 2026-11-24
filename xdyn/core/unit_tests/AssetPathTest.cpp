@@ -2,7 +2,7 @@
  * AssetPathTest.cpp
  */
 
-#include "AssetPathTest.hpp"
+#include "xdyn/core/unit_tests/AssetPathTest.hpp"
 
 #include <filesystem>
 

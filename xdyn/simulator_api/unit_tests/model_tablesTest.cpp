@@ -2,15 +2,16 @@
  * model_tablesTest.cpp
  */
 
+#include <gtest/gtest.h>
+
 #include <algorithm>
 #include <string>
 
-#include "gtest/gtest.h"
-#include "model_tables.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/force_models/ConstantForceModel.hpp"
 #include "xdyn/force_models/force_model_table.hpp"
 #include "xdyn/grpc/GRPCForceModel.hpp"
+#include "xdyn/simulator_api/model_tables.hpp"
 
 namespace {
 std::string error_from(const YamlModel& yaml)

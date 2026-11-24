@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "TestMeshes.hpp"
+#include "xdyn/mesh/unit_tests/TestMeshes.hpp"
 
 TestMesh case_0()
 {

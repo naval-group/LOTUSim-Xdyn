@@ -7,8 +7,8 @@
 
 #pragma once
 
-#include "MeshIntersector.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
+#include "xdyn/mesh/MeshIntersector.hpp"
 
 /**  \author cady
  *  \date May 20, 2014, 8:47:20 AM

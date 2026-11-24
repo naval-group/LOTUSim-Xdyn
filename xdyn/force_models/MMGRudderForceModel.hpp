@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "MMGPropellerForceModel.hpp"
+#include "xdyn/force_models/MMGPropellerForceModel.hpp"
 
 /** \details This class was created to define the rudder model used in the MMG model
  *

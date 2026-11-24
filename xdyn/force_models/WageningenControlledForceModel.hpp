@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "AbstractWageningen.hpp"
+#include "xdyn/force_models/AbstractWageningen.hpp"
 
 constexpr int NB_COEFF_KT = 39;
 constexpr int NB_COEFF_KQ = 47;

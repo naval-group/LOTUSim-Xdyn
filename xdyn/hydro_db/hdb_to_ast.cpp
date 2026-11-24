@@ -5,9 +5,9 @@
  *      Author: cady
  */
 
-#include "hdb_to_ast.hpp"
+#include "xdyn/hydro_db/hdb_to_ast.hpp"
 
-#include "hdb_grammar.hpp"
+#include "xdyn/hydro_db/hdb_grammar.hpp"
 
 class Ast_visitor : public boost::static_visitor<> {
 public:

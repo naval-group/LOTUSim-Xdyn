@@ -1,7 +1,7 @@
-#include "CSVLineByLineReaderTest.hpp"
+#include "xdyn/controllers/unit_tests/CSVLineByLineReaderTest.hpp"
 
-#include "CSVYaml.hpp"
-#include "TempFile.hpp"
+#include "xdyn/controllers/CSVYaml.hpp"
+#include "xdyn/controllers/TempFile.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 
 CSVLineByLineReaderTest::CSVLineByLineReaderTest() : a(29081981) {}

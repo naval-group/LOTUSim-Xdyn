@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "XdynForME.hpp"
+#include "xdyn/servers/XdynForME.hpp"
 
 #include <tuple>
 
-#include "SimulationServerObserver.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
+#include "xdyn/servers/SimulationServerObserver.hpp"
 
 XdynForME::XdynForME(const std::string& yaml_model) : builder(yaml_model) {}
 

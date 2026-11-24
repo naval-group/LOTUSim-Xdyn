@@ -2,7 +2,7 @@
  * BasicBuoyancyForceModel.cpp
  */
 
-#include "BasicBuoyancyForceModel.hpp"
+#include "xdyn/force_models/BasicBuoyancyForceModel.hpp"
 
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"

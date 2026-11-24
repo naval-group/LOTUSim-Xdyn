@@ -5,16 +5,16 @@
  *      Author: cady
  */
 
-#include "BlockedDOF.hpp"
+#include "xdyn/core/BlockedDOF.hpp"
 
 #include <Eigen/Dense>
 #include <algorithm>
 #include <map>
-#include <ssc/csv_file_reader.hpp>
-#include <ssc/interpolation.hpp>
-#include <ssc/text_file_reader.hpp>
 #include <vector>
 
+#include "ssc/csv_file_reader.hpp"
+#include "ssc/interpolation.hpp"
+#include "ssc/text_file_reader.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/exceptions/NumericalErrorException.hpp"
 

@@ -5,9 +5,9 @@
  *      Author: cady
  */
 
-#include "DiracDirectionalSpreadingTest.hpp"
+#include "xdyn/wave_models/unit_tests/DiracDirectionalSpreadingTest.hpp"
 
-#include "DiracDirectionalSpreading.hpp"
+#include "xdyn/wave_models/DiracDirectionalSpreading.hpp"
 
 DiracDirectionalSpreadingTest::DiracDirectionalSpreadingTest()
     : a(ssc::random_data_generator::DataGenerator(58212))

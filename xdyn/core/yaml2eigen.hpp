@@ -8,9 +8,10 @@
 #pragma once
 
 #include <Eigen/Dense>
-#include <ssc/kinematics.hpp>
 #include <string>
 #include <vector>
+
+#include "ssc/kinematics.hpp"
 
 struct YamlAngle;
 struct YamlCoordinates;

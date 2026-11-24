@@ -5,13 +5,13 @@
  * \author cec
  */
 
-#include "KinematicsTests.hpp"
+#include "ssc/kinematics/unit_tests/inc/KinematicsTests.hpp"
 
-#include "random_kinematics.hpp"
 #include "ssc/kinematics/Kinematics.hpp"
 #include "ssc/kinematics/KinematicsException.hpp"
 #include "ssc/kinematics/rotation_matrix_builders.hpp"
-#include "transform_double_equal.hpp"
+#include "ssc/kinematics/unit_tests/inc/random_kinematics.hpp"
+#include "ssc/kinematics/unit_tests/inc/transform_double_equal.hpp"
 
 constexpr double EPS = 1E-13;
 

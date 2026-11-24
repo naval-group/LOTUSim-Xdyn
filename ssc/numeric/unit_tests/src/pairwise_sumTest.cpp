@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "pairwise_sumTest.hpp"
+#include "ssc/numeric/unit_tests/inc/pairwise_sumTest.hpp"
 
 #include "ssc/numeric/pairwise_sum.hpp"
 

@@ -5,7 +5,7 @@
  *      Author: LLI
  */
 
-#include "SchedulerTests.hpp"
+#include "ssc/solver/unit_tests/inc/SchedulerTests.hpp"
 
 #include "ssc/solver/Scheduler.hpp"
 

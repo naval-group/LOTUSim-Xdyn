@@ -5,10 +5,10 @@
  *      Author: cady
  */
 
-#include "parse_time_seriesTest.hpp"
+#include "xdyn/yaml_parser/unit_tests/parse_time_seriesTest.hpp"
 
-#include "parse_time_series.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/yaml_parser/parse_time_series.hpp"
 
 parse_time_seriesTest::parse_time_seriesTest()
     : a(ssc::random_data_generator::DataGenerator(542121))

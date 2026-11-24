@@ -21,12 +21,12 @@
 
 #pragma once
 
-#include <ssc/data_source.hpp>
-#include <ssc/kinematics.hpp>
-#include <ssc/solver/ContinuousSystem.hpp>
-#include <ssc/solver/DiscreteSystem.hpp>
 #include <vector>
 
+#include "ssc/data_source.hpp"
+#include "ssc/kinematics.hpp"
+#include "ssc/solver/ContinuousSystem.hpp"
+#include "ssc/solver/DiscreteSystem.hpp"
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/ForceModel.hpp"

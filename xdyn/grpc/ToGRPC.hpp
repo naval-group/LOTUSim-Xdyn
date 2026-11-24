@@ -10,13 +10,13 @@
 #include <grpcpp/grpcpp.h>
 
 #include <memory>
-#include <ssc/macros.hpp>
 
-#include "GRPCForceModel.hpp"
-#include "GRPCTypes.hpp"
 #include "force.grpc.pb.h"
 #include "force.pb.h"
+#include "ssc/macros.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
+#include "xdyn/grpc/GRPCForceModel.hpp"
+#include "xdyn/grpc/GRPCTypes.hpp"
 #include "xdyn/wave_models/DiscreteDirectionalWaveSpectrum.hpp"
 
 class HydroDBParser;

@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "HDBParserForTests.hpp"
+#include "xdyn/force_models/unit_tests/HDBParserForTests.hpp"
 
 HDBParserForTests::HDBParserForTests(
     const std::vector<double>& omega_,

@@ -1,4 +1,4 @@
-#include "stl_io_hdf5Test.hpp"
+#include "xdyn/mesh/unit_tests/stl_io_hdf5Test.hpp"
 
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/mesh/stl_io_hdf5.hpp"

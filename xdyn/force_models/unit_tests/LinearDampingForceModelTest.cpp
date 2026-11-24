@@ -4,11 +4,11 @@
  *  Created on: Oct 17, 2014
  *      Author: cady
  */
-#include "LinearDampingForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/LinearDampingForceModelTest.hpp"
 
-#include "LinearDampingForceModel.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
+#include "xdyn/force_models/LinearDampingForceModel.hpp"
 
 #define BODY "body 1"
 

@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "Rectangle.hpp"
+#include "ssc/integrate/Rectangle.hpp"
 
 #include <cmath>
 #include <cstdlib>

@@ -5,7 +5,7 @@
  *      Author: mcharlou2016
  */
 
-#include "WindMeanVelocityProfile.hpp"
+#include "xdyn/wind_models/WindMeanVelocityProfile.hpp"
 
 #include <Eigen/Dense>
 

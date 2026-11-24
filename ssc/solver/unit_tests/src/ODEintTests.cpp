@@ -5,7 +5,7 @@
  *      Author: cec
  */
 
-#include "ODEintTests.hpp"
+#include "ssc/solver/unit_tests/inc/ODEintTests.hpp"
 
 #include <boost/numeric/odeint/stepper/euler.hpp>
 #include <boost/numeric/odeint/stepper/runge_kutta4.hpp>
@@ -16,7 +16,7 @@
 #include "ssc/solver/Observers.hpp"
 #include "ssc/solver/Scheduler.hpp"
 #include "ssc/solver/solve.hpp"
-#include "test_systems.hpp"
+#include "ssc/solver/unit_tests/inc/test_systems.hpp"
 
 using namespace ssc::solver;
 

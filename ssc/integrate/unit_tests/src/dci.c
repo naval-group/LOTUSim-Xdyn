@@ -2,9 +2,9 @@
 
 #include <math.h>
 
-#include "slatec.h"
 #include "ssc/fortran.h"
 #include "ssc/integrate/quadrature.h"
+#include "ssc/integrate/unit_tests/inc/slatec.h"
 
 /* Table of constant values */
 

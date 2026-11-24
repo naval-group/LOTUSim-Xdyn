@@ -1,4 +1,4 @@
-#include "random_data_generator_tests.hpp"
+#include "ssc/random_data_generator/unit_tests/inc/random_data_generator_tests.hpp"
 
 #include <math.h>  // And *not* cmath: otherwise isnan won't work
 

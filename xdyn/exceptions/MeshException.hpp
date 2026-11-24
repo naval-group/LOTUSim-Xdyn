@@ -1,6 +1,6 @@
 #pragma once
 
-#include <ssc/exception_handling.hpp>
+#include "ssc/exception_handling.hpp"
 
 class MeshException : public ::ssc::exception_handling::Exception {
 public:

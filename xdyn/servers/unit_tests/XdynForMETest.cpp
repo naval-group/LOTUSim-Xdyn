@@ -5,13 +5,12 @@
  *      Author: cady
  */
 
-#include "XdynForMETest.hpp"
+#include "xdyn/servers/unit_tests/XdynForMETest.hpp"
 
-#include <ssc/macros.hpp>
-
-#include "JSONSerializer.hpp"
-#include "XdynForME.hpp"
+#include "ssc/macros.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/servers/JSONSerializer.hpp"
+#include "xdyn/servers/XdynForME.hpp"
 constexpr double EPS = 1E-8;
 
 XdynForMETest::XdynForMETest() : a(ssc::random_data_generator::DataGenerator(123456789)) {}

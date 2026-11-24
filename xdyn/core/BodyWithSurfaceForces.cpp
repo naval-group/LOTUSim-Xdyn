@@ -4,11 +4,10 @@
  *  Created on: Jan 9, 2015
  *      Author: cady
  */
-#include "BodyWithSurfaceForces.hpp"
+#include "xdyn/core/BodyWithSurfaceForces.hpp"
 
-#include <ssc/exception_handling.hpp>
-
-#include "EnvironmentAndFrames.hpp"
+#include "ssc/exception_handling.hpp"
+#include "xdyn/core/EnvironmentAndFrames.hpp"
 
 BodyWithSurfaceForces::BodyWithSurfaceForces(
     const size_t i,

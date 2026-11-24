@@ -9,9 +9,7 @@
 #define PI M_PI
 constexpr double EPS = 1E-10;
 
-#include <ssc/macros.hpp>
-
-#include "discretizeTest.hpp"
+#include "ssc/macros.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlWaveModelInput.hpp"
 #include "xdyn/wave_models/Cos2sDirectionalSpreading.hpp"
@@ -20,6 +18,7 @@ constexpr double EPS = 1E-10;
 #include "xdyn/wave_models/JonswapSpectrum.hpp"
 #include "xdyn/wave_models/Stretching.hpp"
 #include "xdyn/wave_models/discretize.hpp"
+#include "xdyn/wave_models/unit_tests/discretizeTest.hpp"
 
 discretizeTest::discretizeTest() : a(ssc::random_data_generator::DataGenerator(8421)) {}
 

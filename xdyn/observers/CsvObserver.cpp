@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "CsvObserver.hpp"
+#include "xdyn/observers/CsvObserver.hpp"
 
 #include <boost/algorithm/string.hpp>
 #include <fstream>

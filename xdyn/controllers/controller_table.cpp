@@ -2,7 +2,7 @@
  * controller_table.cpp
  */
 
-#include "controller_table.hpp"
+#include "xdyn/controllers/controller_table.hpp"
 
 #include <array>
 

@@ -5,7 +5,7 @@
  *      Author: mcharlou2016
  */
 
-#include "UniformWindVelocityProfile.hpp"
+#include "xdyn/wind_models/UniformWindVelocityProfile.hpp"
 
 #include <math.h>
 

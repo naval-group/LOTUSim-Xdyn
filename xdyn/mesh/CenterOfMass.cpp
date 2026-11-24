@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "CenterOfMass.hpp"
+#include "xdyn/mesh/CenterOfMass.hpp"
 
 CenterOfMass::CenterOfMass(const EPoint& G_, const double v_)
     : G(G_), volume(v_), all_facets_are_in_same_plane(false)

@@ -4,17 +4,18 @@
  *  Created on: Feb 27, 2015
  *      Author: cady
  */
-#include "ClosingFacetComputerTest.hpp"
+#include "xdyn/mesh/unit_tests/ClosingFacetComputerTest.hpp"
+
+#include <gmock/gmock.h>
 
 #include <Eigen/Dense>
 #include <cmath>
-#include <ssc/macros.hpp>
 
-#include "2DMeshDisplay.hpp"
-#include "ClosingFacetComputer.hpp"
-#include "TestMeshes.hpp"
-#include "gmock/gmock.h"
+#include "ssc/macros.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
+#include "xdyn/mesh/2DMeshDisplay.hpp"
+#include "xdyn/mesh/ClosingFacetComputer.hpp"
+#include "xdyn/mesh/unit_tests/TestMeshes.hpp"
 #define PI M_PI
 
 ClosingFacetComputerTest::ClosingFacetComputerTest()

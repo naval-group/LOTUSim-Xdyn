@@ -10,15 +10,15 @@
 #include <exception>
 #include <functional>
 #include <iostream>
-#include <ssc/solver/Scheduler.hpp>
-#include <ssc/solver/solve.hpp>
-#include <ssc/solver/steppers.hpp>
-#include <ssc/text_file_reader.hpp>
 
-#include "ErrorReporter.hpp"
-#include "XdynCommandLineArguments.hpp"
-#include "build_observers_description.hpp"
-#include "parse_XdynCommandLineArguments.hpp"
+#include "ssc/solver/Scheduler.hpp"
+#include "ssc/solver/solve.hpp"
+#include "ssc/solver/steppers.hpp"
+#include "ssc/text_file_reader.hpp"
+#include "xdyn/cli/ErrorReporter.hpp"
+#include "xdyn/cli/XdynCommandLineArguments.hpp"
+#include "xdyn/cli/build_observers_description.hpp"
+#include "xdyn/cli/parse_XdynCommandLineArguments.hpp"
 #include "xdyn/core/AssetPath.hpp"
 #include "xdyn/simulator_api/build_controllers.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"

@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "Cumulate.hpp"
+#include "ssc/integrate/Cumulate.hpp"
 
 #include <list>
 

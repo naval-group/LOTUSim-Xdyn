@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "SignalContainerTest.hpp"
+#include "ssc/data_source/unit_tests/inc/SignalContainerTest.hpp"
 
 #include "ssc/data_source/SignalContainer.hpp"
 

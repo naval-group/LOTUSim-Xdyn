@@ -1,9 +1,9 @@
-#include "MeshBuilder.hpp"
+#include "xdyn/mesh/MeshBuilder.hpp"
 
 #include <algorithm>
 #include <iostream>
 
-#include "mesh_manipulations.hpp"
+#include "xdyn/mesh/mesh_manipulations.hpp"
 
 MeshBuilder::MeshBuilder(const VectorOfVectorOfPoints& v_, const bool check_orientation)
     : v(v_), index(0), edgeIndex(0)

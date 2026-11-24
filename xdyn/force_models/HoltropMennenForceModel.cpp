@@ -1,8 +1,8 @@
-#include "HoltropMennenForceModel.hpp"
+#include "xdyn/force_models/HoltropMennenForceModel.hpp"
 
 #include <cmath>
-#include <ssc/exception_handling.hpp>
 
+#include "ssc/exception_handling.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"

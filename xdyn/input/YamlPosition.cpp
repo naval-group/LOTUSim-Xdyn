@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "YamlPosition.hpp"
+#include "xdyn/input/YamlPosition.hpp"
 
 YamlPosition::YamlPosition() : frame("") {}
 

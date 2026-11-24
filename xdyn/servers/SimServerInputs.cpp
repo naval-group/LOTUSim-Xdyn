@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "SimServerInputs.hpp"
+#include "xdyn/servers/SimServerInputs.hpp"
 
 #include "xdyn/input/YamlSimServerInputs.hpp"
 #include "xdyn/input/YamlState.hpp"

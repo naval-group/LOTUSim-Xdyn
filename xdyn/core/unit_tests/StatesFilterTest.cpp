@@ -4,12 +4,12 @@
  *  Created on: Sep 08, 2021
  *      Author: cady
  */
-#include "StatesFilterTest.hpp"
+#include "xdyn/core/unit_tests/StatesFilterTest.hpp"
 
 #include <cmath>
 
-#include "StatesFilter.hpp"
 #include "xdyn/core/History.hpp"
+#include "xdyn/core/StatesFilter.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/AbstractStates.hpp"
 #include "xdyn/input/YamlBody.hpp"

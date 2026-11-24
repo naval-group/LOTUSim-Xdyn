@@ -5,9 +5,10 @@
  *      Author: cady
  */
 
-#include "display_command_line_arguments.hpp"
+#include "xdyn/cli/display_command_line_arguments.hpp"
 
-#include "boost_program_options_descriptions/OptionPrinter.hpp"
+#include <boost_program_options_descriptions/OptionPrinter.hpp>
+
 #include "xdyn/version/version.h"
 
 std::string description(const std::string& des)

@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "EnvironmentAndFrames.hpp"
+#include "xdyn/core/EnvironmentAndFrames.hpp"
 
 #include <memory>
-#include <ssc/kinematics.hpp>
 
-#include "Observer.hpp"
+#include "ssc/kinematics.hpp"
+#include "xdyn/core/Observer.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/wave_models/SurfaceElevationInterface.hpp"
 using namespace ssc::kinematics;

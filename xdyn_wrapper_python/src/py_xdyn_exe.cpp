@@ -1,11 +1,10 @@
-#include "py_xdyn_exe.hpp"
+#include "xdyn_wrapper_python/src/py_xdyn_exe.hpp"
 
 #include <exception>
 #include <functional>
 #include <iostream>
 #include <vector>
 
-#include "py_pybind_additions.hpp"
 #include "ssc/solver/Scheduler.hpp"
 #include "ssc/solver/solve.hpp"
 #include "ssc/solver/steppers.hpp"
@@ -17,6 +16,7 @@
 #include "xdyn/simulator_api/build_controllers.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"
 #include "xdyn/yaml_parser/SimulatorYamlParser.hpp"
+#include "xdyn_wrapper_python/src/py_pybind_additions.hpp"
 
 namespace py = pybind11;
 

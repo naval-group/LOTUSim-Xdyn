@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "Cos2sDirectionalSpreading.hpp"
+#include "xdyn/wave_models/Cos2sDirectionalSpreading.hpp"
 
 #include <boost/math/special_functions/gamma.hpp>
 #include <cmath>

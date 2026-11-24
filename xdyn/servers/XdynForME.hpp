@@ -9,9 +9,9 @@
 
 #include <string>
 
-#include "ConfBuilder.hpp"
-#include "SimServerInputs.hpp"
 #include "xdyn/input/YamlState.hpp"
+#include "xdyn/servers/ConfBuilder.hpp"
+#include "xdyn/servers/SimServerInputs.hpp"
 
 class XdynForME {
 public:

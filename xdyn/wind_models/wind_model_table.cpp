@@ -2,7 +2,7 @@
  * wind_model_table.cpp
  */
 
-#include "wind_model_table.hpp"
+#include "xdyn/wind_models/wind_model_table.hpp"
 
 #include <array>
 

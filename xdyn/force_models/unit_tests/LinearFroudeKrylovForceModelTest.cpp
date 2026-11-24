@@ -5,11 +5,11 @@
  *      Author: cady
  */
 
-#include "LinearFroudeKrylovForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/LinearFroudeKrylovForceModelTest.hpp"
 
-#include "DiffractionForceModelTest.hpp"
-#include "LinearFroudeKrylovForceModel.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/force_models/LinearFroudeKrylovForceModel.hpp"
+#include "xdyn/force_models/unit_tests/DiffractionForceModelTest.hpp"
 
 #define BODY_NAME "TestShip"
 

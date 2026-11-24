@@ -4,7 +4,7 @@
  *  Created on: May 27, 2019
  *      Author: cady
  */
-#include "SurfaceElevationFromGRPC.hpp"
+#include "xdyn/grpc/SurfaceElevationFromGRPC.hpp"
 
 #include <grpcpp/grpcpp.h>
 

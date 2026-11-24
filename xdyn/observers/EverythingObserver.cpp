@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "EverythingObserver.hpp"
+#include "xdyn/observers/EverythingObserver.hpp"
 
 #include "xdyn/core/Sim.hpp"
 #include "xdyn/core/StateLayout.hpp"

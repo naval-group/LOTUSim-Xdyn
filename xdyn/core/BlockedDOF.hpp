@@ -22,10 +22,10 @@
 #include <Eigen/Dense>
 #include <map>
 #include <memory>
-#include <ssc/kinematics.hpp>
 #include <string>
 #include <vector>
 
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/StateLayout.hpp"
 #include "xdyn/input/YamlBody.hpp"
 

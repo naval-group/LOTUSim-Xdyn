@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "SumOfWaveDirectionalSpreadings.hpp"
+#include "xdyn/wave_models/SumOfWaveDirectionalSpreadings.hpp"
 
 #include <list>
 #include <set>
 
-#include "SumOfWaveSpectralDensities.hpp"
+#include "xdyn/wave_models/SumOfWaveSpectralDensities.hpp"
 
 SumOfWaveDirectionalSpreadings::SumOfWaveDirectionalSpreadings(const WaveDirectionalSpreading& w)
     : terms(

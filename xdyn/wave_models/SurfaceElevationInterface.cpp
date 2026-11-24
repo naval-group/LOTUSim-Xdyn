@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "SurfaceElevationInterface.hpp"
+#include "xdyn/wave_models/SurfaceElevationInterface.hpp"
 
 #include <memory>
-#include <ssc/exception_handling.hpp>
 #include <string>
 
+#include "ssc/exception_handling.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 
 /**

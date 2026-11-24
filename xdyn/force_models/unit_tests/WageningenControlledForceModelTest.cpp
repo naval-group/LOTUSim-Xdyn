@@ -4,7 +4,7 @@
  *  Created on: Oct 22, 2014
  *      Author: cady
  */
-#include "WageningenControlledForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/WageningenControlledForceModelTest.hpp"
 
 #include "xdyn/core/BodyBuilder.hpp"
 #include "xdyn/core/BodyStates.hpp"

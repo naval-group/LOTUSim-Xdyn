@@ -2,7 +2,7 @@
  * Seabed.cpp
  */
 
-#include "Seabed.hpp"
+#include "xdyn/current_models/Seabed.hpp"
 
 #include <stb_image.h>
 

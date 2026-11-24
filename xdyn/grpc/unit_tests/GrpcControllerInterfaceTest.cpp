@@ -5,11 +5,11 @@
  *      Author: cady
  */
 
-#include "GrpcControllerInterfaceTest.hpp"
+#include "xdyn/grpc/unit_tests/GrpcControllerInterfaceTest.hpp"
 
-#include "GrpcControllerInterface.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/grpc/GrpcControllerInterface.hpp"
 
 TEST_F(GrpcControllerInterfaceTest, can_parse_url)
 {

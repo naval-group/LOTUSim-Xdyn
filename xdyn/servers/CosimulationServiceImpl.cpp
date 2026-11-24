@@ -4,7 +4,7 @@
  *  Created on: Oct 20, 2020
  *      Author: cady
  */
-#include "CosimulationServiceImpl.hpp"
+#include "xdyn/servers/CosimulationServiceImpl.hpp"
 
 #include <sstream>
 

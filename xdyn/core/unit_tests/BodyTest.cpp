@@ -5,15 +5,15 @@
  *      Author: cady
  */
 
-#include "BodyTest.hpp"
+#include "xdyn/core/unit_tests/BodyTest.hpp"
 
 #include <cmath>
 #include <memory>
 
-#include "BodyBuilderTest.hpp"
-#include "BodyWithSurfaceForces.hpp"
-#include "EnvironmentAndFrames.hpp"
-#include "State.hpp"
+#include "xdyn/core/BodyWithSurfaceForces.hpp"
+#include "xdyn/core/EnvironmentAndFrames.hpp"
+#include "xdyn/core/State.hpp"
+#include "xdyn/core/unit_tests/BodyBuilderTest.hpp"
 #include "xdyn/yaml_parser/SimulatorYamlParser.hpp"
 #define PI M_PI
 

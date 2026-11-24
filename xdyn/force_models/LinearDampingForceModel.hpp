@@ -20,7 +20,7 @@ struct EnvironmentAndFrames;
  *  \snippet model_wrappers/unit_tests/LinearDampingForceModelTest.cpp LinearDampingForceModelTest
  * expected output
  */
-#include "DampingForceModel.hpp"
+#include "xdyn/force_models/DampingForceModel.hpp"
 
 class LinearDampingForceModel : public DampingForceModel {
 public:

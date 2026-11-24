@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "transform_double_equal.hpp"
+#include "ssc/kinematics/unit_tests/inc/transform_double_equal.hpp"
 
 #include <iostream>
 

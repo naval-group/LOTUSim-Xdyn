@@ -1,9 +1,9 @@
-#include "parse_addressTest.hpp"
+#include "xdyn/yaml_parser/unit_tests/parse_addressTest.hpp"
 
 #include <vector>
 
-#include "parse_address.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/yaml_parser/parse_address.hpp"
 
 parse_addressTest::parse_addressTest() : a(ssc::random_data_generator::DataGenerator(666)) {}
 

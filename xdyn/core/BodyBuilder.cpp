@@ -5,20 +5,20 @@
  *      Author: cady
  */
 
-#include "BodyBuilder.hpp"
+#include "xdyn/core/BodyBuilder.hpp"
 
 #include <Eigen/Dense>
 #include <memory>
-#include <ssc/kinematics.hpp>
 
-#include "BodyWithSurfaceForces.hpp"
-#include "BodyWithoutSurfaceForces.hpp"
+#include "ssc/kinematics.hpp"
+#include "xdyn/core/BodyWithSurfaceForces.hpp"
+#include "xdyn/core/BodyWithoutSurfaceForces.hpp"
+#include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlBody.hpp"
 #include "xdyn/input/YamlRotation.hpp"
 #include "xdyn/mesh/MeshBuilder.hpp"
-#include "yaml2eigen.hpp"
 
 bool is_symmetric(const Eigen::MatrixXd& m)
 {

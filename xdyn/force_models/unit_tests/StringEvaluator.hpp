@@ -9,7 +9,7 @@
 
 #include <sstream>
 
-#include "maneuvering_grammar.hpp"
+#include "xdyn/force_models/maneuvering_grammar.hpp"
 
 class StringEvaluator : public boost::static_visitor<> {
 public:
