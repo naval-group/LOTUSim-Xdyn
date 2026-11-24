@@ -7,9 +7,10 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <ostream>
 #include <string>
+
+#include <Eigen/Dense>
 
 namespace ssc {
 namespace kinematics {

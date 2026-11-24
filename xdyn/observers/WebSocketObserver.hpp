@@ -5,6 +5,7 @@
 #include <vector>
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/observers/DictObserver.hpp"
 
 namespace ssc {

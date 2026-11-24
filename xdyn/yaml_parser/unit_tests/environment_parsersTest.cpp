@@ -7,9 +7,10 @@
 
 #include "xdyn/yaml_parser/unit_tests/environment_parsersTest.hpp"
 
+#include <cmath>
+
 #include <boost/algorithm/string.hpp>  // replace in string
 #include <boost/regex.hpp>
-#include <cmath>
 
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"

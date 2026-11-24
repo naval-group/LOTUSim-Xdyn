@@ -10,6 +10,7 @@
 #include <gtest/gtest.h>
 
 #include "ssc/random_data_generator.hpp"
+
 #include "xdyn/core/SimulatorBuilder.hpp"
 #include "xdyn/input/YamlSimulatorInput.hpp"
 

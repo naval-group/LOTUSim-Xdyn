@@ -5,15 +5,16 @@
 #include <memory>
 #include <thread>
 // For handling Ctrl+C
-#include <unistd.h>
-
-#include <boost/algorithm/string/replace.hpp>
 #include <csignal>
 #include <cstdio>
 #include <memory>
 
+#include <boost/algorithm/string/replace.hpp>
+#include <unistd.h>
+
 #include "ssc/macros.hpp"
 #include "ssc/websocket.hpp"
+
 #include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/servers/JSONSerializer.hpp"
 

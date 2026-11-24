@@ -7,8 +7,6 @@
 #include "xdyn/hydro_db/HDBParser.hpp"
 
 #include <algorithm>
-#include <boost/algorithm/string/predicate.hpp>
-#include <boost/variant.hpp>
 #include <cmath>
 #include <functional>
 #include <limits>
@@ -16,8 +14,12 @@
 #include <set>
 #include <sstream>
 
+#include <boost/algorithm/string/predicate.hpp>
+#include <boost/variant.hpp>
+
 #include "ssc/interpolation.hpp"
 #include "ssc/text_file_reader.hpp"
+
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/hydro_db/hdb_parser_internal_data_structures.hpp"
 #include "xdyn/hydro_db/hdb_to_ast.hpp"

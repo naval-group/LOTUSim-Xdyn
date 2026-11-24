@@ -10,6 +10,7 @@
 #include <memory>
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/core/ForceModel.hpp"
 #include "xdyn/input/YamlRadiationDamping.hpp"
 

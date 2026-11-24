@@ -6,10 +6,11 @@
  */
 
 #pragma once
-#include <Eigen/Dense>
 #include <map>
 #include <string>
 #include <vector>
+
+#include <Eigen/Dense>
 struct Section {
     std::string title;
     std::map<std::string, double> scalar_values;

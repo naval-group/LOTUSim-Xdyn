@@ -31,6 +31,7 @@
 #include "ssc/solver/ContinuousSystem.hpp"
 #include "ssc/solver/Scheduler.hpp"
 #include "ssc/solver/steppers.hpp"
+
 #include "xdyn_wrapper_python/src/py_pybind_additions.hpp"
 
 namespace py = pybind11;

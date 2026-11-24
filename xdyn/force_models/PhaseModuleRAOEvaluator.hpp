@@ -4,6 +4,7 @@
 #include <vector>
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/hydro_db/RaoInterpolator.hpp"
 
 struct BodyStates;

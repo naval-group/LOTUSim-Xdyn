@@ -23,6 +23,7 @@
 #include <tuple>
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/BlockedDOF.hpp"
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/State.hpp"

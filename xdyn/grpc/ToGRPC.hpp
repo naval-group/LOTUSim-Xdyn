@@ -7,13 +7,14 @@
 
 #pragma once
 
+#include <memory>
+
 #include <grpcpp/grpcpp.h>
 
-#include <memory>
+#include "ssc/macros.hpp"
 
 #include "force.grpc.pb.h"
 #include "force.pb.h"
-#include "ssc/macros.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/grpc/GRPCForceModel.hpp"
 #include "xdyn/grpc/GRPCTypes.hpp"

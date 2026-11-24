@@ -7,11 +7,12 @@
 
 #include "ssc/solver/unit_tests/inc/ODEintTests.hpp"
 
+#include <functional>  // Otherwise CLang issues an error (bind.hpp:36:14: error: ‘std::bind’ has not been declared)
+#include <sstream>
+
 #include <boost/numeric/odeint/stepper/euler.hpp>
 #include <boost/numeric/odeint/stepper/runge_kutta4.hpp>
 #include <boost/numeric/odeint/stepper/runge_kutta_cash_karp54.hpp>
-#include <functional>  // Otherwise CLang issues an error (bind.hpp:36:14: error: ‘std::bind’ has not been declared)
-#include <sstream>
 
 #include "ssc/solver/Observers.hpp"
 #include "ssc/solver/Scheduler.hpp"

@@ -10,6 +10,7 @@
 #include <gtest/gtest.h>
 
 #include "ssc/random_data_generator.hpp"
+
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 
 class mesh_manipulationsTest : public ::testing::Test {

@@ -7,8 +7,9 @@
 
 #pragma once
 
-#include <boost/iterator/counting_iterator.hpp>
 #include <iterator>  // std::distance
+
+#include <boost/iterator/counting_iterator.hpp>
 
 namespace ssc {
 namespace numeric {

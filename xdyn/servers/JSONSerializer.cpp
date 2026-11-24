@@ -1,10 +1,10 @@
 #include "xdyn/servers/JSONSerializer.hpp"
 
+#include <iomanip>  // std::setprecision
+
 #include <rapidjson/document.h>
 #include <rapidjson/stringbuffer.h>
 #include <rapidjson/writer.h>
-
-#include <iomanip>  // std::setprecision
 
 #include "ssc/json.hpp"
 

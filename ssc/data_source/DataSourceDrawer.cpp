@@ -7,9 +7,10 @@
 
 #include "ssc/data_source/DataSourceDrawer.hpp"
 
-#include <boost/algorithm/string.hpp>
 #include <map>
 #include <sstream>
+
+#include <boost/algorithm/string.hpp>
 
 using namespace ssc::data_source;
 

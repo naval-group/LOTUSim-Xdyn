@@ -7,8 +7,9 @@
 
 #include "ssc/integrate/Burcher.hpp"
 
-#include <boost/math/special_functions/sinc.hpp>
 #include <cmath>
+
+#include <boost/math/special_functions/sinc.hpp>
 
 #include "ssc/macros/test_macros.hpp"
 

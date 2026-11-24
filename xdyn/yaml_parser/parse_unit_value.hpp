@@ -1,9 +1,9 @@
 #pragma once
 
-#include <yaml-cpp/yaml.h>
-
 #include <string>
 #include <vector>
+
+#include <yaml-cpp/yaml.h>
 
 namespace xdyn {
 namespace yaml_parser {

@@ -11,6 +11,7 @@
 #include <memory>
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlWaveModelInput.hpp"
 #include "xdyn/wave_models/Airy.hpp"

@@ -1,5 +1,12 @@
 #pragma once
 
+#include <iostream>
+#include <map>
+#include <string>
+#include <tuple>
+#include <vector>
+
+#include <Eigen/Dense>
 #include <pybind11/cast.h>
 #include <pybind11/eigen.h>
 #include <pybind11/functional.h>
@@ -8,10 +15,3 @@
 #include <pybind11/pybind11.h>
 #include <pybind11/stl.h>
 #include <pybind11/stl_bind.h>
-
-#include <Eigen/Dense>
-#include <iostream>
-#include <map>
-#include <string>
-#include <tuple>
-#include <vector>

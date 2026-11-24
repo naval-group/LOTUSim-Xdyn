@@ -7,12 +7,14 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <memory>
 #include <tuple>
 
+#include <Eigen/Dense>
+
 #include "ssc/kinematics.hpp"
 #include "ssc/macros.hpp"
+
 #include "xdyn/core/History.hpp"
 #include "xdyn/core/StateLayout.hpp"
 #include "xdyn/core/StatesFilter.hpp"

@@ -10,6 +10,7 @@
 #include <optional>
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/StateLayout.hpp"
 #include "xdyn/current_models/UWCurrentModel.hpp"

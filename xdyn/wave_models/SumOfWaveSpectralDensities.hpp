@@ -10,6 +10,7 @@
 #include <memory>
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/wave_models/WaveSpectralDensity.hpp"
 
 using WaveSpectralDensityPtr = std::shared_ptr<WaveSpectralDensity>;

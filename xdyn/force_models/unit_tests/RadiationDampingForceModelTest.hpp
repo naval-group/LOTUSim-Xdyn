@@ -7,12 +7,13 @@
 
 #pragma once
 
-#include <gtest/gtest.h>
-
 #include <memory>
+
+#include <gtest/gtest.h>
 
 #include "ssc/macros.hpp"
 #include "ssc/random_data_generator/DataGenerator.hpp"
+
 #include "xdyn/core/Body.hpp"
 #include "xdyn/force_models/unit_tests/HDBParserForTests.hpp"
 #include "xdyn/input/YamlRadiationDamping.hpp"

@@ -2,6 +2,7 @@
 
 #include "ssc/solver/solve.hpp"
 #include "ssc/solver/steppers.hpp"
+
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/servers/SimulationServerObserver.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"

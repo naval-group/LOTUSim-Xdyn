@@ -1,9 +1,9 @@
 #pragma once
 
-#include <grpcpp/grpcpp.h>
-
 #include <string>
 #include <vector>
+
+#include <grpcpp/grpcpp.h>
 
 #include "wave_types.pb.h"
 #include "xdyn/wave_models/DiscreteDirectionalWaveSpectrum.hpp"

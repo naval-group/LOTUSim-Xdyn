@@ -10,6 +10,7 @@
 #include <string>
 
 #include "ssc/solver.hpp"
+
 #include "xdyn/controllers/Controller.hpp"
 #include "xdyn/core/State.hpp"
 

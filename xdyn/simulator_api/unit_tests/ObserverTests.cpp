@@ -7,13 +7,14 @@
 
 #include "xdyn/simulator_api/unit_tests/ObserverTests.hpp"
 
-#include <unistd.h>  // usleep
-
 #include <memory>
+
+#include <unistd.h>  // usleep
 
 #include "ssc/solver/solve.hpp"
 #include "ssc/solver/steppers.hpp"
 #include "ssc/websocket.hpp"
+
 #include "xdyn/core/Sim.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"

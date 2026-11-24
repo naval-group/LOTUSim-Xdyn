@@ -1,9 +1,10 @@
 #include "xdyn/cli/parse_XdynForCSCommandLineArguments.hpp"
 
 #include <algorithm>
-#include <boost_program_options_descriptions/OptionPrinter.hpp>
 #include <cstdlib>  // EXIT_FAILURE, EXIT_SUCCESS
 #include <iostream>
+
+#include <boost_program_options_descriptions/OptionPrinter.hpp>
 
 #include "xdyn/cli/display_command_line_arguments.hpp"
 

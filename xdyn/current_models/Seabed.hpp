@@ -6,10 +6,11 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <map>
 #include <string>
 #include <utility>
+
+#include <Eigen/Dense>
 
 struct InterpolationWeights {
     double left, right, down, up;

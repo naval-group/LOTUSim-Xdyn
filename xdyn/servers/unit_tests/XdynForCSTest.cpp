@@ -1,6 +1,7 @@
 #include "xdyn/servers/unit_tests/XdynForCSTest.hpp"
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"

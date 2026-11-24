@@ -6,9 +6,10 @@
  */
 #include "xdyn/wave_models/WaveSpectralDensity.hpp"
 
-#include <boost/math/tools/roots.hpp>
 #include <cmath>  // For isnan
 #include <limits>
+
+#include <boost/math/tools/roots.hpp>
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"

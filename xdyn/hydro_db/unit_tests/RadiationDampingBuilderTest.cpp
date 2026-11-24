@@ -11,6 +11,7 @@
 
 #include "ssc/integrate.hpp"
 #include "ssc/macros.hpp"
+
 #include "xdyn/core/History.hpp"
 #include "xdyn/hydro_db/RadiationDampingBuilder.hpp"
 #include "xdyn/hydro_db/unit_tests/analytical_radiation_damping.hpp"

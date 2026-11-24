@@ -7,8 +7,9 @@
 
 #include "xdyn/wave_models/Cos2sDirectionalSpreading.hpp"
 
-#include <boost/math/special_functions/gamma.hpp>
 #include <cmath>
+
+#include <boost/math/special_functions/gamma.hpp>
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #define PI M_PI

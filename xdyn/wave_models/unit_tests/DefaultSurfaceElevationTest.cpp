@@ -10,6 +10,7 @@
 #include <memory>
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/wave_models/DefaultSurfaceElevation.hpp"
 
 DefaultSurfaceElevationTest::DefaultSurfaceElevationTest()

@@ -10,6 +10,7 @@
 #include <memory>
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/wave_models/WaveDirectionalSpreading.hpp"
 
 /** \brief

@@ -6,6 +6,7 @@
  */
 
 #include "ssc/random_data_generator.hpp"
+
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 
 namespace ssc {

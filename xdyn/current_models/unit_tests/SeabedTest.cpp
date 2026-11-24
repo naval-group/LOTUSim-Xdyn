@@ -4,11 +4,11 @@
 
 #include "xdyn/current_models/unit_tests/SeabedTest.hpp"
 
-#include <gtest/gtest.h>
-
-#include <Eigen/Dense>
 #include <fstream>
 #include <vector>
+
+#include <Eigen/Dense>
+#include <gtest/gtest.h>
 // This test writes the fixture image it then reads back, so it owns stb's writer implementation
 #define STB_IMAGE_WRITE_IMPLEMENTATION
 #include <stb_image_write.h>

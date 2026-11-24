@@ -2,10 +2,10 @@
  * force_model_tableTest.cpp
  */
 
-#include <gtest/gtest.h>
-
 #include <algorithm>
 #include <string>
+
+#include <gtest/gtest.h>
 
 #include "xdyn/force_models/force_model_table.hpp"
 

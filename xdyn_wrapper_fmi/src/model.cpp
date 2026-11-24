@@ -1,7 +1,5 @@
 #include "xdyn_wrapper_fmi/src/model.hpp"
 
-#include <yaml-cpp/yaml.h>
-
 #include <algorithm>
 #include <cctype>
 #include <cstdint>
@@ -10,6 +8,8 @@
 #include <random>
 #include <set>
 #include <sstream>
+
+#include <yaml-cpp/yaml.h>
 
 #include "xdyn/input/YamlSimulatorInput.hpp"
 #include "xdyn/servers/ConfBuilder.hpp"

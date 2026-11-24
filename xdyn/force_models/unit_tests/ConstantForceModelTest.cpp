@@ -11,6 +11,7 @@
 
 #include "ssc/data_source.hpp"
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/BodyBuilder.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"

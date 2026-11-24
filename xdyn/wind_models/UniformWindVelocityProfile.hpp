@@ -7,8 +7,9 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <string>
+
+#include <Eigen/Dense>
 
 #include "xdyn/wind_models/WindMeanVelocityProfile.hpp"
 

@@ -1,8 +1,8 @@
 #include "xdyn/force_models/unit_tests/HydroPolarForceModelTest.hpp"
 
-#include <gmock/gmock.h>
-
 #include <cmath>
+
+#include <gmock/gmock.h>
 
 #include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"

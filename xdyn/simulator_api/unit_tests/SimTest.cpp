@@ -6,13 +6,15 @@
  */
 #include "xdyn/simulator_api/unit_tests/SimTest.hpp"
 
-#include <boost/algorithm/string.hpp>  // replace in string
 #include <cmath>
 #include <fstream>
+
+#include <boost/algorithm/string.hpp>  // replace in string
 
 #include "ssc/data_source.hpp"
 #include "ssc/solver/solve.hpp"
 #include "ssc/solver/steppers.hpp"
+
 #include "xdyn/core/Sim.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"

@@ -7,10 +7,11 @@
 
 #pragma once
 
+#include <vector>
+
 #include <boost/numeric/odeint/stepper/euler.hpp>
 #include <boost/numeric/odeint/stepper/runge_kutta4.hpp>
 #include <boost/numeric/odeint/stepper/runge_kutta_cash_karp54.hpp>
-#include <vector>
 
 namespace ssc {
 namespace solver {

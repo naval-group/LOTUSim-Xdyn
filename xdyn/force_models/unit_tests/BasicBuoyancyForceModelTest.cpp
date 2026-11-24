@@ -8,6 +8,7 @@
 #include <memory>
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"

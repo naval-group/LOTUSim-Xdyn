@@ -7,6 +7,7 @@
 #pragma once
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/ForceModel.hpp"
 
 class Body;

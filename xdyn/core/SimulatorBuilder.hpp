@@ -11,6 +11,7 @@
 
 #include "ssc/data_source.hpp"
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/Sim.hpp"
 #include "xdyn/input/YamlSimulatorInput.hpp"

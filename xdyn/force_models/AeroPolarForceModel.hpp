@@ -1,10 +1,12 @@
 #pragma once
 
-#include <Eigen/Dense>
 #include <memory>
 #include <optional>
 
+#include <Eigen/Dense>
+
 #include "ssc/interpolation.hpp"
+
 #include "xdyn/core/ForceModel.hpp"
 
 class AeroPolarForceModel : public ForceModel {

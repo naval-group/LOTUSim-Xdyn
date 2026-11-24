@@ -5,13 +5,13 @@
  *      Author: cady
  */
 
-#include <google/protobuf/stubs/common.h>
-#include <gtest/gtest.h>
-
 #include <algorithm>
 #include <filesystem>
 #include <random>
 #include <string>
+
+#include <google/protobuf/stubs/common.h>
+#include <gtest/gtest.h>
 
 namespace {
 // What a test writes then depends neither on where the suite is started nor on earlier tests.

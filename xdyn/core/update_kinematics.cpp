@@ -7,6 +7,7 @@
 #include "xdyn/core/update_kinematics.hpp"
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/BodyBuilder.hpp"
 #include "xdyn/core/StateLayout.hpp"

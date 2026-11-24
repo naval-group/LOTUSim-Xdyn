@@ -7,8 +7,9 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <functional>
+
+#include <Eigen/Dense>
 
 #include "xdyn/gz_curves/GZTypes.hpp"
 

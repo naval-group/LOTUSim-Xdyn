@@ -10,6 +10,7 @@
 #include <gtest/gtest.h>
 
 #include "ssc/random_data_generator.hpp"
+
 #include "xdyn/controllers/CSVLineByLineReader.hpp"
 #include "xdyn/controllers/TempFile.hpp"
 

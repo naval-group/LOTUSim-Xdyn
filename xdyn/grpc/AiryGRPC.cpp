@@ -1,10 +1,10 @@
 #include "xdyn/grpc/AiryGRPC.hpp"
 
-#include <grpcpp/grpcpp.h>
-
 #include <iostream>
 #include <string>
 #include <vector>
+
+#include <grpcpp/grpcpp.h>
 
 #include "wave_grpc.grpc.pb.h"
 #include "wave_grpc.pb.h"

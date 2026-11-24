@@ -6,12 +6,13 @@
  */
 #include "xdyn/mesh/unit_tests/ClosingFacetComputerTest.hpp"
 
-#include <gmock/gmock.h>
-
-#include <Eigen/Dense>
 #include <cmath>
 
+#include <Eigen/Dense>
+#include <gmock/gmock.h>
+
 #include "ssc/macros.hpp"
+
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/mesh/2DMeshDisplay.hpp"
 #include "xdyn/mesh/ClosingFacetComputer.hpp"

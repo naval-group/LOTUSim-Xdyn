@@ -11,10 +11,11 @@
 #include <memory>  // std::make_shared
 #include <vector>
 
-#include "force.grpc.pb.h"
-#include "force.pb.h"
 #include "ssc/kinematics.hpp"
 #include "ssc/macros.hpp"
+
+#include "force.grpc.pb.h"
+#include "force.pb.h"
 #include "xdyn/core/Body.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/grpc/FromGRPC.hpp"

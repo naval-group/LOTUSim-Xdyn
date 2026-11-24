@@ -8,6 +8,7 @@
 #include "xdyn/core/unit_tests/update_kinematicsTests.hpp"
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/unit_tests/BodyBuilderTest.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/core/update_kinematics.hpp"

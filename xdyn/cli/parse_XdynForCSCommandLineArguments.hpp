@@ -7,8 +7,9 @@
 
 #pragma once
 
-#include <boost/program_options.hpp>
 #include <string>
+
+#include <boost/program_options.hpp>
 namespace po = boost::program_options;
 
 #include "xdyn/cli/XdynForCSCommandLineArguments.hpp"

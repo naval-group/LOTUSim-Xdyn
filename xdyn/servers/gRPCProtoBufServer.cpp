@@ -1,8 +1,8 @@
 #include "xdyn/servers/gRPCProtoBufServer.hpp"
 
-#include <grpcpp/grpcpp.h>
-
 #include <sstream>
+
+#include <grpcpp/grpcpp.h>
 
 gRPCProtoBufServer::gRPCProtoBufServer(const std::shared_ptr<grpc::Service>& handler_)
     : handler(handler_)

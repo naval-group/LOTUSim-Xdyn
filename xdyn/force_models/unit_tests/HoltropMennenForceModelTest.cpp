@@ -1,11 +1,11 @@
 #include "xdyn/force_models/unit_tests/HoltropMennenForceModelTest.hpp"
 
-#include <gmock/gmock.h>
-
 #include <cmath>
 #include <sstream>
 #include <string>
 #include <vector>
+
+#include <gmock/gmock.h>
 
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"

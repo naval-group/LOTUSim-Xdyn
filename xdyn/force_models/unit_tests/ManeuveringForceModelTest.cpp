@@ -6,9 +6,9 @@
  */
 #include "xdyn/force_models/unit_tests/ManeuveringForceModelTest.hpp"
 
-#include <gmock/gmock.h>
-
 #include <cmath>
+
+#include <gmock/gmock.h>
 
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"

@@ -10,6 +10,7 @@
 #include <gtest/gtest.h>
 
 #include "ssc/random_data_generator.hpp"
+
 #include "xdyn/core/Body.hpp"
 
 class BodyBuilderTest : public ::testing::Test {

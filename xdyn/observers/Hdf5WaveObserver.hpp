@@ -1,11 +1,12 @@
 #pragma once
 
-#include <H5Cpp.h>
-
 #include <memory>
 #include <string>
 
+#include <H5Cpp.h>
+
 #include "ssc/macros.hpp"
+
 #include "xdyn/wave_models/SurfaceElevationGrid.hpp"
 
 class Hdf5WaveObserver {

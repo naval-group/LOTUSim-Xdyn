@@ -7,9 +7,9 @@
 
 #include "xdyn/force_models/unit_tests/LinearHydrostaticForceModelTest.hpp"
 
-#include <gmock/gmock.h>
-
 #include <cmath>
+
+#include <gmock/gmock.h>
 
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/force_models/LinearHydrostaticForceModel.hpp"

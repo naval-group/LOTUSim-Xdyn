@@ -10,6 +10,7 @@
 constexpr double EPS = 1E-10;
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlWaveModelInput.hpp"
 #include "xdyn/wave_models/Cos2sDirectionalSpreading.hpp"

@@ -10,6 +10,7 @@
 #include <memory>
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/controllers/InterpolationModule.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlTimeSeries.hpp"

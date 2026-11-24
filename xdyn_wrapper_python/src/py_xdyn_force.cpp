@@ -6,6 +6,7 @@
 #include "ssc/data_source/DataSource.hpp"
 #include "ssc/kinematics/Point.hpp"
 #include "ssc/kinematics/Wrench.hpp"
+
 #include "xdyn/core/ForceModel.hpp"
 #include "xdyn/core/ImmersedSurfaceForceModel.hpp"
 #include "xdyn/force_models/AbstractRaoForceModel.hpp"

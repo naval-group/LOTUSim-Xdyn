@@ -6,6 +6,7 @@
 #include <list>
 
 #include "ssc/decode_unit.hpp"
+
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #define PI M_PI
 constexpr double DEG2RAD = PI / 180.;

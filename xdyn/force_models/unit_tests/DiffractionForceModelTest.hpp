@@ -10,6 +10,7 @@
 #include <gtest/gtest.h>
 
 #include "ssc/random_data_generator/DataGenerator.hpp"
+
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/wave_models/WaveModel.hpp"
 

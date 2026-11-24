@@ -7,8 +7,9 @@
 
 #pragma once
 
-#include <boost/numeric/odeint/stepper/controlled_step_result.hpp>
 #include <memory>
+
+#include <boost/numeric/odeint/stepper/controlled_step_result.hpp>
 
 #include "ssc/solver/DiscreteSystem.hpp"
 #include "ssc/solver/EventHandler.hpp"

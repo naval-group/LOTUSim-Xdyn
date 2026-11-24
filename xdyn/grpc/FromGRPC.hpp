@@ -9,9 +9,10 @@
 
 #include <grpcpp/grpcpp.h>
 
+#include "ssc/kinematics.hpp"
+
 #include "force.grpc.pb.h"
 #include "force.pb.h"
-#include "ssc/kinematics.hpp"
 #include "xdyn/grpc/GRPCTypes.hpp"
 
 class FromGRPC {

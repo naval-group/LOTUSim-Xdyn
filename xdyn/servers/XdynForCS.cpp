@@ -4,6 +4,7 @@
 
 #include "ssc/solver/solve.hpp"
 #include "ssc/solver/steppers.hpp"
+
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/servers/CoSimulationObserver.hpp"
 #include "xdyn/servers/JSONSerializer.hpp"

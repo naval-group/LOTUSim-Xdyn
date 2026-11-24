@@ -3,6 +3,7 @@
 #include <set>
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/mesh/CenterOfMass.hpp"
 #include "xdyn/mesh/Mesh.hpp"
 

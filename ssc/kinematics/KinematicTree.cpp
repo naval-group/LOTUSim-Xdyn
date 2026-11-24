@@ -8,9 +8,10 @@
 #include "ssc/kinematics/KinematicTree.hpp"
 
 #include <algorithm>  // std::reverse
+#include <map>
+
 #include <boost/graph/adjacency_list.hpp>
 #include <boost/graph/dijkstra_shortest_paths.hpp>
-#include <map>
 
 #include "ssc/kinematics/KinematicsException.hpp"
 

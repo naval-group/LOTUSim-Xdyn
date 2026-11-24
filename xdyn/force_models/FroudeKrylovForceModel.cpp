@@ -8,6 +8,7 @@
 #include "xdyn/force_models/FroudeKrylovForceModel.hpp"
 
 #include "ssc/exception_handling.hpp"
+
 #include "xdyn/core/Body.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 

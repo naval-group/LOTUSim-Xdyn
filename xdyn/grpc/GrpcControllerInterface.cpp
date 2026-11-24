@@ -1,12 +1,13 @@
 #include "xdyn/grpc/GrpcControllerInterface.hpp"
 
+#include <memory>
+
 #include <grpcpp/grpcpp.h>
 
-#include <memory>
+#include "ssc/kinematics.hpp"
 
 #include "controller.grpc.pb.h"
 #include "controller.pb.h"
-#include "ssc/kinematics.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/grpc/grpc_error_outputter.hpp"

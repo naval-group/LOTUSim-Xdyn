@@ -7,12 +7,13 @@
 
 #pragma once
 
-#include <gtest/gtest.h>
-
 #include <memory>
+
+#include <gtest/gtest.h>
 
 #include "ssc/macros.hpp"
 #include "ssc/random_data_generator/DataGenerator.hpp"
+
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 #include "xdyn/wave_models/WaveModel.hpp"

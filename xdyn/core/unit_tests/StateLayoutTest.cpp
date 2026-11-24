@@ -1,7 +1,7 @@
-#include <gtest/gtest.h>
-
 #include <type_traits>
 #include <utility>
+
+#include <gtest/gtest.h>
 
 #include "xdyn/core/StateLayout.hpp"
 

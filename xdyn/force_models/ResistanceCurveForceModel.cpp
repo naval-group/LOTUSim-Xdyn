@@ -10,6 +10,7 @@
 #include <iostream>
 
 #include "ssc/interpolation.hpp"
+
 #include "xdyn/core/Body.hpp"
 #include "xdyn/yaml_parser/environment_parsers.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"

@@ -27,6 +27,7 @@
 #include "ssc/kinematics.hpp"
 #include "ssc/solver/ContinuousSystem.hpp"
 #include "ssc/solver/DiscreteSystem.hpp"
+
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/ForceModel.hpp"
