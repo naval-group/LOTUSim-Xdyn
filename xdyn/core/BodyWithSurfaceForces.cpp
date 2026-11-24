@@ -7,6 +7,7 @@
 #include "xdyn/core/BodyWithSurfaceForces.hpp"
 
 #include "ssc/exception_handling.hpp"
+
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 
 BodyWithSurfaceForces::BodyWithSurfaceForces(

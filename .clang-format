@@ -41,3 +41,15 @@ BraceWrapping:
   SplitEmptyRecord: true
   SplitEmptyNamespace: true
 BreakBeforeBraces: Custom
+
+# One block per owner, after the file's own header: the C++ standard library, third-party, SSC, xdyn.
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '^<[a-z_]+>$'
+    Priority: 1
+  - Regex: '^<'
+    Priority: 2
+  - Regex: '^"ssc/'
+    Priority: 3
+  - Regex: '.*'
+    Priority: 4

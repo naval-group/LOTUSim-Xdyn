@@ -1,7 +1,8 @@
 #include "ssc/websocket/unit_tests/inc/BoostAsioTest.hpp"
 
-#include <boost/asio.hpp>
 #include <chrono>
+
+#include <boost/asio.hpp>
 
 BoostAsioTest::BoostAsioTest() : a(ssc::random_data_generator::DataGenerator(546545)) {}
 

@@ -9,6 +9,7 @@
 #include <memory>
 
 #include "ssc/data_source.hpp"
+
 #include "xdyn/core/ForceModel.hpp"
 #include "xdyn/core/unit_tests/random_kinematics.hpp"
 

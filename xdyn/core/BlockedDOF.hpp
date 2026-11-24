@@ -19,13 +19,15 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <map>
 #include <memory>
 #include <string>
 #include <vector>
 
+#include <Eigen/Dense>
+
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/StateLayout.hpp"
 #include "xdyn/input/YamlBody.hpp"
 

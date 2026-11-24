@@ -10,6 +10,7 @@
 #include <cmath>  // For isnan
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/input/YamlWaveModelInput.hpp"
 

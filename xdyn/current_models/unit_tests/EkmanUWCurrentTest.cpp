@@ -4,11 +4,11 @@
 
 #include "xdyn/current_models/unit_tests/EkmanUWCurrentTest.hpp"
 
-#include <stb_image_write.h>
-
-#include <Eigen/Dense>
 #include <cstdio>
 #include <vector>
+
+#include <Eigen/Dense>
+#include <stb_image_write.h>
 
 #include "xdyn/current_models/EkmanUWCurrentModel.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"

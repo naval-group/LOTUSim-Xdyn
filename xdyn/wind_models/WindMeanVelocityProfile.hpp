@@ -7,10 +7,11 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <memory>
 #include <optional>
 #include <string>
+
+#include <Eigen/Dense>
 
 #include "xdyn/input/YamlModel.hpp"
 #include "xdyn/wind_models/WindModel.hpp"

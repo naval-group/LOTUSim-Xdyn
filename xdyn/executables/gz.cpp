@@ -5,12 +5,13 @@
  *      Author: cady
  */
 
-#include <google/protobuf/stubs/common.h>
-
-#include <boost_program_options_descriptions/OptionPrinter.hpp>
 #include <cmath>
 
+#include <boost_program_options_descriptions/OptionPrinter.hpp>
+#include <google/protobuf/stubs/common.h>
+
 #include "ssc/text_file_reader.hpp"
+
 #include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/cli/display_command_line_arguments.hpp"
 #include "xdyn/cli/parse_XdynCommandLineArguments.hpp"

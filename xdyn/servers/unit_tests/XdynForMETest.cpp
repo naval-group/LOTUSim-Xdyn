@@ -8,6 +8,7 @@
 #include "xdyn/servers/unit_tests/XdynForMETest.hpp"
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/servers/JSONSerializer.hpp"
 #include "xdyn/servers/XdynForME.hpp"

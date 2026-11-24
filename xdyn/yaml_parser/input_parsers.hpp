@@ -11,9 +11,9 @@
 // The templates below extract with node >> value. That operator is a global-namespace
 // template, so ADL cannot find it at instantiation — it has to be visible here, where
 // the templates are defined.
-#include <yaml-cpp/yaml.h>
-
 #include <optional>
+
+#include <yaml-cpp/yaml.h>
 
 #include "xdyn/yaml_parser/yaml_compat.h"
 

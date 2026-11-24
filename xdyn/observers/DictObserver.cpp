@@ -1,8 +1,9 @@
 #include "xdyn/observers/DictObserver.hpp"
 
-#include <base91x/base91.hpp>
 #include <iostream>
 #include <utility>
+
+#include <base91x/base91.hpp>
 
 using DictMapKeyVar = std::pair<std::string, std::string>;
 DictMapKeyVar extractKeyVarFromString(const std::string& s);

@@ -7,11 +7,12 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <array>
 #include <memory>
 #include <string>
 #include <vector>
+
+#include <Eigen/Dense>
 
 #include "xdyn/hydro_db/TimestampedMatrix.hpp"
 

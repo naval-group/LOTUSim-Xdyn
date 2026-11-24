@@ -10,6 +10,7 @@
 #include <memory>
 
 #include "ssc/text_file_reader.hpp"
+
 #include "xdyn/core/AssetPath.hpp"
 #include "xdyn/core/BodyBuilder.hpp"
 #include "xdyn/core/update_kinematics.hpp"

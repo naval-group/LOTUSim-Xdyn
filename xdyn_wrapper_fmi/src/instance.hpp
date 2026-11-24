@@ -1,12 +1,12 @@
 #pragma once
 
-#include <fmi2Functions.h>
-
 #include <array>
 #include <limits>
 #include <memory>
 #include <string>
 #include <vector>
+
+#include <fmi2Functions.h>
 
 #include "xdyn/servers/ConfBuilder.hpp"
 #include "xdyn_wrapper_fmi/src/model.hpp"

@@ -1,9 +1,9 @@
 #include "xdyn/force_models/unit_tests/AeroPolarForceModelTest.hpp"
 
-#include <gmock/gmock.h>
-
 #include <cmath>
 #include <memory>
+
+#include <gmock/gmock.h>
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/force_models/AeroPolarForceModel.hpp"

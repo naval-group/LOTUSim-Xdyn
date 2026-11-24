@@ -10,6 +10,7 @@
 #include <memory>
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/hydro_db/HydroDBParser.hpp"
 
 /** \brief

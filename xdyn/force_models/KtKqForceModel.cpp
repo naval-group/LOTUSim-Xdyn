@@ -7,6 +7,7 @@
 #include "xdyn/force_models/KtKqForceModel.hpp"
 
 #include "ssc/interpolation.hpp"
+
 #include "xdyn/exceptions/NumericalErrorException.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"

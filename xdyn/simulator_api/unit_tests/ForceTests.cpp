@@ -10,6 +10,7 @@
 #include <gmock/gmock.h>
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/force_models/BasicBuoyancyForceModel.hpp"
 #include "xdyn/force_models/ExactHydrostaticForceModel.hpp"

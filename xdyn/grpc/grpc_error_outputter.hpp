@@ -1,8 +1,8 @@
 #pragma once
 
-#include <grpcpp/grpcpp.h>
-
 #include <string>
+
+#include <grpcpp/grpcpp.h>
 
 #include "xdyn/exceptions/GRPCError.hpp"
 

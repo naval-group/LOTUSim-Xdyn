@@ -1,16 +1,18 @@
 #include "xdyn/mesh/ClosingFacetComputer.hpp"
 
 #include <algorithm>  // std::copy_if
-#include <boost/graph/adjacency_list.hpp>
-#include <boost/graph/connected_components.hpp>
 #include <cmath>
 #include <iterator>  // std::back_inserter
 #include <set>
 #include <sstream>
 #include <unordered_map>
 
+#include <boost/graph/adjacency_list.hpp>
+#include <boost/graph/connected_components.hpp>
+
 #include "ssc/macros.hpp"
 #include "ssc/macros/SerializeMapsSetsAndVectors.hpp"
+
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #define PI M_PI
 

@@ -2,10 +2,10 @@
  * model_tablesTest.cpp
  */
 
-#include <gtest/gtest.h>
-
 #include <algorithm>
 #include <string>
+
+#include <gtest/gtest.h>
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/force_models/ConstantForceModel.hpp"

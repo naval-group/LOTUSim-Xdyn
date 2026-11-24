@@ -1,12 +1,14 @@
 #include "xdyn/force_models/FlettnerRotorForceModel.hpp"
 
-#include <Eigen/Dense>
 #include <cmath>
 #include <iostream>
 #include <string>
 
+#include <Eigen/Dense>
+
 #include "ssc/interpolation.hpp"
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/ForceModel.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"

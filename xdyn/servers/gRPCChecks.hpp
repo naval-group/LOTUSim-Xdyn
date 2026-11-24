@@ -1,8 +1,8 @@
 #pragma once
 
-#include <grpcpp/grpcpp.h>
-
 #include <functional>
+
+#include <grpcpp/grpcpp.h>
 
 #include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"

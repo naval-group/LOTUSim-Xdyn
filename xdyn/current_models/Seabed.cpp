@@ -4,11 +4,11 @@
 
 #include "xdyn/current_models/Seabed.hpp"
 
-#include <stb_image.h>
-
 #include <algorithm>
 #include <cmath>
 #include <iostream>
+
+#include <stb_image.h>
 
 #include "xdyn/core/AssetPath.hpp"
 

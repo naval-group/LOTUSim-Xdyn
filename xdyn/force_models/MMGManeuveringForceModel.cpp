@@ -1,9 +1,11 @@
 #include "xdyn/force_models/MMGManeuveringForceModel.hpp"
 
-#include <Eigen/Dense>
 #include <cmath>
 
+#include <Eigen/Dense>
+
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"

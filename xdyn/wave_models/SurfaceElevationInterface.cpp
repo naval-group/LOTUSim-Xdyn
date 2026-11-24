@@ -11,6 +11,7 @@
 #include <string>
 
 #include "ssc/exception_handling.hpp"
+
 #include "xdyn/exceptions/InternalErrorException.hpp"
 
 /**

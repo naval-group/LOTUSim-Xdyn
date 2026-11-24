@@ -11,6 +11,7 @@
 #include <vector>
 
 #include "ssc/solver/DiscreteSystem.hpp"
+
 #include "xdyn/core/Res.hpp"
 
 class Sim;

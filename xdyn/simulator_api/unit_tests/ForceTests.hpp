@@ -10,6 +10,7 @@
 #include <gtest/gtest.h>
 
 #include "ssc/random_data_generator/DataGenerator.hpp"
+
 #include "xdyn/force_models/DiffractionForceModel.hpp"
 
 struct YamlModel;

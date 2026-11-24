@@ -5,6 +5,7 @@
 
 #include "ssc/kinematics.hpp"
 #include "ssc/macros.hpp"
+
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/mesh/MeshBuilder.hpp"
 #include "xdyn/mesh/MeshIntersector.hpp"

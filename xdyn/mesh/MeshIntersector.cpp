@@ -5,6 +5,7 @@
 #include <numeric>  //std::accumulate
 
 #include "ssc/macros/SerializeMapsSetsAndVectors.hpp"
+
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/mesh/2DMeshDisplay.hpp"
 #include "xdyn/mesh/ClosingFacetComputer.hpp"

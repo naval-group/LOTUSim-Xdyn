@@ -7,12 +7,13 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <cstdlib>  // size_t
 #include <map>
 #include <set>
 #include <utility>  // std::pair
 #include <vector>
+
+#include <Eigen/Dense>
 
 // Explicitly disabled efficient C++ flag so that the following line compiles
 // error: 'class ClosingFacetComputer' has pointer data members [-Werror=effc++]

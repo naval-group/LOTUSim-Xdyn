@@ -4,13 +4,14 @@
  *  Created on: Jan 3, 2017
  *      Author: cady
  */
-#include <google/protobuf/stubs/common.h>
-
 #include <cmath>
 #include <vector>  // Needs to be declared before ssc/macros.hpp to overload <<
 
+#include <google/protobuf/stubs/common.h>
+
 #include "ssc/macros.hpp"
 #include "ssc/random_data_generator.hpp"
+
 #include "xdyn/input/YamlWaveModelInput.hpp"
 #include "xdyn/wave_models/Airy.hpp"
 #include "xdyn/wave_models/DiracDirectionalSpreading.hpp"

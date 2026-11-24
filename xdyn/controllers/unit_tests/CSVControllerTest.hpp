@@ -10,6 +10,7 @@
 #include <gtest/gtest.h>
 
 #include "ssc/random_data_generator/DataGenerator.hpp"
+
 #include "xdyn/controllers/TempFile.hpp"
 
 class CSVControllerTest : public ::testing::Test {

@@ -9,6 +9,7 @@
 #include "ssc/solver/solve.hpp"
 #include "ssc/solver/steppers.hpp"
 #include "ssc/text_file_reader.hpp"
+
 #include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/cli/XdynCommandLineArguments.hpp"
 #include "xdyn/cli/build_observers_description.hpp"

@@ -6,8 +6,9 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <memory>
+
+#include <Eigen/Dense>
 
 class UWCurrentModel;
 using UWCurrentModelPtr = std::shared_ptr<UWCurrentModel>;

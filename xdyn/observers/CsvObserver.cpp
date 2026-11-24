@@ -7,10 +7,11 @@
 
 #include "xdyn/observers/CsvObserver.hpp"
 
-#include <boost/algorithm/string.hpp>
 #include <fstream>
 #include <iomanip>
 #include <iostream>
+
+#include <boost/algorithm/string.hpp>
 
 CsvObserver::CsvObserver(const std::string& filename)
     : flush_during_write(true)

@@ -10,6 +10,7 @@
 #include <gtest/gtest.h>
 
 #include "ssc/random_data_generator.hpp"
+
 #include "xdyn/input/YamlWaveModelInput.hpp"
 
 class environment_parsersTest : public ::testing::Test {

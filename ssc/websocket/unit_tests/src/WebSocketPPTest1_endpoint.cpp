@@ -1,7 +1,7 @@
-#include <gtest/gtest.h>
-
 #include <iostream>
 #include <sstream>
+
+#include <gtest/gtest.h>
 #include <websocketpp/config/asio_no_tls.hpp>
 #include <websocketpp/server.hpp>
 class WebSocketPPTest1_endpoint : public ::testing::Test {};

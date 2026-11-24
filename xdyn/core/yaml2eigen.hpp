@@ -7,9 +7,10 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <string>
 #include <vector>
+
+#include <Eigen/Dense>
 
 #include "ssc/kinematics.hpp"
 

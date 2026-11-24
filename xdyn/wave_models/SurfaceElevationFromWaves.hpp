@@ -10,6 +10,7 @@
 #include <memory>
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/Observer.hpp"
 #include "xdyn/wave_models/SurfaceElevationInterface.hpp"
 #include "xdyn/wave_models/WaveModel.hpp"

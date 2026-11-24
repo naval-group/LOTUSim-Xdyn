@@ -8,6 +8,7 @@
 #include "xdyn/core/yaml2eigen.hpp"
 
 #include "ssc/exception_handling.hpp"
+
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlAngle.hpp"
 #include "xdyn/input/YamlCoordinates.hpp"

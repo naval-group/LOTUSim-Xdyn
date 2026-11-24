@@ -1,8 +1,9 @@
 #include "xdyn/yaml_parser/parse_address.hpp"
 
-#include <boost/regex.hpp>
 #include <charconv>
 #include <iostream>
+
+#include <boost/regex.hpp>
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 

@@ -6,9 +6,10 @@
  */
 #include "xdyn/wave_models/discretize.hpp"
 
+#include <cmath>
+
 #include <boost/random/mersenne_twister.hpp>
 #include <boost/random/uniform_real_distribution.hpp>
-#include <cmath>
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"

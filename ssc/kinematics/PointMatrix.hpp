@@ -1,8 +1,9 @@
 #pragma once
 
-#include <Eigen/Dense>
 #include <memory>
 #include <string>
+
+#include <Eigen/Dense>
 
 namespace ssc {
 namespace kinematics {

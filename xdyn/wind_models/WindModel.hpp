@@ -7,8 +7,9 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <memory>
+
+#include <Eigen/Dense>
 
 class WindModel;
 using WindModelPtr = std::shared_ptr<WindModel>;

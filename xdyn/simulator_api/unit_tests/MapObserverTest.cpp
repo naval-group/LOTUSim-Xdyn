@@ -8,6 +8,7 @@
 
 #include "ssc/solver/solve.hpp"
 #include "ssc/solver/steppers.hpp"
+
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/observers/ListOfObservers.hpp"
 #include "xdyn/observers/MapObserver.hpp"

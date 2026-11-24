@@ -7,10 +7,12 @@
 
 #include "xdyn/core/BodyBuilder.hpp"
 
-#include <Eigen/Dense>
 #include <memory>
 
+#include <Eigen/Dense>
+
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/BodyWithSurfaceForces.hpp"
 #include "xdyn/core/BodyWithoutSurfaceForces.hpp"
 #include "xdyn/core/yaml2eigen.hpp"

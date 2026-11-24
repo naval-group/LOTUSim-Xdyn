@@ -1,8 +1,9 @@
 #pragma once
 
-#include <Eigen/Dense>
 #include <array>
 #include <vector>
+
+#include <Eigen/Dense>
 
 using EPoint = Eigen::Vector3d;
 using VectorOfPoints = std::vector<EPoint>;

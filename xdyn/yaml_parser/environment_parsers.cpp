@@ -10,6 +10,7 @@
 #include <sstream>
 
 #include "ssc/csv_file_reader.hpp"
+
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlGRPC.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"

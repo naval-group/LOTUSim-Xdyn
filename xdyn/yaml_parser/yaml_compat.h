@@ -18,11 +18,11 @@
 
 #pragma once
 
-#include <yaml-cpp/yaml.h>
-
 #include <string>
 #include <type_traits>
 #include <vector>
+
+#include <yaml-cpp/yaml.h>
 
 namespace yaml_compat_detail {
 

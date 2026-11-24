@@ -10,6 +10,7 @@
 #include <cmath>
 
 #include "ssc/data_source.hpp"
+
 #include "xdyn/core/Observer.hpp"
 #include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"

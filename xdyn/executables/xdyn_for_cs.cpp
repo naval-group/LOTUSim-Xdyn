@@ -1,4 +1,5 @@
 #include "ssc/text_file_reader.hpp"
+
 #include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/cli/XdynForCSCommandLineArguments.hpp"
 #include "xdyn/cli/parse_XdynForCSCommandLineArguments.hpp"

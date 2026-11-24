@@ -10,6 +10,7 @@
 #include <functional>
 
 #include "ssc/data_source.hpp"
+
 #include "xdyn/core/BodyStates.hpp"
 
 namespace maneuvering {

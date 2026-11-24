@@ -7,12 +7,14 @@
 
 #pragma once
 
-#include <Eigen/Dense>
 #include <map>
 #include <string>
 #include <vector>
 
+#include <Eigen/Dense>
+
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/ForceModel.hpp"
 

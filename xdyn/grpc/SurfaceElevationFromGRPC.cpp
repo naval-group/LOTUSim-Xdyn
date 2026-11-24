@@ -6,14 +6,14 @@
  */
 #include "xdyn/grpc/SurfaceElevationFromGRPC.hpp"
 
-#include <grpcpp/grpcpp.h>
-
 #include <algorithm>
 #include <cmath>  // For cos, sin
 #include <iostream>
 #include <memory>
 #include <string>
 #include <vector>
+
+#include <grpcpp/grpcpp.h>
 
 #include "wave_grpc.grpc.pb.h"
 #include "wave_types.grpc.pb.h"

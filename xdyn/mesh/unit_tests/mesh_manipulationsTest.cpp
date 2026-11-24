@@ -8,6 +8,7 @@
 #include "xdyn/mesh/unit_tests/mesh_manipulationsTest.hpp"
 
 #include "ssc/macros.hpp"
+
 #include "xdyn/exceptions/MeshException.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 #include "xdyn/mesh/MeshBuilder.hpp"

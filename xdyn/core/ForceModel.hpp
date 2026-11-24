@@ -10,6 +10,7 @@
 #include <map>
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/Wrench.hpp"
 #include "xdyn/input/YamlBody.hpp"

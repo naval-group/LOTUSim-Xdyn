@@ -10,6 +10,7 @@
 #include <memory>
 
 #include "ssc/kinematics.hpp"
+
 #include "xdyn/core/BodyWithSurfaceForces.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
 #include "xdyn/force_models/ExactHydrostaticForceModel.hpp"

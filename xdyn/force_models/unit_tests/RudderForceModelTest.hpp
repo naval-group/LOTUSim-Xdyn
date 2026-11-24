@@ -11,6 +11,7 @@
 
 #include "ssc/macros.hpp"
 #include "ssc/random_data_generator/DataGenerator.hpp"
+
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 
 class RudderForceModelTest : public ::testing::Test {
