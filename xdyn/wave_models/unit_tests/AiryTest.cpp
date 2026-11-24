@@ -5,20 +5,20 @@
  *      Author: cady
  */
 
-#include "AiryTest.hpp"
+#include "xdyn/wave_models/unit_tests/AiryTest.hpp"
 
 #include <cmath>
 
-#include "Airy.hpp"
-#include "BretschneiderSpectrum.hpp"
-#include "Cos2sDirectionalSpreading.hpp"
-#include "DiracDirectionalSpreading.hpp"
-#include "DiracSpectralDensity.hpp"
-#include "Stretching.hpp"
-#include "SumOfWaveDirectionalSpreadings.hpp"
-#include "SumOfWaveSpectralDensities.hpp"
-#include "discretize.hpp"
 #include "xdyn/input/YamlWaveModelInput.hpp"
+#include "xdyn/wave_models/Airy.hpp"
+#include "xdyn/wave_models/BretschneiderSpectrum.hpp"
+#include "xdyn/wave_models/Cos2sDirectionalSpreading.hpp"
+#include "xdyn/wave_models/DiracDirectionalSpreading.hpp"
+#include "xdyn/wave_models/DiracSpectralDensity.hpp"
+#include "xdyn/wave_models/Stretching.hpp"
+#include "xdyn/wave_models/SumOfWaveDirectionalSpreadings.hpp"
+#include "xdyn/wave_models/SumOfWaveSpectralDensities.hpp"
+#include "xdyn/wave_models/discretize.hpp"
 #define PI M_PI
 
 AiryTest::AiryTest() : a(ssc::random_data_generator::DataGenerator(54200)) {}

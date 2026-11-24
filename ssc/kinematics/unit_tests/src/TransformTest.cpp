@@ -5,11 +5,11 @@
  * \author cec
  */
 
-#include "TransformTest.hpp"
+#include "ssc/kinematics/unit_tests/inc/TransformTest.hpp"
 
-#include "random_kinematics.hpp"
 #include "ssc/kinematics/KinematicsException.hpp"
 #include "ssc/kinematics/rotation_matrix_builders.hpp"
+#include "ssc/kinematics/unit_tests/inc/random_kinematics.hpp"
 #include "ssc/macros/extra_test_assertions.hpp"
 
 constexpr double PI = 3.141592653589793238462643383279502884;

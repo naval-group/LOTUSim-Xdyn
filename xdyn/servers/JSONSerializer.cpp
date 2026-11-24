@@ -1,11 +1,12 @@
-#include "JSONSerializer.hpp"
+#include "xdyn/servers/JSONSerializer.hpp"
 
 #include <rapidjson/document.h>
 #include <rapidjson/stringbuffer.h>
 #include <rapidjson/writer.h>
 
 #include <iomanip>  // std::setprecision
-#include <ssc/json.hpp>
+
+#include "ssc/json.hpp"
 
 YamlSimServerInputs deserialize(const std::string& input)
 {

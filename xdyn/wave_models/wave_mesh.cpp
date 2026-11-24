@@ -2,7 +2,7 @@
  * wave_mesh.cpp
  */
 
-#include "wave_mesh.hpp"
+#include "xdyn/wave_models/wave_mesh.hpp"
 
 #include <memory>
 

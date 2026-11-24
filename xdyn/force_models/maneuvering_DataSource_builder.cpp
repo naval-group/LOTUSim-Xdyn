@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "maneuvering_DataSource_builder.hpp"
+#include "xdyn/force_models/maneuvering_DataSource_builder.hpp"
 
 namespace maneuvering {
 class Module : public ssc::data_source::DataSourceModule {

@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "CSVController.hpp"
+#include "xdyn/controllers/CSVController.hpp"
 
 #include <numeric>
 

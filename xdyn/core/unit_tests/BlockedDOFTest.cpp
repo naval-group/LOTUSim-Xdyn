@@ -6,7 +6,7 @@
  */
 
 // Local
-#include "BlockedDOFTest.hpp"
+#include "xdyn/core/unit_tests/BlockedDOFTest.hpp"
 
 #include "xdyn/core/BlockedDOF.hpp"
 #include "xdyn/core/Body.hpp"

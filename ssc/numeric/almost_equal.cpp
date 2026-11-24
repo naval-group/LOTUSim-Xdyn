@@ -7,9 +7,9 @@
 
 #include "ssc/numeric/almost_equal.hpp"
 
-#include <cmath>
+#include <gtest/internal/gtest-internal.h>
 
-#include "gtest/internal/gtest-internal.h"
+#include <cmath>
 
 template <>
 bool almost_equal(const double& t1, const double& t2, const double eps)

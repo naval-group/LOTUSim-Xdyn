@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "HistoryTest.hpp"
+#include "xdyn/core/unit_tests/HistoryTest.hpp"
 
 #include <algorithm>  // std::transform
 #include <numeric>    // std::partial_sum
 
-#include "History.hpp"
+#include "xdyn/core/History.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 
 HistoryTest::HistoryTest() : a(ssc::random_data_generator::DataGenerator(5422)) {}

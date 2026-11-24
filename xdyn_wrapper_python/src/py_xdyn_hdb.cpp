@@ -1,6 +1,5 @@
-#include "py_xdyn_hdb.hpp"
+#include "xdyn_wrapper_python/src/py_xdyn_hdb.hpp"
 
-#include "py_pybind_additions.hpp"
 #include "xdyn/core/History.hpp"
 #include "xdyn/hydro_db/HDBParser.hpp"
 #include "xdyn/hydro_db/HydroDBParser.hpp"
@@ -9,6 +8,7 @@
 #include "xdyn/hydro_db/RaoInterpolator.hpp"
 #include "xdyn/hydro_db/TimestampedMatrix.hpp"
 #include "xdyn/hydro_db/read_added_mass.hpp"
+#include "xdyn_wrapper_python/src/py_pybind_additions.hpp"
 
 namespace py = pybind11;
 

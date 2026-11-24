@@ -2,7 +2,7 @@
  * rethrow_with_yaml_context.cpp
  */
 
-#include "rethrow_with_yaml_context.hpp"
+#include "xdyn/yaml_parser/rethrow_with_yaml_context.hpp"
 
 #include <yaml-cpp/exceptions.h>
 

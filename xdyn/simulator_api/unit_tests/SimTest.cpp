@@ -4,16 +4,15 @@
  *  Created on: Jun 16, 2014
  *      Author: cady
  */
-#include "SimTest.hpp"
+#include "xdyn/simulator_api/unit_tests/SimTest.hpp"
 
 #include <boost/algorithm/string.hpp>  // replace in string
 #include <cmath>
 #include <fstream>
-#include <ssc/data_source.hpp>
-#include <ssc/solver/solve.hpp>
-#include <ssc/solver/steppers.hpp>
 
-#include "SimObserver.hpp"
+#include "ssc/data_source.hpp"
+#include "ssc/solver/solve.hpp"
+#include "ssc/solver/steppers.hpp"
 #include "xdyn/core/Sim.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
@@ -22,6 +21,7 @@
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"
 #include "xdyn/observers/EverythingObserver.hpp"
 #include "xdyn/observers/ListOfObservers.hpp"
+#include "xdyn/observers/SimObserver.hpp"
 #include "xdyn/simulator_api/build_controllers.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"
 #include "xdyn/simulator_api/unit_tests/MapObserverTest.hpp"

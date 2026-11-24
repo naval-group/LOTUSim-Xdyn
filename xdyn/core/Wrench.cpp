@@ -1,4 +1,4 @@
-#include "Wrench.hpp"
+#include "xdyn/core/Wrench.hpp"
 
 #include <iostream>
 

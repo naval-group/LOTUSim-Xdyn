@@ -10,11 +10,11 @@
 #include <functional>
 #include <map>
 #include <memory>
-#include <ssc/macros.hpp>
-#include <ssc/solver/DiscreteSystem.hpp>
 #include <string>
 #include <vector>
 
+#include "ssc/macros.hpp"
+#include "ssc/solver/DiscreteSystem.hpp"
 #include "xdyn/mesh/Mesh.hpp"
 #include "xdyn/wave_models/DiscreteDirectionalWaveSpectrum.hpp"
 

@@ -1,12 +1,11 @@
-#include "XdynForCSTest.hpp"
+#include "xdyn/servers/unit_tests/XdynForCSTest.hpp"
 
-#include <ssc/macros.hpp>
-
-#include "JSONSerializer.hpp"
-#include "XdynForCS.hpp"
+#include "ssc/macros.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"
+#include "xdyn/servers/JSONSerializer.hpp"
+#include "xdyn/servers/XdynForCS.hpp"
 constexpr double EPS = 1E-8;
 
 XdynForCSTest::XdynForCSTest() : a(ssc::random_data_generator::DataGenerator(123456789)) {}

@@ -1,9 +1,9 @@
 
-#include "Mesh.hpp"
+#include "xdyn/mesh/Mesh.hpp"
 
 #include <map>
 
-#include "mesh_manipulations.hpp"
+#include "xdyn/mesh/mesh_manipulations.hpp"
 
 Mesh::Mesh()
     : edges()

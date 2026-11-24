@@ -4,15 +4,15 @@
  *  Created on: Feb 2, 2015
  *      Author: cady
  */
-#include "RudderForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/RudderForceModelTest.hpp"
 
 #include <cmath>
 #include <memory>
 
-#include "env_for_tests.hpp"
 #include "xdyn/core/BodyBuilder.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/force_models/RudderForceModel.hpp"
+#include "xdyn/force_models/unit_tests/env_for_tests.hpp"
 #define PI M_PI
 
 constexpr double DEG2RAD = PI / 180.;

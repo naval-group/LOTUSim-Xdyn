@@ -5,13 +5,14 @@
  *      Author: cady
  */
 
-#include "KtKqForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/KtKqForceModelTest.hpp"
 
-#include "KtKqForceModel.hpp"
-#include "gmock/gmock.h"
+#include <gmock/gmock.h>
+
 #include "xdyn/core/BodyBuilder.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/NumericalErrorException.hpp"
+#include "xdyn/force_models/KtKqForceModel.hpp"
 using ::testing::ElementsAreArray;
 
 #include <cmath>

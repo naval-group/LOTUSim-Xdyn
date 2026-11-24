@@ -8,8 +8,8 @@
 #pragma once
 
 #include <memory>
-#include <ssc/kinematics.hpp>
 
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/Observer.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 #include "xdyn/wave_models/SurfaceElevationGrid.hpp"

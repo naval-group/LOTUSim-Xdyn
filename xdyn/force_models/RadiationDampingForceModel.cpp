@@ -5,7 +5,7 @@
  *      Author: jacquenot
  */
 
-#include "RadiationDampingForceModel.hpp"
+#include "xdyn/force_models/RadiationDampingForceModel.hpp"
 
 #include <Eigen/Dense>
 #include <array>
@@ -13,8 +13,8 @@
 #include <cmath>
 #include <functional>
 #include <iostream>
-#include <ssc/macros.hpp>
 
+#include "ssc/macros.hpp"
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/History.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"

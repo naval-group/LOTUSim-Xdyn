@@ -4,7 +4,7 @@
  *  Created on: Jun 28, 2015
  *      Author: cady
  */
-#include "AbstractWageningen.hpp"
+#include "xdyn/force_models/AbstractWageningen.hpp"
 
 #include <cmath>
 

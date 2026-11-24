@@ -5,10 +5,10 @@
  *      Author: cady
  */
 
-#include "BretschneiderSpectrumTest.hpp"
+#include "xdyn/wave_models/unit_tests/BretschneiderSpectrumTest.hpp"
 
-#include "BretschneiderSpectrum.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/wave_models/BretschneiderSpectrum.hpp"
 
 constexpr int NB_TRIALS = 10;
 

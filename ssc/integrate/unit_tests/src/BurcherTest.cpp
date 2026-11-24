@@ -5,12 +5,12 @@
  * \author cec
  */
 
-#include "BurcherTest.hpp"
+#include "ssc/integrate/unit_tests/inc/BurcherTest.hpp"
 
 #include <cmath>
 
-#include "slatec.h"
 #include "ssc/integrate/Burcher.hpp"
+#include "ssc/integrate/unit_tests/inc/slatec.h"
 #define PI M_PI
 
 constexpr double EPS1 = 1E-6;

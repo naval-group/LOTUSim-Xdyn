@@ -2,11 +2,12 @@
  * force_model_tableTest.cpp
  */
 
+#include <gtest/gtest.h>
+
 #include <algorithm>
 #include <string>
 
-#include "force_model_table.hpp"
-#include "gtest/gtest.h"
+#include "xdyn/force_models/force_model_table.hpp"
 
 // Two models answering to one name would leave one of them unreachable, silently
 TEST(find_force_model, every_name_is_unique)

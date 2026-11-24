@@ -1,9 +1,9 @@
 #pragma once
 
 #include <memory>
-#include <ssc/macros.hpp>
 #include <vector>
 
+#include "ssc/macros.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 
 /**

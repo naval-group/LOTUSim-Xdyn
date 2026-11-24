@@ -4,8 +4,9 @@
 
 #pragma once
 
-#include <ssc/kinematics.hpp>
 #include <utility>
+
+#include "ssc/kinematics.hpp"
 
 struct YamlWaveOutput;
 

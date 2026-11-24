@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "RectangleTest.hpp"
+#include "ssc/integrate/unit_tests/inc/RectangleTest.hpp"
 
 #include "ssc/integrate/Rectangle.hpp"
 #include "ssc/macros/extra_test_assertions.hpp"

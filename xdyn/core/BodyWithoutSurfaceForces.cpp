@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "BodyWithoutSurfaceForces.hpp"
+#include "xdyn/core/BodyWithoutSurfaceForces.hpp"
 
 BodyWithoutSurfaceForces::BodyWithoutSurfaceForces(
     const size_t i,

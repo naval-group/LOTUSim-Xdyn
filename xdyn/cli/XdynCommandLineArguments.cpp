@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "XdynCommandLineArguments.hpp"
+#include "xdyn/cli/XdynCommandLineArguments.hpp"
 
 bool XdynCommandLineArguments::empty() const
 {

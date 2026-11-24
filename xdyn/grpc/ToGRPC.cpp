@@ -5,9 +5,9 @@
  *      Author: cady
  */
 
-#include "ToGRPC.hpp"
+#include "xdyn/grpc/ToGRPC.hpp"
 
-#include "ToGRPCCommon.hpp"
+#include "xdyn/grpc/ToGRPCCommon.hpp"
 #include "xdyn/hydro_db/HydroDBParser.hpp"
 
 ToGRPC::ToGRPC(const GRPCForceModel::Input& input_) : input(input_) {}

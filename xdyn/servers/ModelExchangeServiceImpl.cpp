@@ -4,13 +4,13 @@
  *  Created on: Oct 20, 2020
  *      Author: cady
  */
-#include "ModelExchangeServiceImpl.hpp"
+#include "xdyn/servers/ModelExchangeServiceImpl.hpp"
 
 #include <cmath>
 #include <sstream>
 #include <tuple>
 
-#include "ErrorReporter.hpp"
+#include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/input/YamlSimServerInputs.hpp"
 #include "xdyn/servers/SimServerInputs.hpp"

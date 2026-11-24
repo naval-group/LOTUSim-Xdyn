@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "YamlPoint.hpp"
+#include "xdyn/input/YamlPoint.hpp"
 
 YamlPoint::YamlPoint() : name(""), frame("") {}
 

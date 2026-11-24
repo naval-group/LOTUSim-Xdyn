@@ -4,16 +4,15 @@
  *  Created on: Jun 16, 2014
  *      Author: cady
  */
-#include "update_kinematics.hpp"
+#include "xdyn/core/update_kinematics.hpp"
 
-#include <ssc/kinematics.hpp>
-
-#include "Body.hpp"
-#include "BodyBuilder.hpp"
-#include "StateLayout.hpp"
+#include "ssc/kinematics.hpp"
+#include "xdyn/core/Body.hpp"
+#include "xdyn/core/BodyBuilder.hpp"
+#include "xdyn/core/StateLayout.hpp"
+#include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/input/YamlAngle.hpp"
 #include "xdyn/input/YamlBody.hpp"
-#include "yaml2eigen.hpp"
 
 #define SQUARE(x) ((x) * (x))
 

@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "random_increasing_vector.hpp"
+#include "ssc/interpolation/unit_tests/inc/random_increasing_vector.hpp"
 
 #include "ssc/random_data_generator/DataGenerator.hpp"
 

@@ -9,7 +9,7 @@
 
 struct EnvironmentAndFrames;
 
-#include "DampingForceModel.hpp"
+#include "xdyn/force_models/DampingForceModel.hpp"
 
 class QuadraticDampingForceModel : public DampingForceModel {
 public:

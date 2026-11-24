@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "TypeCoercionTest.hpp"
+#include "ssc/data_source/unit_tests/inc/TypeCoercionTest.hpp"
 
 #include "ssc/data_source/CoercionException.hpp"
 #include "ssc/data_source/TypeCoercion.hpp"

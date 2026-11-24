@@ -1,9 +1,9 @@
 #pragma once
 
-#include "ConfBuilder.hpp"
-#include "SimServerInputs.hpp"
 #include "xdyn/input/YamlSimServerInputs.hpp"
 #include "xdyn/input/YamlState.hpp"
+#include "xdyn/servers/ConfBuilder.hpp"
+#include "xdyn/servers/SimServerInputs.hpp"
 
 class XdynForCS {
 public:

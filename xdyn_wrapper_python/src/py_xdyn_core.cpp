@@ -1,9 +1,8 @@
-#include "py_xdyn_core.hpp"
+#include "xdyn_wrapper_python/src/py_xdyn_core.hpp"
 
 #include <memory>
 #include <utility>
 
-#include "py_pybind_additions.hpp"
 #include "xdyn/core/BlockedDOF.hpp"
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/BodyBuilder.hpp"
@@ -41,6 +40,7 @@
 #include "xdyn/wave_models/SurfaceElevationInterface.hpp"
 #include "xdyn/wind_models/UniformWindVelocityProfile.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
+#include "xdyn_wrapper_python/src/py_pybind_additions.hpp"
 
 namespace py = pybind11;
 

@@ -1,10 +1,11 @@
 #pragma once
 
+#include <H5Cpp.h>
+
 #include <string>
 #include <vector>
 
-#include "H5Cpp.h"
-#include "h5_tools.hpp"
+#include "xdyn/hdf5/h5_tools.hpp"
 
 template <typename T>
 class H5_Interface {

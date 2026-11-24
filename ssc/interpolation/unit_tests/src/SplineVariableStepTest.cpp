@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "SplineVariableStepTest.hpp"
+#include "ssc/interpolation/unit_tests/inc/SplineVariableStepTest.hpp"
 
 #include "ssc/interpolation/IndexFinder.hpp"
 #include "ssc/interpolation/SplineVariableStep.hpp"

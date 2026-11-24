@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "SimulatorBuilderTest.hpp"
+#include "xdyn/simulator_api/unit_tests/SimulatorBuilderTest.hpp"
 
 #include <cmath>
 #include <memory>
-#include <ssc/kinematics.hpp>
 
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/SimulatorBuilder.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"

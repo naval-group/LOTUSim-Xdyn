@@ -2,7 +2,7 @@
  * DefaultUWCurrentModel.cpp
  */
 
-#include "DefaultUWCurrentModel.hpp"
+#include "xdyn/current_models/DefaultUWCurrentModel.hpp"
 
 DefaultUWCurrentModel::DefaultUWCurrentModel(int) {}
 

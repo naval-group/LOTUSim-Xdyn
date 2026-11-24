@@ -5,13 +5,13 @@
  * \author cec
  */
 
-#include "ClenshawCurtisTest.hpp"
+#include "ssc/integrate/unit_tests/inc/ClenshawCurtisTest.hpp"
 
 #include <cmath>
 
-#include "slatec.h"
 #include "ssc/integrate/ClenshawCurtisCosine.hpp"
 #include "ssc/integrate/ClenshawCurtisSine.hpp"
+#include "ssc/integrate/unit_tests/inc/slatec.h"
 #define PI M_PI
 constexpr double EPS = 1E-6;
 

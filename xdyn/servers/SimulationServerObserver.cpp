@@ -1,4 +1,4 @@
-#include "SimulationServerObserver.hpp"
+#include "xdyn/servers/SimulationServerObserver.hpp"
 
 SimulationServerObserver::SimulationServerObserver(
     const std::vector<std::string>& extra_fields_to_serialize)

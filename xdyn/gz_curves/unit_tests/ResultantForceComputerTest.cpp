@@ -5,14 +5,14 @@
  *      Author: cady
  */
 
-#include "ResultantForceComputerTest.hpp"
+#include "xdyn/gz_curves/unit_tests/ResultantForceComputerTest.hpp"
 
 #include <cmath>
 #include <set>
 
-#include "GZTypes.hpp"
-#include "ResultantForceComputer.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/gz_curves/GZTypes.hpp"
+#include "xdyn/gz_curves/ResultantForceComputer.hpp"
 #include "xdyn/gz_curves/make_sim_for_GZ.hpp"
 
 #define PI M_PI

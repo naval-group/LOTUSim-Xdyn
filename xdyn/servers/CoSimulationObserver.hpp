@@ -1,6 +1,6 @@
 #pragma once
 
-#include "SimulationServerObserver.hpp"
+#include "xdyn/servers/SimulationServerObserver.hpp"
 
 class CoSimulationObserver : public SimulationServerObserver {
 public:

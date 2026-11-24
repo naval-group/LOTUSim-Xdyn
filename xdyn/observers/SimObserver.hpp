@@ -8,9 +8,9 @@
 #pragma once
 
 #include <memory>
-#include <ssc/solver/DiscreteSystem.hpp>
 #include <vector>
 
+#include "ssc/solver/DiscreteSystem.hpp"
 #include "xdyn/core/Res.hpp"
 
 class Sim;

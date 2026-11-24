@@ -13,7 +13,7 @@
 #include <string>
 #include <vector>
 
-#include "TimestampedMatrix.hpp"
+#include "xdyn/hydro_db/TimestampedMatrix.hpp"
 
 class HydroDBParser {
 public:

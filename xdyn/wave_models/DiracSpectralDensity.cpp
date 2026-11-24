@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "DiracSpectralDensity.hpp"
+#include "xdyn/wave_models/DiracSpectralDensity.hpp"
 
 #include <cmath>
 #include <sstream>

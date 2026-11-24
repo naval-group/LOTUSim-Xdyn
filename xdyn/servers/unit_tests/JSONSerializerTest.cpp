@@ -1,12 +1,12 @@
-#include "JSONSerializerTest.hpp"
+#include "xdyn/servers/unit_tests/JSONSerializerTest.hpp"
 
 #include <algorithm>
 #include <iostream>
 #include <vector>
 
-#include "JSONSerializer.hpp"
-#include "SimServerInputs.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/servers/JSONSerializer.hpp"
+#include "xdyn/servers/SimServerInputs.hpp"
 
 JSONSerializerTest::JSONSerializerTest()
     : a(ssc::random_data_generator::DataGenerator(42))

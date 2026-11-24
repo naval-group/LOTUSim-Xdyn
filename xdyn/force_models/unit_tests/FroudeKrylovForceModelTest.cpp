@@ -5,15 +5,15 @@
  *      Author: cady
  */
 
-#include "FroudeKrylovForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/FroudeKrylovForceModelTest.hpp"
 
 #include <cmath>
-#include <ssc/kinematics.hpp>
 
-#include "FroudeKrylovForceModel.hpp"
-#include "env_for_tests.hpp"
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/BodyWithSurfaceForces.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
+#include "xdyn/force_models/FroudeKrylovForceModel.hpp"
+#include "xdyn/force_models/unit_tests/env_for_tests.hpp"
 #include "xdyn/input/YamlWaveModelInput.hpp"
 #include "xdyn/mesh/MeshIntersector.hpp"
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"

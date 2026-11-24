@@ -1,8 +1,8 @@
-#include "ConfBuilderTest.hpp"
+#include "xdyn/servers/unit_tests/ConfBuilderTest.hpp"
 
-#include "ConfBuilder.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"
+#include "xdyn/servers/ConfBuilder.hpp"
 
 ConfBuilderTest::ConfBuilderTest() : a(ssc::random_data_generator::DataGenerator(78910)) {}
 

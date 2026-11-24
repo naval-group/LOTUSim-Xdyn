@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "TextFileReaderTest.hpp"
+#include "ssc/text_file_reader/unit_tests/inc/TextFileReaderTest.hpp"
 
 #include <fstream>
 #include <iostream>

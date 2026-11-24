@@ -7,13 +7,14 @@
 
 #pragma once
 
-#include <memory>
-#include <ssc/macros.hpp>
-#include <ssc/random_data_generator/DataGenerator.hpp>
+#include <gtest/gtest.h>
 
-#include "HDBParserForTests.hpp"
-#include "gtest/gtest.h"
+#include <memory>
+
+#include "ssc/macros.hpp"
+#include "ssc/random_data_generator/DataGenerator.hpp"
 #include "xdyn/core/Body.hpp"
+#include "xdyn/force_models/unit_tests/HDBParserForTests.hpp"
 #include "xdyn/input/YamlRadiationDamping.hpp"
 
 class RadiationDampingForceModelTest : public ::testing::Test {

@@ -5,15 +5,15 @@
  *      Author: cady
  */
 
-#include "HydrostaticForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/HydrostaticForceModelTest.hpp"
 
 #include <memory>
-#include <ssc/kinematics.hpp>
 
-#include "ExactHydrostaticForceModel.hpp"
-#include "FastHydrostaticForceModel.hpp"
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/BodyWithSurfaceForces.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
+#include "xdyn/force_models/ExactHydrostaticForceModel.hpp"
+#include "xdyn/force_models/FastHydrostaticForceModel.hpp"
 #include "xdyn/mesh/MeshIntersector.hpp"
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"
 #include "xdyn/wave_models/DefaultSurfaceElevation.hpp"

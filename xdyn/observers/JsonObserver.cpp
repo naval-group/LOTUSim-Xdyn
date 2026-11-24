@@ -1,4 +1,4 @@
-#include "JsonObserver.hpp"
+#include "xdyn/observers/JsonObserver.hpp"
 
 #include <fstream>
 #include <iostream>

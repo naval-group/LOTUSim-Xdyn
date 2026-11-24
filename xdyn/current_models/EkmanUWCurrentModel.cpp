@@ -2,7 +2,7 @@
  * EkmanUWCurrentModel.cpp
  */
 
-#include "EkmanUWCurrentModel.hpp"
+#include "xdyn/current_models/EkmanUWCurrentModel.hpp"
 
 #include <cmath>
 

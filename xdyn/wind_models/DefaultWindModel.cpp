@@ -5,7 +5,7 @@
  *      Author: mcharlou2016
  */
 
-#include "DefaultWindModel.hpp"
+#include "xdyn/wind_models/DefaultWindModel.hpp"
 
 DefaultWindModel::DefaultWindModel(int) {}
 

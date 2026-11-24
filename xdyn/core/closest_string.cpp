@@ -2,7 +2,7 @@
  * closest_string.cpp
  */
 
-#include "closest_string.hpp"
+#include "xdyn/core/closest_string.hpp"
 
 #include <algorithm>
 #include <climits>

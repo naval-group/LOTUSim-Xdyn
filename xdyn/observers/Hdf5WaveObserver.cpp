@@ -1,10 +1,10 @@
-#include "Hdf5WaveObserver.hpp"
+#include "xdyn/observers/Hdf5WaveObserver.hpp"
 
+#include <eigen3-hdf5.hpp>
 #include <memory>
 #include <vector>
 
-#include "Hdf5WaveObserverBuilder.hpp"
-#include "eigen3-hdf5.hpp"
+#include "xdyn/observers/Hdf5WaveObserverBuilder.hpp"
 
 class Hdf5WaveObserver::Impl {
 public:

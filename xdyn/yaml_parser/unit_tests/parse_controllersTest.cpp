@@ -5,10 +5,10 @@
  *      Author: cady
  */
 
-#include "parse_controllersTest.hpp"
+#include "xdyn/yaml_parser/unit_tests/parse_controllersTest.hpp"
 
-#include "parse_controllers.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/yaml_parser/parse_controllers.hpp"
 
 parse_controllersTest::parse_controllersTest()
     : a(ssc::random_data_generator::DataGenerator(542121))

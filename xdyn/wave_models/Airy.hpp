@@ -7,8 +7,7 @@
 
 #pragma once
 
-#include <ssc/kinematics.hpp>
-
+#include "ssc/kinematics.hpp"
 #include "xdyn/wave_models/WaveModel.hpp"
 
 /** \brief First order Stokes wave model

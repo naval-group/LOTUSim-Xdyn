@@ -2,7 +2,7 @@
  * read_added_mass.cpp
  */
 
-#include "read_added_mass.hpp"
+#include "xdyn/hydro_db/read_added_mass.hpp"
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/hydro_db/HDBParser.hpp"

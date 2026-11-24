@@ -5,17 +5,18 @@
  * \author cec
  */
 
-#include "DataSourceTest.hpp"
+#include "ssc/data_source/unit_tests/inc/DataSourceTest.hpp"
+
+#include <gmock/gmock.h>
 
 #include <memory>
 #include <set>
 
-#include "DataSourceModuleMock.hpp"
-#include "TestModules.hpp"
-#include "gmock/gmock.h"
 #include "ssc/data_source/DataSource.hpp"
 #include "ssc/data_source/DataSourceException.hpp"
 #include "ssc/data_source/DataSourceModule.hpp"
+#include "ssc/data_source/unit_tests/inc/DataSourceModuleMock.hpp"
+#include "ssc/data_source/unit_tests/inc/TestModules.hpp"
 
 using namespace ssc::data_source;
 

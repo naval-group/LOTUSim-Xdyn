@@ -1,11 +1,11 @@
-#include "HydroPolarForceModel.hpp"
+#include "xdyn/force_models/HydroPolarForceModel.hpp"
 
 #include <algorithm>
 #include <cmath>
 #include <iostream>
 #include <memory>
-#include <ssc/kinematics.hpp>
 
+#include "ssc/kinematics.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"

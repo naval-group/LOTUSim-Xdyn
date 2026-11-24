@@ -5,11 +5,11 @@
  *      Author: cady
  */
 
-#include "RadiationDampingForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/RadiationDampingForceModelTest.hpp"
 
 #include <cmath>
-#include <ssc/integrate.hpp>
 
+#include "ssc/integrate.hpp"
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"

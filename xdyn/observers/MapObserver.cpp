@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "MapObserver.hpp"
+#include "xdyn/observers/MapObserver.hpp"
 
 MapObserver::MapObserver(const std::vector<std::string>& d) : Observer(d) {}
 

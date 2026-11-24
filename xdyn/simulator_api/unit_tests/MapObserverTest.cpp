@@ -4,11 +4,10 @@
  *  Created on: Apr 13, 2015
  *      Author: cady
  */
-#include "MapObserverTest.hpp"
+#include "xdyn/simulator_api/unit_tests/MapObserverTest.hpp"
 
-#include <ssc/solver/solve.hpp>
-#include <ssc/solver/steppers.hpp>
-
+#include "ssc/solver/solve.hpp"
+#include "ssc/solver/steppers.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/observers/ListOfObservers.hpp"
 #include "xdyn/observers/MapObserver.hpp"

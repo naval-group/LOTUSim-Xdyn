@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "FromGRPC.hpp"
+#include "xdyn/grpc/FromGRPC.hpp"
 
 WaveRequest FromGRPC::to_wave_request(const RequiredWaveInformationResponse& response) const
 {

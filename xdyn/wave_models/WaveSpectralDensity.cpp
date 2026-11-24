@@ -4,17 +4,17 @@
  *  Created on: Jul 30, 2014
  *      Author: cady
  */
-#include "WaveSpectralDensity.hpp"
+#include "xdyn/wave_models/WaveSpectralDensity.hpp"
 
 #include <boost/math/tools/roots.hpp>
 #include <cmath>  // For isnan
 #include <limits>
 
-#include "SumOfWaveSpectralDensities.hpp"
-#include "WaveNumberFunctor.hpp"
-#include "discretize.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/wave_models/SumOfWaveSpectralDensities.hpp"
+#include "xdyn/wave_models/WaveNumberFunctor.hpp"
+#include "xdyn/wave_models/discretize.hpp"
 
 SumOfWaveSpectralDensities WaveSpectralDensity::operator+(const WaveSpectralDensity& w) const
 {

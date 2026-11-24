@@ -1,6 +1,6 @@
-#include "ToGRPCCommon.hpp"
+#include "xdyn/grpc/ToGRPCCommon.hpp"
 
-#include <ssc/exception_handling/Exception.hpp>
+#include "ssc/exception_handling/Exception.hpp"
 
 void flat_spectrum_response_from_vector_of_flat_discrete_directional_wave_spectra(
     const std::vector<FlatDiscreteDirectionalWaveSpectrum>& spectra,

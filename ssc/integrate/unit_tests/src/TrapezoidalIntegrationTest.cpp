@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "TrapezoidalIntegrationTest.hpp"
+#include "ssc/integrate/unit_tests/inc/TrapezoidalIntegrationTest.hpp"
 
 #include "ssc/integrate/TrapezoidalIntegration.hpp"
 #include "ssc/macros/extra_test_assertions.hpp"

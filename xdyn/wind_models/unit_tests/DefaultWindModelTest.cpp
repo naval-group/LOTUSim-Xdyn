@@ -5,11 +5,11 @@
  *      Author: mcharlou2016
  */
 
-#include "DefaultWindModelTest.hpp"
+#include "xdyn/wind_models/unit_tests/DefaultWindModelTest.hpp"
 
 #include <Eigen/Dense>
 
-#include "DefaultWindModel.hpp"
+#include "xdyn/wind_models/DefaultWindModel.hpp"
 
 DefaultWindModelTest::DefaultWindModelTest() : a(ssc::random_data_generator::DataGenerator(54200))
 {

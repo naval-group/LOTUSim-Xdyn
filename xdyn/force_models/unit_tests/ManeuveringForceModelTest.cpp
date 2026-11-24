@@ -4,16 +4,17 @@
  *  Created on: Jan 19, 2015
  *      Author: cady
  */
-#include "ManeuveringForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/ManeuveringForceModelTest.hpp"
+
+#include <gmock/gmock.h>
 
 #include <cmath>
 
-#include "ManeuveringForceModel.hpp"
-#include "ManeuveringInternal.hpp"
-#include "gmock/gmock.h"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/force_models/ManeuveringForceModel.hpp"
+#include "xdyn/force_models/ManeuveringInternal.hpp"
 #define PI M_PI
 
 using namespace maneuvering;

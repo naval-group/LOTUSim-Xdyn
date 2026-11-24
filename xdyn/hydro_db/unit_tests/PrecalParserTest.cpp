@@ -5,14 +5,14 @@
  *      Author: cady
  */
 
-#include "PrecalParserTest.hpp"
+#include "xdyn/hydro_db/unit_tests/PrecalParserTest.hpp"
 
 #include <cmath>
 #include <cstdio>
 
-#include "PrecalParserHelper.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/hydro_db/PrecalParser.hpp"
+#include "xdyn/hydro_db/PrecalParserHelper.hpp"
 #define PI M_PI
 
 TEST_F(PrecalParserTest, can_parse_empty_section)

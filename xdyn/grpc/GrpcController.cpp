@@ -1,4 +1,4 @@
-#include "GrpcController.hpp"
+#include "xdyn/grpc/GrpcController.hpp"
 
 GrpcController* GrpcController::build(
     const double tstart,

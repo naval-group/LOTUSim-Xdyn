@@ -5,9 +5,10 @@
  *      Author: cady
  */
 
-#include "stl_writerTest.hpp"
+#include "xdyn/mesh/unit_tests/stl_writerTest.hpp"
 
-#include "base91x/base91.hpp"
+#include <base91x/base91.hpp>
+
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/mesh/stl_reader.hpp"
 #include "xdyn/mesh/stl_writer.hpp"

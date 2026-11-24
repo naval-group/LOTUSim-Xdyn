@@ -7,9 +7,10 @@
 
 #include "ssc/websocket/WebSocketServer.hpp"
 
-#include "WebSocketMessageImpl.hpp"
+#include <websocketpp/common/thread.hpp>
+
 #include "ssc/websocket/WebSocketException.hpp"
-#include "websocketpp/common/thread.hpp"
+#include "ssc/websocket/inc/WebSocketMessageImpl.hpp"
 
 using namespace ssc::websocket;
 

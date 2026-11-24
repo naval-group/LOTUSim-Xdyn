@@ -7,9 +7,9 @@
 
 #pragma once
 
-#include <ssc/random_data_generator/DataGenerator.hpp>
+#include <gtest/gtest.h>
 
-#include "gtest/gtest.h"
+#include "ssc/random_data_generator/DataGenerator.hpp"
 
 class maneuvering_DataSource_builderTest : public ::testing::Test {
 protected:

@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "GaussKronrodTest.hpp"
+#include "ssc/integrate/unit_tests/inc/GaussKronrodTest.hpp"
 
 #include "ssc/integrate/GaussKronrod.hpp"
 #include "ssc/macros/extra_test_assertions.hpp"

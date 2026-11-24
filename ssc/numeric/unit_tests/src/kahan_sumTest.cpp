@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "kahan_sumTest.hpp"
+#include "ssc/numeric/unit_tests/inc/kahan_sumTest.hpp"
 
 #include <functional>  // std::plus
 #include <numeric>     // std::accumulate

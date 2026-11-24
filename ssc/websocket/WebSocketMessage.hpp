@@ -9,8 +9,8 @@
 
 #include <memory>
 
-#include "WebSocketClient.hpp"
-#include "string2vector.hpp"
+#include "ssc/websocket/WebSocketClient.hpp"
+#include "ssc/websocket/string2vector.hpp"
 
 struct WebSocketMessageImpl;
 

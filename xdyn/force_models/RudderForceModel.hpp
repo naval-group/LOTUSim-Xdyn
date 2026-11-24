@@ -9,7 +9,7 @@
 
 #include <memory>
 
-#include "WageningenControlledForceModel.hpp"
+#include "xdyn/force_models/WageningenControlledForceModel.hpp"
 
 class RudderForceModel : public ForceModel {
 public:

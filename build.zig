@@ -89,7 +89,6 @@ pub const Ctx = struct {
         // -isystem for everything third-party: its diagnostics are not ours to fix.
         m.addSystemIncludePath(.{ .cwd_relative = b.fmt("{s}/install/include", .{ctx.deps_root}) });
         m.addIncludePath(b.path("."));
-        m.addIncludePath(b.path("xdyn/cli"));
         m.addIncludePath(ctx.codegen.ssc_umbrellas);
         m.addIncludePath(b.path("external"));
         m.addIncludePath(ctx.codegen.proto_messages);

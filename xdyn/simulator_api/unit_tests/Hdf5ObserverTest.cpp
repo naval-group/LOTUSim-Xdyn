@@ -1,8 +1,7 @@
-#include "Hdf5ObserverTest.hpp"
+#include "xdyn/simulator_api/unit_tests/Hdf5ObserverTest.hpp"
 
-#include <ssc/solver/solve.hpp>
-#include <ssc/solver/steppers.hpp>
-
+#include "ssc/solver/solve.hpp"
+#include "ssc/solver/steppers.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/observers/Hdf5Observer.hpp"
 #include "xdyn/observers/ListOfObservers.hpp"

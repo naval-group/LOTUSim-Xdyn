@@ -5,10 +5,10 @@
  *      Author: cady
  */
 
-#include "StretchingTest.hpp"
+#include "xdyn/wave_models/unit_tests/StretchingTest.hpp"
 
-#include "Stretching.hpp"
 #include "xdyn/input/YamlWaveModelInput.hpp"
+#include "xdyn/wave_models/Stretching.hpp"
 
 StretchingTest::StretchingTest() : a(ssc::random_data_generator::DataGenerator(88223232)) {}
 

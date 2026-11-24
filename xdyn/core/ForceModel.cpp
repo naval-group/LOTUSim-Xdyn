@@ -5,15 +5,15 @@
  *      Author: cady
  */
 
-#include "ForceModel.hpp"
+#include "xdyn/core/ForceModel.hpp"
 
 #include <cmath>
-#include <ssc/data_source.hpp>
 
-#include "Observer.hpp"
+#include "ssc/data_source.hpp"
+#include "xdyn/core/Observer.hpp"
+#include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
-#include "yaml2eigen.hpp"
 #define PI M_PI
 #include <limits>
 

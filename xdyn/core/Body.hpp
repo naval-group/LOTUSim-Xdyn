@@ -20,14 +20,14 @@
 
 #pragma once
 
-#include <ssc/kinematics.hpp>
 #include <tuple>
 
-#include "BlockedDOF.hpp"
-#include "BodyStates.hpp"
-#include "State.hpp"
-#include "StateLayout.hpp"
-#include "StatesFilter.hpp"
+#include "ssc/kinematics.hpp"
+#include "xdyn/core/BlockedDOF.hpp"
+#include "xdyn/core/BodyStates.hpp"
+#include "xdyn/core/State.hpp"
+#include "xdyn/core/StateLayout.hpp"
+#include "xdyn/core/StatesFilter.hpp"
 
 struct YamlBody;
 struct YamlRotation;

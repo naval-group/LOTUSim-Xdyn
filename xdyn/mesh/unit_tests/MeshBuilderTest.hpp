@@ -1,6 +1,7 @@
 #pragma once
 
-#include "gtest/gtest.h"
+#include <gtest/gtest.h>
+
 #include "xdyn/mesh/Mesh.hpp"
 
 class MeshBuilderTest : public ::testing::Test {};

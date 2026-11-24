@@ -1,5 +1,5 @@
-#include "HDBParser.hpp"
-#include "PrecalParser.hpp"
+#include "xdyn/hydro_db/HDBParser.hpp"
+#include "xdyn/hydro_db/PrecalParser.hpp"
 
 std::shared_ptr<HydroDBParser> parser_factory(
     const std::string& hdb_filename,

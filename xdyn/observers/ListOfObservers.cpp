@@ -5,19 +5,19 @@
  *      Author: cady
  */
 
-#include "ListOfObservers.hpp"
+#include "xdyn/observers/ListOfObservers.hpp"
 
 #include <array>
 #include <memory>
 
-#include "CsvObserver.hpp"
-#include "Hdf5Observer.hpp"
-#include "JsonObserver.hpp"
-#include "MapObserver.hpp"
-#include "TsvObserver.hpp"
-#include "WebSocketObserver.hpp"
 #include "xdyn/core/ModelTable.hpp"
 #include "xdyn/input/YamlOutput.hpp"
+#include "xdyn/observers/CsvObserver.hpp"
+#include "xdyn/observers/Hdf5Observer.hpp"
+#include "xdyn/observers/JsonObserver.hpp"
+#include "xdyn/observers/MapObserver.hpp"
+#include "xdyn/observers/TsvObserver.hpp"
+#include "xdyn/observers/WebSocketObserver.hpp"
 
 namespace {
 using ObserverFactory = ObserverPtr (*)(const YamlOutput& output);

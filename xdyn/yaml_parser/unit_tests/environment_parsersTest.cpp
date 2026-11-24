@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "environment_parsersTest.hpp"
+#include "xdyn/yaml_parser/unit_tests/environment_parsersTest.hpp"
 
 #include <boost/algorithm/string.hpp>  // replace in string
 #include <boost/regex.hpp>

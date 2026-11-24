@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "TwoDimensionalInterpolationVariableStepTest.hpp"
+#include "ssc/interpolation/unit_tests/inc/TwoDimensionalInterpolationVariableStepTest.hpp"
 
 #include "ssc/interpolation/TwoDimensionalInterpolationVariableStep.hpp"
 

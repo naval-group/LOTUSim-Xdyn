@@ -8,8 +8,8 @@
 #pragma once
 
 #include <memory>
-#include <ssc/macros.hpp>
 
+#include "ssc/macros.hpp"
 #include "xdyn/wave_models/WaveDirectionalSpreading.hpp"
 
 /** \brief

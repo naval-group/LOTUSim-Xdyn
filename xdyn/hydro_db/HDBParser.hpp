@@ -8,9 +8,9 @@
 #pragma once
 
 #include <memory>
-#include <ssc/macros.hpp>
 
-#include "HydroDBParser.hpp"
+#include "ssc/macros.hpp"
+#include "xdyn/hydro_db/HydroDBParser.hpp"
 
 /** \brief
  *  \details

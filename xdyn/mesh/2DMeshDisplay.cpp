@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "2DMeshDisplay.hpp"
+#include "xdyn/mesh/2DMeshDisplay.hpp"
 
 XY<Range> get_min_max(const Eigen::Matrix3Xd& M)
 {

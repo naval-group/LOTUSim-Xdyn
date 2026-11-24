@@ -1,11 +1,11 @@
 // Test Environment:
 // server, no TLS, no locks, iostream based transport
+#include <gtest/gtest.h>
+
 #include <iostream>
 #include <utility>
 #include <websocketpp/config/core.hpp>
 #include <websocketpp/server.hpp>
-
-#include "gtest/gtest.h"
 class WebSocketPPTest2_server : public ::testing::Test {};
 
 using server = websocketpp::server<websocketpp::config::core>;

@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "HDBParserTest.hpp"
+#include "xdyn/hydro_db/unit_tests/HDBParserTest.hpp"
 
 #include <cmath>
 

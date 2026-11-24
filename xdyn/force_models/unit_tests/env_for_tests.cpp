@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "env_for_tests.hpp"
+#include "xdyn/force_models/unit_tests/env_for_tests.hpp"
 
 #include <memory>
 

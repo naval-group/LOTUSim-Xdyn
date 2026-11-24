@@ -1,4 +1,4 @@
-#include "simulator_api.hpp"
+#include "xdyn/simulator_api/simulator_api.hpp"
 
 #include "xdyn/controllers/listeners.hpp"
 #include "xdyn/core/SimulatorBuilder.hpp"

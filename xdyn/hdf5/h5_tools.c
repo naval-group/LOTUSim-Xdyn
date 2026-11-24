@@ -1,4 +1,4 @@
-#include "h5_tools.h"
+#include "xdyn/hdf5/h5_tools.h"
 
 #include <stddef.h>
 #include <stdio.h>

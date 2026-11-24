@@ -1,10 +1,10 @@
 #pragma once
 
 #include <set>
-#include <ssc/kinematics.hpp>
 
-#include "CenterOfMass.hpp"
-#include "Mesh.hpp"
+#include "ssc/kinematics.hpp"
+#include "xdyn/mesh/CenterOfMass.hpp"
+#include "xdyn/mesh/Mesh.hpp"
 
 class FacetIterator {
 public:

@@ -5,13 +5,13 @@
  *      Author: jacquenot
  */
 
-#include "h5_interface_tests.hpp"
+#include "xdyn/hdf5/unit_tests/h5_interface_tests.hpp"
 
 #include <string>
 
-#include "h5_interface.hpp"
-#include "h5_version.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
+#include "xdyn/hdf5/h5_interface.hpp"
+#include "xdyn/hdf5/h5_version.hpp"
 
 H5InterfaceTest::H5InterfaceTest() : a(ssc::random_data_generator::DataGenerator(666)) {}
 

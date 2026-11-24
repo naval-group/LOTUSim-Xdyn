@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "generate_body_for_tests.hpp"
+#include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
 
 #include "xdyn/core/BodyBuilder.hpp"
 #include "xdyn/input/YamlRotation.hpp"

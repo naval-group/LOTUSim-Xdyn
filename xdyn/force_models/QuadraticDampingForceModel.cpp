@@ -5,7 +5,7 @@
  *      Author: jacquenot
  */
 
-#include "QuadraticDampingForceModel.hpp"
+#include "xdyn/force_models/QuadraticDampingForceModel.hpp"
 
 #include <Eigen/Dense>
 

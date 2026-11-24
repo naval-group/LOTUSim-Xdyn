@@ -2,11 +2,11 @@
  * build_controllers.cpp
  */
 
-#include "build_controllers.hpp"
+#include "xdyn/simulator_api/build_controllers.hpp"
 
 #include <boost/algorithm/string.hpp>
-#include <ssc/solver/Scheduler.hpp>
 
+#include "ssc/solver/Scheduler.hpp"
 #include "xdyn/controllers/Controller.hpp"
 #include "xdyn/core/Sim.hpp"
 #include "xdyn/simulator_api/model_tables.hpp"

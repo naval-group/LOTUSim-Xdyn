@@ -5,4 +5,4 @@
  *      Author: cady
  */
 
-#include "YamlBody.hpp"
+#include "xdyn/input/YamlBody.hpp"

@@ -7,9 +7,9 @@
 
 #pragma once
 
-#include <ssc/random_data_generator.hpp>
+#include <gtest/gtest.h>
 
-#include "gtest/gtest.h"
+#include "ssc/random_data_generator.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 

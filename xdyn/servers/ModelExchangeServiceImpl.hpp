@@ -9,12 +9,12 @@
 
 #include <grpcpp/grpcpp.h>
 
-#include "ErrorReporter.hpp"
-#include "gRPCChecks.hpp"
 #include "model_exchange.grpc.pb.h"
 #include "model_exchange.pb.h"
+#include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/input/YamlSimServerInputs.hpp"
 #include "xdyn/servers/XdynForME.hpp"
+#include "xdyn/servers/gRPCChecks.hpp"
 
 YamlSimServerInputs from_grpc(
     grpc::ServerContext* context,

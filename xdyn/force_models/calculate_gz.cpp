@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "calculate_gz.hpp"
+#include "xdyn/force_models/calculate_gz.hpp"
 
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 

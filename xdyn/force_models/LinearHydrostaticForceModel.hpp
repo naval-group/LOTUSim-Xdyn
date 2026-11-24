@@ -9,10 +9,10 @@
 
 #include <Eigen/Dense>
 #include <map>
-#include <ssc/kinematics.hpp>
 #include <string>
 #include <vector>
 
+#include "ssc/kinematics.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/ForceModel.hpp"
 

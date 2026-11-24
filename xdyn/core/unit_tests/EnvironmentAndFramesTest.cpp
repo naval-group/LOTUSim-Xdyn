@@ -5,9 +5,9 @@
  *      Author: mcharlou2016
  */
 
-#include "EnvironmentAndFramesTest.hpp"
+#include "xdyn/core/unit_tests/EnvironmentAndFramesTest.hpp"
 
-#include "EnvironmentAndFrames.hpp"
+#include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/current_models/ConstantUWCurrentModel.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 

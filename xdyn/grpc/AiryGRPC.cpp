@@ -1,4 +1,4 @@
-#include "AiryGRPC.hpp"
+#include "xdyn/grpc/AiryGRPC.hpp"
 
 #include <grpcpp/grpcpp.h>
 
@@ -6,12 +6,12 @@
 #include <string>
 #include <vector>
 
-#include "ToGRPCCommon.hpp"
 #include "wave_grpc.grpc.pb.h"
 #include "wave_grpc.pb.h"
 #include "wave_types.grpc.pb.h"
 #include "wave_types.pb.h"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
+#include "xdyn/grpc/ToGRPCCommon.hpp"
 
 using grpc::Server;
 using grpc::ServerBuilder;

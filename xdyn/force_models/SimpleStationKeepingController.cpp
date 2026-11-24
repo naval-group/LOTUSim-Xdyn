@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "SimpleStationKeepingController.hpp"
+#include "xdyn/force_models/SimpleStationKeepingController.hpp"
 
 #include <cmath>
 

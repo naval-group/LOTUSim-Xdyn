@@ -7,7 +7,7 @@
 
 #include "ssc/websocket/WebSocketMessage.hpp"
 
-#include "WebSocketMessageImpl.hpp"
+#include "ssc/websocket/inc/WebSocketMessageImpl.hpp"
 
 using namespace ssc::websocket;
 

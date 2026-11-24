@@ -5,13 +5,14 @@
  *      Author: cady
  */
 
-#include "LinearHydrostaticForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/LinearHydrostaticForceModelTest.hpp"
+
+#include <gmock/gmock.h>
 
 #include <cmath>
 
-#include "LinearHydrostaticForceModel.hpp"
-#include "gmock/gmock.h"
 #include "xdyn/core/unit_tests/test_data.hpp"
+#include "xdyn/force_models/LinearHydrostaticForceModel.hpp"
 #define PI M_PI
 
 using namespace testing;  // So we can use 'ElementsAre' unqualified

@@ -1,9 +1,8 @@
 #pragma once
 
+#include <hdf5.h>
 #include <stddef.h>
 #include <stdio.h>
-
-#include "hdf5.h"
 
 #ifdef __cplusplus
 extern "C" {

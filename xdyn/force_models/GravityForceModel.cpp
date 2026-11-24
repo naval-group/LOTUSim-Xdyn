@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "GravityForceModel.hpp"
+#include "xdyn/force_models/GravityForceModel.hpp"
 
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"

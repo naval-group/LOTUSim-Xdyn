@@ -95,8 +95,6 @@ pub fn addExecutables(ctx: *const root.Ctx, libxdyn: *std.Build.Step.Compile) vo
 pub fn addTests(ctx: *const root.Ctx, libxdyn: *std.Build.Step.Compile) *std.Build.Step {
     const b = ctx.b;
     const m = ctx.module(.{});
-    // The tests include their module's headers by bare name.
-    for (moduleDirs(b)) |dir| m.addIncludePath(b.path(b.pathJoin(&.{ "xdyn", dir })));
     m.addCSourceFiles(.{ .root = b.path("xdyn/executables"), .files = &.{"run_all_tests.cpp"}, .flags = ctx.cpp_flags });
     // Absolute, so a test finds its fixtures wherever the suite is started from.
     const test_data = b.fmt("-DXDYN_TEST_DATA_DIR=\"{s}\"", .{root.fromRoot(b, "test_data")});

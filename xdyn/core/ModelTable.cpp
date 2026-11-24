@@ -2,9 +2,9 @@
  * ModelTable.cpp
  */
 
-#include "ModelTable.hpp"
+#include "xdyn/core/ModelTable.hpp"
 
-#include "closest_string.hpp"
+#include "xdyn/core/closest_string.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 
 void throw_unknown_model(const YamlModel& yaml, const std::vector<std::string>& known_names)

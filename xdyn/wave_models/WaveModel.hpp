@@ -8,9 +8,9 @@
 #pragma once
 
 #include <memory>
-#include <ssc/kinematics.hpp>
-#include <ssc/macros.hpp>
 
+#include "ssc/kinematics.hpp"
+#include "ssc/macros.hpp"
 #include "xdyn/wave_models/DiscreteDirectionalWaveSpectrum.hpp"
 
 /** \author cady

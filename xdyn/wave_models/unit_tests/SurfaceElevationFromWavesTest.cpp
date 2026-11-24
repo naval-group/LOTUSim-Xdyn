@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "SurfaceElevationFromWavesTest.hpp"
+#include "xdyn/wave_models/unit_tests/SurfaceElevationFromWavesTest.hpp"
 
 #include <cmath>
 #include <memory>
-#include <ssc/kinematics.hpp>
 
+#include "ssc/kinematics.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlWaveModelInput.hpp"
 #include "xdyn/wave_models/Airy.hpp"

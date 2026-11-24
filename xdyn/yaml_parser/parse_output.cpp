@@ -5,13 +5,13 @@
  *      Author: cady
  */
 
-#include "parse_output.hpp"
+#include "xdyn/yaml_parser/parse_output.hpp"
 
 #include <boost/algorithm/string/predicate.hpp>
 
-#include "parse_address.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
-#include "yaml_compat.h"
+#include "xdyn/yaml_parser/parse_address.hpp"
+#include "xdyn/yaml_parser/yaml_compat.h"
 
 void operator>>(const YAML::Node& node, YamlOutput& f);
 void operator>>(const YAML::Node& node, YamlOutput& f)

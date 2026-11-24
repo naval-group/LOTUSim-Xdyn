@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "IndexFinderTest.hpp"
+#include "ssc/interpolation/unit_tests/inc/IndexFinderTest.hpp"
 
 #include "ssc/interpolation/IndexFinder.hpp"
 

@@ -5,11 +5,11 @@
  *      Author: cady
  */
 
-#include "maneuvering_parserTest.hpp"
+#include "xdyn/force_models/unit_tests/maneuvering_parserTest.hpp"
 
-#include "NumericalEvaluator.hpp"
-#include "StringEvaluator.hpp"
-#include "maneuvering_grammar.hpp"
+#include "xdyn/force_models/maneuvering_grammar.hpp"
+#include "xdyn/force_models/unit_tests/NumericalEvaluator.hpp"
+#include "xdyn/force_models/unit_tests/StringEvaluator.hpp"
 
 using namespace maneuvering;
 

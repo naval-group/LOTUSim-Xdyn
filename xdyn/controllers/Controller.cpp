@@ -5,7 +5,7 @@
  *      Author: lincker
  */
 
-#include "Controller.hpp"
+#include "xdyn/controllers/Controller.hpp"
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 

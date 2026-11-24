@@ -5,13 +5,13 @@
  *      Author: cady
  */
 
-#include "DiffractionInterpolatorTest.hpp"
+#include "xdyn/hydro_db/unit_tests/DiffractionInterpolatorTest.hpp"
 
 #include <cmath>
 
-#include "RaoInterpolator.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/hydro_db/HDBParser.hpp"
+#include "xdyn/hydro_db/RaoInterpolator.hpp"
 #include "xdyn/input/YamlRAO.hpp"
 #define PI M_PI
 

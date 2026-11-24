@@ -2,7 +2,7 @@
  * EkmanUWCurrentTest.cpp
  */
 
-#include "EkmanUWCurrentTest.hpp"
+#include "xdyn/current_models/unit_tests/EkmanUWCurrentTest.hpp"
 
 #include <stb_image_write.h>
 
@@ -10,7 +10,7 @@
 #include <cstdio>
 #include <vector>
 
-#include "EkmanUWCurrentModel.hpp"
+#include "xdyn/current_models/EkmanUWCurrentModel.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 
 namespace {

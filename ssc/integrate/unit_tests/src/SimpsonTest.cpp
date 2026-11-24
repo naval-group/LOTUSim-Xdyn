@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "SimpsonTest.hpp"
+#include "ssc/integrate/unit_tests/inc/SimpsonTest.hpp"
 
 #include "ssc/integrate/Simpson.hpp"
 #include "ssc/macros/extra_test_assertions.hpp"

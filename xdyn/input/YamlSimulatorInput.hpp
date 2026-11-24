@@ -7,12 +7,12 @@
 
 #pragma once
 
-#include "YamlBody.hpp"
-#include "YamlController.hpp"
-#include "YamlEnvironmentalConstants.hpp"
-#include "YamlModel.hpp"
-#include "YamlRotation.hpp"
-#include "YamlTimeSeries.hpp"
+#include "xdyn/input/YamlBody.hpp"
+#include "xdyn/input/YamlController.hpp"
+#include "xdyn/input/YamlEnvironmentalConstants.hpp"
+#include "xdyn/input/YamlModel.hpp"
+#include "xdyn/input/YamlRotation.hpp"
+#include "xdyn/input/YamlTimeSeries.hpp"
 
 struct YamlSimulatorInput {
     YamlRotation rotations;

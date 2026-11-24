@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "CSVControllerTest.hpp"
+#include "xdyn/controllers/unit_tests/CSVControllerTest.hpp"
 
 #include <boost/algorithm/string.hpp>
 #include <cmath>

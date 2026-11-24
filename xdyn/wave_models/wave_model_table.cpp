@@ -2,7 +2,7 @@
  * wave_model_table.cpp
  */
 
-#include "wave_model_table.hpp"
+#include "xdyn/wave_models/wave_model_table.hpp"
 
 #include <algorithm>
 #include <array>

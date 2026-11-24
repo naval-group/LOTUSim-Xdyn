@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "string2vectorTest.hpp"
+#include "ssc/websocket/unit_tests/inc/string2vectorTest.hpp"
 
 #include "ssc/websocket/string2vector.hpp"
 

@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "DiffractionForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/DiffractionForceModelTest.hpp"
 
 #include <memory>
 

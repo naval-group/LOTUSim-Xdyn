@@ -5,11 +5,11 @@
  *      Author: lincker
  */
 
-#include "PIDControllerTest.hpp"
+#include "xdyn/controllers/unit_tests/PIDControllerTest.hpp"
 
 #include <cmath>
-#include <ssc/solver/DiscreteSystem.hpp>
 
+#include "ssc/solver/DiscreteSystem.hpp"
 #include "xdyn/controllers/PIDController.hpp"
 #include "xdyn/yaml_parser/parse_controllers.hpp"
 #define PI M_PI

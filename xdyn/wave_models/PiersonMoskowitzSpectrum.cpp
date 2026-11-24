@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "PiersonMoskowitzSpectrum.hpp"
+#include "xdyn/wave_models/PiersonMoskowitzSpectrum.hpp"
 
 PiersonMoskowitzSpectrum::PiersonMoskowitzSpectrum(const double Hs_, const double Tp_)
     : JonswapSpectrum(Hs_, Tp_, 1)

@@ -5,11 +5,11 @@
  *      Author: cady
  */
 
-#include "WaveNumberFunctorTest.hpp"
+#include "xdyn/wave_models/unit_tests/WaveNumberFunctorTest.hpp"
 
 #include <tuple>
 
-#include "WaveNumberFunctor.hpp"
+#include "xdyn/wave_models/WaveNumberFunctor.hpp"
 
 WaveNumberFunctorTest::WaveNumberFunctorTest() : a(ssc::random_data_generator::DataGenerator(54545))
 {

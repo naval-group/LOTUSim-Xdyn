@@ -1,13 +1,13 @@
-#include "Hdf5Observer.hpp"
+#include "xdyn/observers/Hdf5Observer.hpp"
 
 #include <memory>
 
-#include "Hdf5WaveObserver.hpp"
-#include "Hdf5WaveSpectrumObserver.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/hdf5/h5_tools.hpp"
 #include "xdyn/hdf5/h5_version.hpp"
 #include "xdyn/mesh/stl_io_hdf5.hpp"
+#include "xdyn/observers/Hdf5WaveObserver.hpp"
+#include "xdyn/observers/Hdf5WaveSpectrumObserver.hpp"
 
 Hdf5Addressing::Hdf5Addressing(const DataAddressing& addressing, const std::string& basename)
     : address(

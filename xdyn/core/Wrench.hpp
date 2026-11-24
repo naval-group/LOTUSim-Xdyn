@@ -1,8 +1,9 @@
 #pragma once
 
 #include <Eigen/Dense>
-#include <ssc/kinematics.hpp>
 #include <string>
+
+#include "ssc/kinematics.hpp"
 
 class Wrench {
 public:

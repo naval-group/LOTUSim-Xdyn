@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "XdynForMECommandLineArguments.hpp"
+#include "xdyn/cli/XdynForMECommandLineArguments.hpp"
 
 XdynForMECommandLineArguments::XdynForMECommandLineArguments() : address("127.0.0.1") {}
 

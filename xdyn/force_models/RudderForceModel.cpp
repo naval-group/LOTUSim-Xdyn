@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "RudderForceModel.hpp"
+#include "xdyn/force_models/RudderForceModel.hpp"
 
 #include <cmath>
 

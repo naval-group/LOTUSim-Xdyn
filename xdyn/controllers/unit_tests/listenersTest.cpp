@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "listenersTest.hpp"
+#include "xdyn/controllers/unit_tests/listenersTest.hpp"
 
 #include "xdyn/controllers/listeners.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"

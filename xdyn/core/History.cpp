@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "History.hpp"
+#include "xdyn/core/History.hpp"
 
 #include <cmath>
 #include <cstdint>

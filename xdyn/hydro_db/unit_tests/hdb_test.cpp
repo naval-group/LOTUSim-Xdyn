@@ -4,11 +4,11 @@
  *  Created on: Dec 14, 2014
  *      Author: cady
  */
-#include "hdb_test.hpp"
+#include "xdyn/hydro_db/unit_tests/hdb_test.hpp"
 
 #include <cmath>
 
-#include "RadiationDampingBuilder.hpp"
+#include "xdyn/hydro_db/RadiationDampingBuilder.hpp"
 #include "xdyn/hydro_db/unit_tests/analytical_radiation_damping.hpp"
 #define PI M_PI
 

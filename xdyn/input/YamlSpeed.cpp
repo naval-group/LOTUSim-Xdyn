@@ -5,6 +5,6 @@
  *      Author: cady
  */
 
-#include "YamlSpeed.hpp"
+#include "xdyn/input/YamlSpeed.hpp"
 
 YamlSpeed::YamlSpeed() : frame("") {}

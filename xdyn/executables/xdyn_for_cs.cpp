@@ -1,8 +1,7 @@
-#include <ssc/text_file_reader.hpp>
-
-#include "ErrorReporter.hpp"
-#include "XdynForCSCommandLineArguments.hpp"
-#include "parse_XdynForCSCommandLineArguments.hpp"
+#include "ssc/text_file_reader.hpp"
+#include "xdyn/cli/ErrorReporter.hpp"
+#include "xdyn/cli/XdynForCSCommandLineArguments.hpp"
+#include "xdyn/cli/parse_XdynForCSCommandLineArguments.hpp"
 #include "xdyn/core/AssetPath.hpp"
 #include "xdyn/servers/CosimulationServiceImpl.hpp"
 #include "xdyn/servers/JSONWebSocketServer.hpp"

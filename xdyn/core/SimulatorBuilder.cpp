@@ -5,14 +5,14 @@
  *      Author: cady
  */
 
-#include "SimulatorBuilder.hpp"
+#include "xdyn/core/SimulatorBuilder.hpp"
 
 #include <memory>
-#include <ssc/text_file_reader.hpp>
 
-#include "AssetPath.hpp"
-#include "BodyBuilder.hpp"
-#include "update_kinematics.hpp"
+#include "ssc/text_file_reader.hpp"
+#include "xdyn/core/AssetPath.hpp"
+#include "xdyn/core/BodyBuilder.hpp"
+#include "xdyn/core/update_kinematics.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/mesh/stl_reader.hpp"
 

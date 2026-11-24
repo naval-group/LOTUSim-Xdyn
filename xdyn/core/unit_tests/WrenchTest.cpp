@@ -1,4 +1,4 @@
-#include "WrenchTest.hpp"
+#include "xdyn/core/unit_tests/WrenchTest.hpp"
 
 #include <cmath>
 #include <memory>

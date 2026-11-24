@@ -5,13 +5,13 @@
  *      Author: cady
  */
 
-#include "input_parsers.hpp"
+#include "xdyn/yaml_parser/input_parsers.hpp"
 
 #include <iostream>
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
-#include "yaml_compat.h"
+#include "xdyn/yaml_parser/yaml_compat.h"
 
 size_t try_to_parse_positive_integer(const YAML::Node& node, const std::string& key)
 {

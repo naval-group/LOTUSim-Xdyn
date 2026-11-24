@@ -4,14 +4,14 @@
  *  Created on: Nov 27, 2014
  *      Author: cady
  */
-#include "RadiationDampingBuilder.hpp"
+#include "xdyn/hydro_db/RadiationDampingBuilder.hpp"
 
 #include <algorithm>  // std::reverse
 #include <boost/math/tools/roots.hpp>
 #include <memory>
-#include <ssc/integrate.hpp>
-#include <ssc/interpolation.hpp>
 
+#include "ssc/integrate.hpp"
+#include "ssc/interpolation.hpp"
 #include "xdyn/core/History.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 using InterpolatorPtr = std::shared_ptr<ssc::interpolation::Interpolator>;

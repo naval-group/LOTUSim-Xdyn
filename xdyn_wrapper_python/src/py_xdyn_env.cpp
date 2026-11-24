@@ -1,9 +1,8 @@
-#include "py_xdyn_env.hpp"
+#include "xdyn_wrapper_python/src/py_xdyn_env.hpp"
 
 #include <memory>
 #include <vector>
 
-#include "py_pybind_additions.hpp"
 #include "xdyn/input/YamlModel.hpp"
 #include "xdyn/input/YamlWaveModelInput.hpp"
 #include "xdyn/wave_models/Airy.hpp"
@@ -28,6 +27,7 @@
 #include "xdyn/wind_models/UniformWindVelocityProfile.hpp"
 #include "xdyn/wind_models/WindMeanVelocityProfile.hpp"
 #include "xdyn/wind_models/WindModel.hpp"
+#include "xdyn_wrapper_python/src/py_pybind_additions.hpp"
 
 namespace py = pybind11;
 

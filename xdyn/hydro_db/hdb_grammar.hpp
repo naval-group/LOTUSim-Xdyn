@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "boost_spirit_hdb_adapters.hpp"
+#include "xdyn/hydro_db/boost_spirit_hdb_adapters.hpp"
 
 // Explicitly disabled efficient C++ flag so that the following line compiles
 // hdb_grammar() : hdb_grammar::base_type(ast) is not compliant with effc++

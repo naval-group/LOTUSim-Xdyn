@@ -5,10 +5,10 @@
  *      Author: cady
  */
 
-#include "maneuvering_compiler.hpp"
+#include "xdyn/force_models/maneuvering_compiler.hpp"
 
-#include "ManeuveringInternal.hpp"
-#include "maneuvering_grammar.hpp"
+#include "xdyn/force_models/ManeuveringInternal.hpp"
+#include "xdyn/force_models/maneuvering_grammar.hpp"
 
 using namespace maneuvering;
 using boost::spirit::ascii::blank;

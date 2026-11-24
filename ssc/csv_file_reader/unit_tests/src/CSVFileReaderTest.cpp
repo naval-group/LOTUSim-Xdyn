@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "CSVFileReaderTest.hpp"
+#include "ssc/csv_file_reader/unit_tests/inc/CSVFileReaderTest.hpp"
 
 #include <sys/stat.h>
 

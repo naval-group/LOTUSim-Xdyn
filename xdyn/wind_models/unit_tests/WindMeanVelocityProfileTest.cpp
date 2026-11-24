@@ -5,15 +5,15 @@
  *      Author: mcharlou2016
  */
 
-#include "WindMeanVelocityProfileTest.hpp"
+#include "xdyn/wind_models/unit_tests/WindMeanVelocityProfileTest.hpp"
 
 #include <cmath>
 #include <string>
 
-#include "LogWindVelocityProfile.hpp"
-#include "PowerLawWindVelocityProfile.hpp"
-#include "UniformWindVelocityProfile.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/wind_models/LogWindVelocityProfile.hpp"
+#include "xdyn/wind_models/PowerLawWindVelocityProfile.hpp"
+#include "xdyn/wind_models/UniformWindVelocityProfile.hpp"
 
 WindMeanVelocityProfileTest::WindMeanVelocityProfileTest()
     : a(ssc::random_data_generator::DataGenerator(53217))

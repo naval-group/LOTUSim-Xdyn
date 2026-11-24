@@ -5,11 +5,10 @@
  *      Author: cady
  */
 
-#include "ConstantForceModel.hpp"
+#include "xdyn/force_models/ConstantForceModel.hpp"
 
-#include <ssc/kinematics.hpp>
-#include <ssc/macros.hpp>
-
+#include "ssc/kinematics.hpp"
+#include "ssc/macros.hpp"
 #include "xdyn/core/Body.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"

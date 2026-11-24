@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "Airy.hpp"
+#include "xdyn/wave_models/Airy.hpp"
 
 #include <Eigen/Dense>
-#include <ssc/macros.hpp>
 #include <vector>
 
+#include "ssc/macros.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 

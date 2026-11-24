@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include <ssc/data_source.hpp>
+#include "ssc/data_source.hpp"
 
 struct YamlTimeSeries;
 

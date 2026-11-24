@@ -2,7 +2,7 @@
  * model_tables.cpp
  */
 
-#include "model_tables.hpp"
+#include "xdyn/simulator_api/model_tables.hpp"
 
 #include <array>
 #include <memory>

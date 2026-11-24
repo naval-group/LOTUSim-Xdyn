@@ -5,7 +5,7 @@
  *      Author: fbickert
  */
 
-#include "MMGRudderForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/MMGRudderForceModelTest.hpp"
 
 #include <cmath>
 #include <memory>

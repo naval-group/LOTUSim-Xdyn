@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "FastHydrostaticForceModel.hpp"
+#include "xdyn/force_models/FastHydrostaticForceModel.hpp"
 
 /** \brief Same as FastHydrostaticForceModel but with the exact application point
  */

@@ -1,6 +1,6 @@
-#include "h5_version.h"
+#include "xdyn/hdf5/h5_version.h"
 
-#include "h5_version.hpp"
+#include "xdyn/hdf5/h5_version.hpp"
 
 bool h5_writeFileDescription(const std::string& fileName)
 {

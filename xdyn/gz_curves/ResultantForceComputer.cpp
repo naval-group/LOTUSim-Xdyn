@@ -5,12 +5,12 @@
  *      Author: cady
  */
 
-#include "ResultantForceComputer.hpp"
+#include "xdyn/gz_curves/ResultantForceComputer.hpp"
 
-#include "GZTypes.hpp"
 #include "xdyn/core/Sim.hpp"
 #include "xdyn/force_models/GravityForceModel.hpp"
 #include "xdyn/force_models/calculate_gz.hpp"
+#include "xdyn/gz_curves/GZTypes.hpp"
 
 GZ::ResultantForceComputer::ResultantForceComputer(
     const Sim& s,

@@ -1,8 +1,8 @@
 /* initds.f -- translated by f2c (version 20100827). */
 
-#include "slatec.h"
 #include "ssc/fortran.h"
 #include "ssc/integrate/quadrature.h"
+#include "ssc/integrate/unit_tests/inc/slatec.h"
 
 /* DECK INITDS */
 integer initds_(doublereal* os, integer* nos, real* eta)

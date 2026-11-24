@@ -7,8 +7,8 @@
 
 #pragma once
 
-#include <ssc/data_source.hpp>
-#include <ssc/interpolation.hpp>
+#include "ssc/data_source.hpp"
+#include "ssc/interpolation.hpp"
 
 class InterpolationModule : public ssc::data_source::DataSourceModule {
 public:

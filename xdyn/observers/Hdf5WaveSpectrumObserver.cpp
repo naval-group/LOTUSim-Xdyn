@@ -1,4 +1,4 @@
-#include "Hdf5WaveSpectrumObserver.hpp"
+#include "xdyn/observers/Hdf5WaveSpectrumObserver.hpp"
 
 #include <cmath>
 #include <iomanip>

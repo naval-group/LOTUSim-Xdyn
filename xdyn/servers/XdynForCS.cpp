@@ -1,13 +1,13 @@
-#include "XdynForCS.hpp"
+#include "xdyn/servers/XdynForCS.hpp"
 
 #include <functional>
-#include <ssc/solver/solve.hpp>
-#include <ssc/solver/steppers.hpp>
 
-#include "CoSimulationObserver.hpp"
-#include "JSONSerializer.hpp"
-#include "SimServerInputs.hpp"
+#include "ssc/solver/solve.hpp"
+#include "ssc/solver/steppers.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/servers/CoSimulationObserver.hpp"
+#include "xdyn/servers/JSONSerializer.hpp"
+#include "xdyn/servers/SimServerInputs.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"
 
 XdynForCS::XdynForCS(const std::string& yaml_model, const std::string& solver, const double dt)

@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "SurfaceForceModel.hpp"
+#include "xdyn/core/SurfaceForceModel.hpp"
 
 /** \brief This class implemented SurfaceForceModel's begin & end methods
  */

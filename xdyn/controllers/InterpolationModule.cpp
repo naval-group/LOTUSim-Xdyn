@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "InterpolationModule.hpp"
+#include "xdyn/controllers/InterpolationModule.hpp"
 
 InterpolationModule::InterpolationModule(
     ssc::data_source::DataSource* const data_source,

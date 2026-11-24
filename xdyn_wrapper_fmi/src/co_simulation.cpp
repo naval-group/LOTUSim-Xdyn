@@ -8,13 +8,13 @@
 #include <algorithm>
 #include <cmath>
 #include <map>
-#include <ssc/solver/solve.hpp>
-#include <ssc/solver/steppers.hpp>
 
-#include "instance.hpp"
+#include "ssc/solver/solve.hpp"
+#include "ssc/solver/steppers.hpp"
 #include "xdyn/input/YamlState.hpp"
 #include "xdyn/servers/CoSimulationObserver.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"
+#include "xdyn_wrapper_fmi/src/instance.hpp"
 
 using namespace xdyn_fmu;
 

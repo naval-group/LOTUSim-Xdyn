@@ -5,9 +5,9 @@
  *      Author: cady
  */
 
-#include "SurfaceForceModel.hpp"
+#include "xdyn/core/SurfaceForceModel.hpp"
 
-#include "BodyStates.hpp"
+#include "xdyn/core/BodyStates.hpp"
 
 SurfaceForceModel::SurfaceForceModel(
     const std::string& name_,

@@ -12,8 +12,8 @@
 #include <websocketpp/client.hpp>
 #include <websocketpp/config/asio_no_tls_client.hpp>
 
-#include "ConnectionMetadata.hpp"
 #include "ssc/websocket/WebSocketException.hpp"
+#include "ssc/websocket/inc/ConnectionMetadata.hpp"
 
 using namespace ssc::websocket;
 

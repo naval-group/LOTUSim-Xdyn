@@ -7,8 +7,8 @@
 
 #pragma once
 
-#include "boost_spirit_includes.hpp"
-#include "hdb_parser_internal_data_structures.hpp"
+#include "xdyn/hydro_db/boost_spirit_includes.hpp"
+#include "xdyn/hydro_db/hdb_parser_internal_data_structures.hpp"
 
 // We need to tell fusion about our structures
 // to make them a first-class fusion citizen.

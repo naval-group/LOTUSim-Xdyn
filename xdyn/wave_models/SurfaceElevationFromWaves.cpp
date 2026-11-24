@@ -5,9 +5,9 @@
  *      Author: cady
  */
 
-#include "SurfaceElevationFromWaves.hpp"
+#include "xdyn/wave_models/SurfaceElevationFromWaves.hpp"
 
-#include <ssc/exception_handling.hpp>
+#include "ssc/exception_handling.hpp"
 
 SurfaceElevationFromWaves::SurfaceElevationFromWaves(
     const std::vector<WaveModelPtr>& models_,

@@ -5,10 +5,10 @@
  *      Author: cady
  */
 
-#include "DiracSpectralDensityTest.hpp"
+#include "xdyn/wave_models/unit_tests/DiracSpectralDensityTest.hpp"
 
-#include "DiracSpectralDensity.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/wave_models/DiracSpectralDensity.hpp"
 
 constexpr int NB_TRIALS = 10;
 

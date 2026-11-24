@@ -2,9 +2,9 @@
 
 #include <map>
 
-#include "MeshNumeric.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 #include "xdyn/mesh/Mesh.hpp"
+#include "xdyn/mesh/MeshNumeric.hpp"
 
 struct Vector3dComparator {
     bool operator()(const EPoint& lhs, const EPoint& rhs) const

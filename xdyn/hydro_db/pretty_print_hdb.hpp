@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "hdb_parser_internal_data_structures.hpp"
+#include "xdyn/hydro_db/hdb_parser_internal_data_structures.hpp"
 
 std::ostream& operator<<(std::ostream& os, const hdb::Key<double>& k);
 std::ostream& operator<<(std::ostream& os, const hdb::Key<std::string>& k);

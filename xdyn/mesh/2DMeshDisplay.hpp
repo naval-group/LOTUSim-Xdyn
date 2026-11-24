@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "ClosingFacetComputer.hpp"
+#include "xdyn/mesh/ClosingFacetComputer.hpp"
 
 struct TestMesh {
     Eigen::Matrix3Xd all_nodes;

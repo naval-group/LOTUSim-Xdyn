@@ -5,7 +5,7 @@
  *      Author: fbickert
  */
 
-#include "MMGPropellerForceModel.hpp"
+#include "xdyn/force_models/MMGPropellerForceModel.hpp"
 
 #include "xdyn/yaml_parser/input_parsers.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"

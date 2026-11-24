@@ -1,4 +1,4 @@
-#include "YamlState.hpp"
+#include "xdyn/input/YamlState.hpp"
 
 YamlState::YamlState() : t(), phi(), theta(), psi() {}
 

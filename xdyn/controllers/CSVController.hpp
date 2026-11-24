@@ -10,8 +10,8 @@
 #include <map>
 #include <string>
 
-#include "CSVLineByLineReader.hpp"
-#include "Controller.hpp"
+#include "xdyn/controllers/CSVLineByLineReader.hpp"
+#include "xdyn/controllers/Controller.hpp"
 
 class CSVController : public Controller {
 public:

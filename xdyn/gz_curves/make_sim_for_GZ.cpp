@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "make_sim_for_GZ.hpp"
+#include "xdyn/gz_curves/make_sim_for_GZ.hpp"
 
 #include "xdyn/mesh/stl_reader.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"

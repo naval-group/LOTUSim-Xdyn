@@ -1,9 +1,8 @@
-#include "py_ssc.hpp"
+#include "xdyn_wrapper_python/src/py_ssc.hpp"
 
 #include <memory>
 #include <sstream>
 
-#include "py_pybind_additions.hpp"
 #include "ssc/data_source/DataSource.hpp"
 #include "ssc/integrate/Burcher.hpp"
 #include "ssc/integrate/ClenshawCurtis.hpp"
@@ -32,6 +31,7 @@
 #include "ssc/solver/ContinuousSystem.hpp"
 #include "ssc/solver/Scheduler.hpp"
 #include "ssc/solver/steppers.hpp"
+#include "xdyn_wrapper_python/src/py_pybind_additions.hpp"
 
 namespace py = pybind11;
 namespace rdg = ssc::random_data_generator;

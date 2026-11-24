@@ -4,11 +4,10 @@
 
        run_steps <unzipped fmu directory> <library>
 */
+#include <fmi2Functions.h>
 #include <stdarg.h>
 #include <stdio.h>
 #include <string.h>
-
-#include "fmi2Functions.h"
 
 #ifdef _WIN32
     #include <windows.h>

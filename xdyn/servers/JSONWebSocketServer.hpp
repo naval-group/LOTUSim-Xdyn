@@ -11,10 +11,10 @@
 #include <csignal>
 #include <cstdio>
 #include <memory>
-#include <ssc/macros.hpp>
-#include <ssc/websocket.hpp>
 
-#include "ErrorReporter.hpp"
+#include "ssc/macros.hpp"
+#include "ssc/websocket.hpp"
+#include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/servers/JSONSerializer.hpp"
 
 static volatile sig_atomic_t stop;

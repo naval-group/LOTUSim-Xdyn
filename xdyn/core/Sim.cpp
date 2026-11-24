@@ -5,12 +5,11 @@
  *      Author: cady
  */
 
-#include "Sim.hpp"
+#include "xdyn/core/Sim.hpp"
 
-#include <ssc/kinematics.hpp>
-
-#include "Observer.hpp"
-#include "update_kinematics.hpp"
+#include "ssc/kinematics.hpp"
+#include "xdyn/core/Observer.hpp"
+#include "xdyn/core/update_kinematics.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 
 #define SQUARE(x) ((x) * (x))

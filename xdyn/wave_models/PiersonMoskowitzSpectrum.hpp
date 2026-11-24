@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include "JonswapSpectrum.hpp"
+#include "xdyn/wave_models/JonswapSpectrum.hpp"
 
 /** \author cady
  *  \date Jul 30, 2014, 12:46:03 PM

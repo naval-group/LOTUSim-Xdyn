@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "WageningenControlledForceModel.hpp"
+#include "xdyn/force_models/WageningenControlledForceModel.hpp"
 
 #include <iostream>
 

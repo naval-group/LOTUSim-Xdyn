@@ -5,9 +5,9 @@
  *      Author: cady
  */
 
-#include "gz_newton_raphsonTest.hpp"
+#include "xdyn/gz_curves/unit_tests/gz_newton_raphsonTest.hpp"
 
-#include "gz_newton_raphson.hpp"
+#include "xdyn/gz_curves/gz_newton_raphson.hpp"
 
 #define SQ(X) ((X) * (X))
 #define CB(X) ((X) * (X) * (X))
@@ -36,7 +36,7 @@ Eigen::Matrix2d K(const Eigen::Vector3d& X)
     ret(1, 1) = 3 * SQ(X(2));
     return ret;
 }
-#include <ssc/macros.hpp>
+#include "ssc/macros.hpp"
 TEST_F(gz_newton_raphsonTest, example)
 {
     //! [gz_newton_raphsonTest example]

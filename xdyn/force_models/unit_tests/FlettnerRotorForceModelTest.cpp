@@ -1,9 +1,9 @@
-#include "FlettnerRotorForceModelTest.hpp"
+#include "xdyn/force_models/unit_tests/FlettnerRotorForceModelTest.hpp"
 
 #include <cmath>
 #include <memory>
 
-#include "FlettnerRotorForceModel.hpp"
+#include "xdyn/force_models/FlettnerRotorForceModel.hpp"
 #include "xdyn/wind_models/UniformWindVelocityProfile.hpp"
 
 namespace {

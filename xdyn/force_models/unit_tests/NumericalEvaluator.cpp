@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "NumericalEvaluator.hpp"
+#include "xdyn/force_models/unit_tests/NumericalEvaluator.hpp"
 
 template <>
 double NumericalEvaluator::operator()(const double& d) const

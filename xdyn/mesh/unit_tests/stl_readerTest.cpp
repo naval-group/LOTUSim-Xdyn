@@ -1,4 +1,4 @@
-#include "stl_readerTest.hpp"
+#include "xdyn/mesh/unit_tests/stl_readerTest.hpp"
 
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/MeshException.hpp"

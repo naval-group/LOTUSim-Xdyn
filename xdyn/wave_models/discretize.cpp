@@ -4,17 +4,17 @@
  *  Created on: Aug 1, 2014
  *      Author: cady
  */
-#include "discretize.hpp"
+#include "xdyn/wave_models/discretize.hpp"
 
 #include <boost/random/mersenne_twister.hpp>
 #include <boost/random/uniform_real_distribution.hpp>
 #include <cmath>
 
-#include "Stretching.hpp"
-#include "WaveDirectionalSpreading.hpp"
-#include "WaveSpectralDensity.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/wave_models/Stretching.hpp"
+#include "xdyn/wave_models/WaveDirectionalSpreading.hpp"
+#include "xdyn/wave_models/WaveSpectralDensity.hpp"
 #define PI M_PI
 #include <algorithm>
 #include <cmath>  // For isnan

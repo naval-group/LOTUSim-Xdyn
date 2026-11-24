@@ -1,11 +1,11 @@
-#include "parse_XdynForCSCommandLineArguments.hpp"
+#include "xdyn/cli/parse_XdynForCSCommandLineArguments.hpp"
 
 #include <algorithm>
+#include <boost_program_options_descriptions/OptionPrinter.hpp>
 #include <cstdlib>  // EXIT_FAILURE, EXIT_SUCCESS
 #include <iostream>
 
-#include "boost_program_options_descriptions/OptionPrinter.hpp"
-#include "display_command_line_arguments.hpp"
+#include "xdyn/cli/display_command_line_arguments.hpp"
 
 bool invalid(const XdynForCSCommandLineArguments& input)
 {

@@ -5,13 +5,13 @@
  *      Author: cady
  */
 
-#include "BodyStates.hpp"
+#include "xdyn/core/BodyStates.hpp"
 
-#include "EnvironmentAndFrames.hpp"
-#include "StateLayout.hpp"
-#include "StatesFilter.hpp"
+#include "xdyn/core/EnvironmentAndFrames.hpp"
+#include "xdyn/core/StateLayout.hpp"
+#include "xdyn/core/StatesFilter.hpp"
+#include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/input/YamlBody.hpp"
-#include "yaml2eigen.hpp"
 
 BodyStates::BodyStates(const double Tmax)
     : AbstractStates<History>(Tmax)

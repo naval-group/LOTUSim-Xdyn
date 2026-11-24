@@ -5,11 +5,11 @@
  *      Author: cady
  */
 
-#include "Stretching.hpp"
+#include "xdyn/wave_models/Stretching.hpp"
 
 #include <cmath>  // For isnan
-#include <ssc/macros.hpp>
 
+#include "ssc/macros.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/input/YamlWaveModelInput.hpp"
 

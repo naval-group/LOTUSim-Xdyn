@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "coriolis_and_centripetalTest.hpp"
+#include "ssc/kinematics/unit_tests/inc/coriolis_and_centripetalTest.hpp"
 
 #include "ssc/kinematics/coriolis_and_centripetal.hpp"
 

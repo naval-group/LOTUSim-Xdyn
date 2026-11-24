@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "LinearFroudeKrylovForceModel.hpp"
+#include "xdyn/force_models/LinearFroudeKrylovForceModel.hpp"
 
 LinearFroudeKrylovForceModel::LinearFroudeKrylovForceModel(
     const LinearFroudeKrylovForceModel::Input& data,

@@ -5,7 +5,7 @@
  * \author cec
  */
 
-#include "Simpson.hpp"
+#include "ssc/integrate/Simpson.hpp"
 
 #include <cmath>
 

@@ -1,4 +1,4 @@
-#include "MeshBuilderTest.hpp"
+#include "xdyn/mesh/unit_tests/MeshBuilderTest.hpp"
 
 #include <algorithm>
 #include <cmath>

@@ -1,4 +1,4 @@
-#include "ErrorReporter.hpp"
+#include "xdyn/cli/ErrorReporter.hpp"
 
 #include <yaml-cpp/exceptions.h>
 
@@ -6,13 +6,13 @@
 #include <boost/program_options.hpp>
 #include <functional>
 #include <iomanip>
-#include <ssc/exception_handling.hpp>
-#include <ssc/json/JSONException.hpp>
-#include <ssc/solver.hpp>
-#include <ssc/text_file_reader.hpp>
-#include <ssc/websocket.hpp>
 #include <sstream>
 
+#include "ssc/exception_handling.hpp"
+#include "ssc/json/JSONException.hpp"
+#include "ssc/solver.hpp"
+#include "ssc/text_file_reader.hpp"
+#include "ssc/websocket.hpp"
 #include "xdyn/controllers/listeners.hpp"
 #include "xdyn/exceptions/ConnexionError.hpp"
 #include "xdyn/exceptions/GRPCError.hpp"

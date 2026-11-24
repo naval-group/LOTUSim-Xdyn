@@ -5,12 +5,12 @@
  * \author cec
  */
 
-#include "FilonTest.hpp"
+#include "ssc/integrate/unit_tests/inc/FilonTest.hpp"
 
 #include <cmath>
 
-#include "slatec.h"
 #include "ssc/integrate/Filon.hpp"
+#include "ssc/integrate/unit_tests/inc/slatec.h"
 #define PI M_PI
 constexpr double EPS = 1E-6;
 

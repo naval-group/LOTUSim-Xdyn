@@ -1,9 +1,8 @@
-#include "py_xdyn_force.hpp"
+#include "xdyn_wrapper_python/src/py_xdyn_force.hpp"
 
 #include <memory>
 #include <string>
 
-#include "py_pybind_additions.hpp"
 #include "ssc/data_source/DataSource.hpp"
 #include "ssc/kinematics/Point.hpp"
 #include "ssc/kinematics/Wrench.hpp"
@@ -38,6 +37,7 @@
 #include "xdyn/force_models/WageningenControlledForceModel.hpp"
 #include "xdyn/hydro_db/HDBParser.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
+#include "xdyn_wrapper_python/src/py_pybind_additions.hpp"
 
 namespace py = pybind11;
 

@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "parse_outputTest.hpp"
+#include "xdyn/yaml_parser/unit_tests/parse_outputTest.hpp"
 
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/yaml_parser/parse_output.hpp"

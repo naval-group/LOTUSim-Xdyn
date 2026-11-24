@@ -1,8 +1,8 @@
-#include "stl_io_hdf5.hpp"
+#include "xdyn/mesh/stl_io_hdf5.hpp"
 
+#include <eigen3-hdf5.hpp>
 #include <utility>
 
-#include "eigen3-hdf5.hpp"
 #include "xdyn/hdf5/h5_tools.hpp"
 
 size_t getNumberOfPoints(const VectorOfVectorOfPoints& vvP);

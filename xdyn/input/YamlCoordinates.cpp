@@ -5,7 +5,7 @@
  *      Author: cady
  */
 
-#include "YamlCoordinates.hpp"
+#include "xdyn/input/YamlCoordinates.hpp"
 
 YamlCoordinates::YamlCoordinates() : x(0), y(0), z(0) {}
 

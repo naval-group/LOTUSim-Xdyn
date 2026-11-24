@@ -1,6 +1,6 @@
-#include "Hdf5WaveObserverTest.hpp"
+#include "xdyn/observers/unit_tests/Hdf5WaveObserverTest.hpp"
 
-#include "Hdf5WaveObserver.hpp"
+#include "xdyn/observers/Hdf5WaveObserver.hpp"
 
 SimHdf5WaveObserverTest::SimHdf5WaveObserverTest()
     : a(ssc::random_data_generator::DataGenerator(546545))

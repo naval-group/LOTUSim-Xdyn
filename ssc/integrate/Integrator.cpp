@@ -5,9 +5,9 @@
  * \author cec
  */
 
-#include "Integrator.hpp"
+#include "ssc/integrate/Integrator.hpp"
 
-#include "IntegratorException.hpp"
+#include "ssc/integrate/IntegratorException.hpp"
 
 ssc::integrate::Integrator::Integrator() : function_defined(false) {}
 

@@ -1,8 +1,8 @@
-#include "ListOfObserversTest.hpp"
+#include "xdyn/observers/unit_tests/ListOfObserversTest.hpp"
 
-#include "ListOfObservers.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/observers/ListOfObservers.hpp"
 #include "xdyn/yaml_parser/parse_output.hpp"
 
 TEST_F(ListOfObserversTest, should_be_able_to_create_a_list_of_observers)

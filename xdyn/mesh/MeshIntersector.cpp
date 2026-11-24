@@ -1,15 +1,15 @@
-#include "MeshIntersector.hpp"
+#include "xdyn/mesh/MeshIntersector.hpp"
 
 #include <algorithm>  //std::all_of
 #include <memory>
 #include <numeric>  //std::accumulate
-#include <ssc/macros/SerializeMapsSetsAndVectors.hpp>
 
-#include "2DMeshDisplay.hpp"
-#include "ClosingFacetComputer.hpp"
-#include "MeshBuilder.hpp"
-#include "mesh_manipulations.hpp"
+#include "ssc/macros/SerializeMapsSetsAndVectors.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
+#include "xdyn/mesh/2DMeshDisplay.hpp"
+#include "xdyn/mesh/ClosingFacetComputer.hpp"
+#include "xdyn/mesh/MeshBuilder.hpp"
+#include "xdyn/mesh/mesh_manipulations.hpp"
 
 Facet flip(Facet facet);
 Facet flip(Facet facet)
