@@ -713,10 +713,14 @@ double PrecalParser::get_forward_speed() const
                     InvalidInputException,
                     "Unable to find value 'unitShipSpeed' in the same section as 'shipSpeed' in PRECAL_R's input file.");
             }
-            // decode_unit does not understand "kn" (which kind of defeats the purpose of using it)
-            const double factor = it2->second == "kn" ? ssc::decode_unit::decodeUnit("kt")
-                                                      : ssc::decode_unit::decodeUnit(it2->second);
-            return it->second.front() * factor;
+            try {
+                return it->second.front() * ssc::decode_unit::decodeUnit(it2->second);
+            } catch (const ssc::decode_unit::UnitException& e) {
+                THROW(
+                    __PRETTY_FUNCTION__,
+                    InvalidInputException,
+                    "Unable to read 'unitShipSpeed' in PRECAL_R's input file: " << e.get_message());
+            }
         }
     }
     THROW(

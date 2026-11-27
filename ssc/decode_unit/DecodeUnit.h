@@ -11,7 +11,7 @@
 //      1000.0
 //
 // In order to convert the value into USI, it must be multiplied with obtained scale factor.
-// If conversion fails, then 0 is answered. This should be tested.
+// If conversion fails, it throws UnitException.
 //
 // Two syntaxes are possible :
 //    - implicit operations : for example : kg m3 s-2

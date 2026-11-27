@@ -18,8 +18,8 @@ const umbrellas = [_][]const u8{
 };
 
 const tested = [_][]const u8{
-    "csv_file_reader", "data_source",           "integrate", "interpolation",    "kinematics",
-    "numeric",         "random_data_generator", "solver",    "text_file_reader", "websocket",
+    "csv_file_reader", "data_source",           "decode_unit", "integrate",        "interpolation", "kinematics",
+    "numeric",         "random_data_generator", "solver",      "text_file_reader", "websocket",
 };
 
 const Flags = struct { cpp: []const []const u8, ws: []const []const u8 };

@@ -6,8 +6,9 @@
 #include "ssc/decode_unit/DecodeUnit.h"
 
 #include <cmath>
-#include <iostream>
 #include <utility>
+
+#include "ssc/decode_unit/UnitException.hpp"
 
 // NOTE : if i use #include <cmath>, then functions are either
 // in std namespace or global namespace, according to the machine and compiler...
@@ -16,45 +17,22 @@ using namespace ssc::decode_unit;
 
 double ssc::decode_unit::decodeUnit(const std::string& unit)
 {
-    double val;
     try {
-        ssc::decode_unit::UnitDecoder decoder(unit);
-        val = decoder.decode();
-#ifndef NDEBUG
-        std::cout << "Successful decoding : " << unit << " -> " << val << std::endl;
-#endif
-    } catch (const std::string& message) {
-        std::cout << message << std::endl;
-        val = 0.0;
+        return UnitDecoder(unit).decode();
+    } catch (const std::string& reason) {
+        THROW(__PRETTY_FUNCTION__, UnitException, reason);
     }
-    return val;
 }
 
 double ssc::decode_unit::decodeUnit(
     const std::string& unit,
     std::map<std::string, double>& known_units)
 {
-    double val;
     try {
-        ssc::decode_unit::UnitDecoder decoder(unit, known_units);
-        val = decoder.decode();
-#ifndef NDEBUG
-        std::cout << "Successful decoding : " << unit << " -> " << val << std::endl;
-#endif
-    } catch (const std::string& message) {
-        val = 0.0;
-#ifndef NDEBUG
-        std::cout << "Known units:" << std::endl;
-        for (std::map<std::string, double>::iterator it = known_units.begin();
-             it != known_units.end();
-             it++)
-            std::cout << it->first << " -> " << it->second << std::endl;
-        std::cout << "Failed decoding :" << unit << " with message : " << message << std::endl;
-#else
-        (void)message;
-#endif
+        return UnitDecoder(unit, known_units).decode();
+    } catch (const std::string& reason) {
+        THROW(__PRETTY_FUNCTION__, UnitException, reason);
     }
-    return val;
 }
 
 ssc::decode_unit::UnitDecoder::e_token_type ssc::decode_unit::UnitDecoder::Token::type()
@@ -605,7 +583,7 @@ double ssc::decode_unit::UnitDecoder::decode_function()
         if (isWordToken(func, "sqrt")) {
             result = sqrt(result);
         } else {
-            throw std::string("unknow function : ") + func->string_value();
+            throw std::string("unknown function: ") + func->string_value();
         }
         delete func;
     }
@@ -618,7 +596,7 @@ double ssc::decode_unit::UnitDecoder::decode_word(Token* token)
     double result = 1.0;
     std::map<std::string, double>::iterator pointer = m_known_units.find(token->string_value());
     if (pointer == m_known_units.end()) {
-        throw std::string("unknow unit : ") + token->string_value();
+        throw std::string("unknown unit: ") + token->string_value();
     } else {
         result = pointer->second;
     }
@@ -629,9 +607,8 @@ double ssc::decode_unit::UnitDecoder::decode_word(Token* token)
 std::vector<ssc::decode_unit::UnitDecoder::e_char_type>
 ssc::decode_unit::UnitDecoder::get_char_table()
 {
-    static std::vector<UnitDecoder::e_char_type> table;
-    if (table.empty()) {
-        table = std::vector<UnitDecoder::e_char_type>(256, k_unknown);
+    static const std::vector<UnitDecoder::e_char_type> table = [] {
+        std::vector<UnitDecoder::e_char_type> table(256, k_unknown);
         int c;
         for (c = '0'; c <= '9'; c++)
             table[(size_t)c] = k_digit;
@@ -651,14 +628,15 @@ ssc::decode_unit::UnitDecoder::get_char_table()
         table['\t'] = k_separator;
         table['\r'] = k_separator;
         table['\n'] = k_separator;
-    }
+        return table;
+    }();
     return table;
 }
 
 std::map<std::string, double> ssc::decode_unit::UnitDecoder::get_base_units_for_bootstrapping()
 {
-    static std::map<std::string, double> units;
-    if (units.empty()) {
+    static const std::map<std::string, double> units = [] {
+        std::map<std::string, double> units;
         extend_with_short_metric_prefix(units, "m", 1.0);
         extend_with_long_metric_prefix(units, "meter", 1.0);
         extend_with_long_metric_prefix(units, "meters", 1.0);
@@ -855,16 +833,16 @@ std::map<std::string, double> ssc::decode_unit::UnitDecoder::get_base_units_for_
         units["peck"] = units["bushel"] / 4;
         units["gal_dry"] = units["peck"] / 2;
         units["gallon_dry"] = units["peck"] / 2;
-    }
+        return units;
+    }();
     return units;
 }
 
 // initialize known units
 std::map<std::string, double> ssc::decode_unit::UnitDecoder::get_known_units()
 {
-    static std::map<std::string, double> units;
-    if (units.empty()) {
-        units = get_base_units_for_bootstrapping();
+    static const std::map<std::string, double> units = [] {
+        std::map<std::string, double> units = get_base_units_for_bootstrapping();
         extend_with_short_metric_prefix(units, "Hz", decodeUnit("1.0/s", units));
         extend_with_long_metric_prefix(units, "Hertz", decodeUnit("1.0/s", units));
         extend_with_short_metric_prefix(units, "N", decodeUnit("kg*m/s^2", units));
@@ -927,6 +905,7 @@ std::map<std::string, double> ssc::decode_unit::UnitDecoder::get_known_units()
         units["milles_nautiques"] = decodeUnit("1852*m", units);
 
         units["kt"] = decodeUnit("n_m / hr", units);
+        units["kn"] = decodeUnit("n_m / hr", units);
         units["knot"] = decodeUnit("n_m / hr", units);
         units["knots"] = decodeUnit("n_m / hr", units);
         units["noeud"] = decodeUnit("n_m / hr", units);
@@ -976,7 +955,8 @@ std::map<std::string, double> ssc::decode_unit::UnitDecoder::get_known_units()
 
         units["tep"] = decodeUnit("42*GJ", units);
         units["tonne_equivalent_petrole"] = decodeUnit("42*GJ", units);
-    }
+        return units;
+    }();
     return units;
 }
 
