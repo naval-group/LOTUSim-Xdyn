@@ -40,7 +40,7 @@ Run one test with `mise run test -- --gtest_filter='Gravity*'`, or skip the long
 | `integration_tests/` | CLI, gRPC, JSON and deploy scenarios |
 | `tools/deps/` | closure build scripts and `assets.sha256` |
 
-`build.zig` globs its sources, so a new `.cpp` under `xdyn/<module>/` or `xdyn/<module>/unit_tests/` needs no registration. Each component has its own `build.zig` next to its sources. `zig build gen` writes the gRPC stubs, SSC's umbrella headers and the git SHA into the zig cache, so never commit generated files.
+`build.zig` globs its sources, so a new `.cpp` under `xdyn/<module>/` or `xdyn/<module>/unit_tests/` needs no registration. Each component has its own `build.zig` next to its sources. `zig build gen` writes the gRPC stubs and SSC's umbrella headers into the zig cache, so never commit generated files.
 
 ## Traps
 
