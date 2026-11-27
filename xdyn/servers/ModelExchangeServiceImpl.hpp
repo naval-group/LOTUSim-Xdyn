@@ -11,10 +11,10 @@
 
 #include "model_exchange.grpc.pb.h"
 #include "model_exchange.pb.h"
-#include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/input/YamlSimServerInputs.hpp"
 #include "xdyn/servers/XdynForME.hpp"
 #include "xdyn/servers/gRPCChecks.hpp"
+#include "xdyn/simulator_api/ErrorReporter.hpp"
 
 YamlSimServerInputs from_grpc(
     grpc::ServerContext* context,
@@ -60,7 +60,7 @@ private:
                 output = simserver.handle(inputs);
                 run_status = to_grpc(context, output, response);
             };
-        error_outputter.run_and_report_errors_without_yaml_dump(f);
+        error_outputter.run_and_report_errors(f);
         return to_gRPC_status(error_outputter);
     }
     XdynForME simserver;

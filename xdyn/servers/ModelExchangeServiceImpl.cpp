@@ -6,10 +6,10 @@
  */
 #include "xdyn/servers/ModelExchangeServiceImpl.hpp"
 
-#include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/input/YamlSimServerInputs.hpp"
 #include "xdyn/servers/SimServerInputs.hpp"
+#include "xdyn/simulator_api/ErrorReporter.hpp"
 
 ModelExchangeServiceImpl::ModelExchangeServiceImpl(
     const XdynForME& xdyn_,

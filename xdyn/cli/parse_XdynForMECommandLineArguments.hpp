@@ -9,12 +9,12 @@
 
 #include <string>
 
-struct XdynForMECommandLineArguments;
-
 #include <boost/program_options.hpp>
+
+#include "xdyn/servers/ServerOptions.hpp"
 namespace po = boost::program_options;
 
-bool invalid(const XdynForMECommandLineArguments& input);
-po::options_description get_options_description(XdynForMECommandLineArguments& input_data);
-int get_input_data(int argc, char** argv, XdynForMECommandLineArguments& input_data);
-int fill_input_or_display_help(char* argv, XdynForMECommandLineArguments& input_data);
+po::options_description get_options_description(ModelExchangeServerOptions& input_data);
+// false when it printed the help instead of filling input_data
+bool get_input_data(int argc, char** argv, ModelExchangeServerOptions& input_data);
+int fill_input_or_display_help(char* argv, ModelExchangeServerOptions& input_data);

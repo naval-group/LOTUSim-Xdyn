@@ -15,8 +15,8 @@
 #include "ssc/macros.hpp"
 #include "ssc/websocket.hpp"
 
-#include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/servers/JSONSerializer.hpp"
+#include "xdyn/simulator_api/ErrorReporter.hpp"
 
 static volatile sig_atomic_t stop;
 
@@ -84,7 +84,7 @@ private:
                 }
                 msg.send_text(output_json);
             };
-            error_outputter.run_and_report_errors_without_yaml_dump(f);
+            error_outputter.run_and_report_errors(f);
             if (error_outputter.contains_errors()) {
                 msg.send_text(replace_newlines_by_spaces(
                     std::string("{\"error\": \"") + error_outputter.get_message() + "\"}"));

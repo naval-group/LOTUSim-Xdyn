@@ -10,13 +10,13 @@
 #include <fstream>
 #include <string>
 
-struct XdynCommandLineArguments;
+struct RunOptions;
 
 #include <boost/program_options.hpp>
 namespace po = boost::program_options;
 
-bool invalid(const XdynCommandLineArguments& input);
 po::options_description attach_command_line_arguments_to_options_description(
-    XdynCommandLineArguments& input_data);
-int parse_command_line_for_xdyn(int argc, char** argv, XdynCommandLineArguments& input_data);
-int fill_input_or_display_help(char* argv, XdynCommandLineArguments& input_data);
+    RunOptions& input_data);
+// false when it printed the help instead of filling input_data
+bool parse_command_line_for_xdyn(int argc, char** argv, RunOptions& input_data);
+int fill_input_or_display_help(char* argv, RunOptions& input_data);

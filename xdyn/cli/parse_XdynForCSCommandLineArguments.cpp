@@ -1,6 +1,5 @@
 #include "xdyn/cli/parse_XdynForCSCommandLineArguments.hpp"
 
-#include <algorithm>
 #include <cstdlib>
 #include <iostream>
 
@@ -8,48 +7,7 @@
 
 #include "xdyn/cli/display_command_line_arguments.hpp"
 
-bool invalid(const XdynForCSCommandLineArguments& input)
-{
-    if (input.empty())
-        return true;
-    if (input.yaml_filenames.empty()) {
-        std::cerr << "Error: no input YAML files defined: need at least one." << std::endl;
-        return true;
-    }
-    if (input.solver.empty()) {
-        std::cerr << "Error: no solver defined." << std::endl;
-        return true;
-    }
-    const std::vector<std::string> list_valid_solvers{"euler", "rk4", "rkck"};
-    if (std::find(list_valid_solvers.begin(), list_valid_solvers.end(), input.solver) ==
-        list_valid_solvers.end()) {
-        std::cerr << "Error: solver '" << input.solver << "' is unknown." << std::endl
-                  << "Valid solvers are euler, rk4, rkck " << std::endl
-                  << std::endl;
-        return true;
-    }
-    if (input.initial_timestep <= 0) {
-        std::cerr << "Error: initial time step is negative or zero." << std::endl;
-        return true;
-    }
-    if (input.port == 0) {
-        std::cerr
-            << "Error: no port number was defined (or port 0 was defined, which is equally invalid)."
-            << std::endl
-            << "You can define one using the -p flag. Check the available port range using the -h flag."
-            << std::endl;
-        return true;
-    }
-    // input.port is always less than 65536 because it is a short unsigned int.
-    if (input.port < 1024) {
-        std::cerr << "Error: you cannot start this websocket server on port " << input.port
-                  << ": only range 1024-65535 is available." << std::endl;
-        return true;
-    }
-    return false;
-}
-
-po::options_description get_options_description(XdynForCSCommandLineArguments& input_data)
+po::options_description get_options_description(CoSimulationServerOptions& input_data)
 {
     po::options_description desc("Options");
     desc.add_options()("help,h", "Show this help message")(
@@ -80,13 +38,12 @@ po::options_description get_options_description(XdynForCSCommandLineArguments& i
     return desc;
 }
 
-int get_input_data(int argc, char** argv, XdynForCSCommandLineArguments& input_data)
+bool get_input_data(int argc, char** argv, CoSimulationServerOptions& input_data)
 {
     const po::options_description desc = get_options_description(input_data);
     const BooleanArguments has = parse_input(argc, argv, desc);
     input_data.catch_exceptions = not(has.debug);
     input_data.verbose = has.verbose;
-    input_data.show_help = has.help;
     input_data.show_websocket_debug_information = has.show_websocket_debug_information;
     input_data.grpc = has.grpc;
     if (has.help) {
@@ -95,14 +52,12 @@ int get_input_data(int argc, char** argv, XdynForCSCommandLineArguments& input_d
             desc,
             argv[0],
             "This is a ship simulator (co-simulation server version)");
-        return EXIT_SUCCESS;
-    } else if (invalid(input_data)) {
-        return EXIT_FAILURE;
+        return false;
     }
-    return EXIT_SUCCESS;
+    return true;
 }
 
-int display_help(char* argv, XdynForCSCommandLineArguments& input_data)
+int display_help(char* argv, CoSimulationServerOptions& input_data)
 {
     const po::options_description desc = get_options_description(input_data);
     print_usage(std::cout, desc, argv, "This is a ship simulator");

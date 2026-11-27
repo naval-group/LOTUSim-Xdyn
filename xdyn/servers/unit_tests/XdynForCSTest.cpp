@@ -169,34 +169,10 @@ TEST_F(XdynForCSTest, can_compute_same_step_several_times)
 
     //! [SimStepperTest expected output]
 }
-TEST_F(XdynForCSTest, wrong_solver_must_raise_exception)
+TEST_F(XdynForCSTest, an_unknown_solver_is_refused_at_construction)
 {
-    //! [SimStepperTest wrong_solver_must_raise_exception]
-    const std::string solver = "wrong solver";
-    const double dt = 1.0;
-    const double t_start = 0;
-    const double Dt = 10;
-
-    std::string input_yaml(test_data::read("tutorials/tutorial_01_falling_ball.yml"));
-    // SimStepper's creator controls the stability of the numerical integration
-    XdynForCS simstepper(input_yaml, solver, dt);
-    const double x0 = 4;
-    const double y0 = 8;
-    const double z0 = 12;
-    const double u0 = 1;
-    const double v0 = 0;
-    const double w0 = 0;
-
-    YamlSimServerInputs y;
-    y.Dt = Dt;
-    y.states =
-        std::vector<YamlState>(1, YamlState(t_start, x0, y0, z0, u0, v0, w0, 0, 0, 0, 1, 0, 0, 0));
-
-    //! [SimStepperTest wrong_solver_must_raise_exception]
-
-    //! [SimStepperTest wrong_solver_must_raise_exception output]
-    ASSERT_THROW(simstepper.handle(SimServerInputs(y, Dt)), InvalidInputException);
-    //! [SimStepperTest expected output]
+    const std::string input_yaml = test_data::read("tutorials/tutorial_01_falling_ball.yml");
+    ASSERT_THROW(XdynForCS(input_yaml, "wrong solver", 1.0), InvalidInputException);
 }
 
 TEST_F(XdynForCSTest, sim_update)

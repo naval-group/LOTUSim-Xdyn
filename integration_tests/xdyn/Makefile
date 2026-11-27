@@ -1,5 +1,5 @@
 .PHONY: all clean demos \
-	invalid_yaml_returns_non_zero_error_code \
+	invalid_yaml_returns_non_zero_error_code time_range_is_an_input_error \
 	tutorial_06 tutorial_12 \
 	extra_hdf5_output_when_required \
 	no_extra_hdf5_output_when_not_required \
@@ -7,6 +7,7 @@
 	test_output_size
 
 all: invalid_yaml_returns_non_zero_error_code \
+	 time_range_is_an_input_error\
 	 tutorial_06\
 	 tutorial_12\
 	 extra_hdf5_output_when_required\
@@ -74,6 +75,12 @@ invalid_yaml_returns_non_zero_error_code: demos
 	@cd $(WORK) && { $(XDYN_FOR_CS) --dt 1 -p 9002 tutorial_01_falling_ball.yml && ${WRONG_ERROR_CODE} || ${EXPECTED_ERROR_CODE}; }
 	@cd $(WORK) && { $(XDYN_FOR_ME) -p 9002 tutorial_01_falling_ball.yml && ${WRONG_ERROR_CODE} || ${EXPECTED_ERROR_CODE}; }
 	@cd $(WORK) && { $(GZ) --dphi=1 --phi_max=1 -s cube.stl tutorial_01_falling_ball.yml && ${WRONG_ERROR_CODE} || ${EXPECTED_ERROR_CODE}; }
+
+time_range_is_an_input_error: demos
+	@echo "Checking that a missing --tend and an end before the start are input errors..."
+	@cd $(WORK) && { $(XDYN) tutorial_01_falling_ball.yml --dt 0.1 2> no_tend.err && ${WRONG_ERROR_CODE} || grep -q 'invalid.*--tend' no_tend.err; }
+	@cd $(WORK) && { $(XDYN) tutorial_01_falling_ball.yml --dt 0.1 --tstart 1 --tend 0 2> inverted.err && ${WRONG_ERROR_CODE} || grep -q 'invalid.*--tend' inverted.err; }
+	@echo "Test passed!"
 
 include Makefile.check_exports
 include Makefile.binary_stl
