@@ -170,6 +170,23 @@ TEST_F(BlockedDOFTest, piecewise_constant_should_work)
     ASSERT_DOUBLE_EQ(3, x[state::index(0, state::P)]);
 }
 
+TEST_F(BlockedDOFTest, a_state_is_free_outside_its_table)
+{
+    const std::string yaml = "blocked dof:\n"
+                             "   from YAML:\n"
+                             "     - state: p\n"
+                             "       t: [1,4.2,5]\n"
+                             "       value: [1,2,3]\n"
+                             "       interpolation: linear\n";
+    StateType x(13);
+    x[state::index(0, state::P)] = 7;
+    const BlockedDOF blocker(parse(yaml));
+    blocker.force_states(x, 0.5);
+    ASSERT_DOUBLE_EQ(7, x[state::index(0, state::P)]);
+    blocker.force_states(x, 6);
+    ASSERT_DOUBLE_EQ(7, x[state::index(0, state::P)]);
+}
+
 TEST_F(BlockedDOFTest, linear_should_work)
 {
     const std::string yaml = "blocked dof:\n"
