@@ -11,6 +11,7 @@
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/parse_address.hpp"
+#include "xdyn/yaml_parser/rethrow_with_yaml_context.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"
 
 void operator>>(const YAML::Node& node, YamlOutput& f);
@@ -35,9 +36,13 @@ void operator>>(const YAML::Node& node, YamlOutput& f)
 std::vector<YamlOutput> parse_output(const std::string& yaml)
 {
     std::vector<YamlOutput> ret;
-    YAML::Node node = YAML::Load(yaml);
-    if (node["output"]) {
-        node["output"] >> ret;
+    try {
+        YAML::Node node = YAML::Load(yaml);
+        if (node["output"]) {
+            node["output"] >> ret;
+        }
+    } catch (const YAML::Exception&) {
+        rethrow_with_yaml_excerpt(yaml);
     }
     return ret;
 }

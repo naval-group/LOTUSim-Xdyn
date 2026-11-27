@@ -59,7 +59,7 @@ only_in() {
     fi
 }
 # The model folders sit below grpc/, so the gRPC models are registered above it.
-only_in 'grpc/' '#include "xdyn/grpc/' '' 'grpc simulator_api executables'
+only_in 'grpc/' '#include "xdyn/grpc/' '' 'grpc servers simulator_api executables'
 only_in 'gRPC or protobuf headers' '#include [<"]((grpc|grpcpp|google/protobuf)/|[a-z_]+\.(grpc\.)?pb\.h)' '' 'grpc servers executables'
 only_in 'yaml-cpp in a header' '#include [<"]yaml-cpp/' '\.h(pp)?$' 'yaml_parser'
 if library_code -nE '#include [<"]yaml-cpp/' xdyn/core; then

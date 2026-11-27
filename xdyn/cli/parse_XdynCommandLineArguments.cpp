@@ -7,44 +7,15 @@
 
 #include "xdyn/cli/parse_XdynCommandLineArguments.hpp"
 
-#include <algorithm>
 #include <cstdlib>
 #include <iostream>
 
 #include <boost_program_options_descriptions/OptionPrinter.hpp>
 
-#include "xdyn/cli/XdynCommandLineArguments.hpp"
 #include "xdyn/cli/display_command_line_arguments.hpp"
+#include "xdyn/simulator_api/RunOptions.hpp"
 
-bool invalid(const XdynCommandLineArguments& input)
-{
-    if (input.empty())
-        return true;
-    if (input.yaml_filenames.empty()) {
-        std::cerr << "Error: no input YAML files defined: need at least one." << std::endl;
-        return true;
-    }
-    if (input.solver.empty()) {
-        std::cerr << "Error: no solver defined." << std::endl;
-        return true;
-    }
-    const std::vector<std::string> list_valid_solvers{"euler", "rk4", "rkck"};
-    if (std::find(list_valid_solvers.begin(), list_valid_solvers.end(), input.solver) ==
-        list_valid_solvers.end()) {
-        std::cerr << "Error: solver '" << input.solver << "' is unknown." << std::endl
-                  << "Valid solvers are euler, rk4, rkck " << std::endl
-                  << std::endl;
-        return true;
-    }
-    if (input.initial_timestep <= 0) {
-        std::cerr << "Error: initial time step is negative or zero." << std::endl;
-        return true;
-    }
-    return false;
-}
-
-po::options_description attach_command_line_arguments_to_options_description(
-    XdynCommandLineArguments& input_data)
+po::options_description attach_command_line_arguments_to_options_description(RunOptions& input_data)
 {
     po::options_description desc("Options");
     desc.add_options()("help,h", "Show this help message")(
@@ -75,7 +46,7 @@ po::options_description attach_command_line_arguments_to_options_description(
     return desc;
 }
 
-int parse_command_line_for_xdyn(int argc, char** argv, XdynCommandLineArguments& input_data)
+bool parse_command_line_for_xdyn(int argc, char** argv, RunOptions& input_data)
 {
     const po::options_description desc =
         attach_command_line_arguments_to_options_description(input_data);
@@ -83,15 +54,12 @@ int parse_command_line_for_xdyn(int argc, char** argv, XdynCommandLineArguments&
     input_data.catch_exceptions = not(has.debug);
     if (has.help) {
         print_usage(std::cout, desc, argv[0], "This is a ship simulator");
-        return EXIT_SUCCESS;
-    } else if (invalid(input_data)) {
-        print_usage(std::cout, desc, argv[0], "This is a ship simulator");
-        return EXIT_FAILURE;
+        return false;
     }
-    return EXIT_SUCCESS;
+    return true;
 }
 
-int fill_input_or_display_help(char* argv, XdynCommandLineArguments& input_data)
+int fill_input_or_display_help(char* argv, RunOptions& input_data)
 {
     const po::options_description desc =
         attach_command_line_arguments_to_options_description(input_data);

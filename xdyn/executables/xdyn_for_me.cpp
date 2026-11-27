@@ -1,78 +1,30 @@
-#include "ssc/text_file_reader.hpp"
+#include <cstdlib>
 
-#include "xdyn/cli/ErrorReporter.hpp"
-#include "xdyn/cli/XdynForMECommandLineArguments.hpp"
+#include <google/protobuf/stubs/common.h>
+
 #include "xdyn/cli/parse_XdynForMECommandLineArguments.hpp"
-#include "xdyn/core/AssetPath.hpp"
-#include "xdyn/servers/JSONWebSocketServer.hpp"
-#include "xdyn/servers/ModelExchangeServiceImpl.hpp"
-#include "xdyn/servers/XdynForME.hpp"
-#include "xdyn/servers/gRPCProtoBufServer.hpp"
-
-void start_ws_server(const XdynForMECommandLineArguments& input_data);
-void start_ws_server(const XdynForMECommandLineArguments& input_data)
-{
-    const ssc::text_file_reader::TextFileReader yaml_reader(input_data.yaml_filenames);
-    const auto yaml = yaml_reader.get_contents();
-    JSONWebSocketServer<XdynForME> server(XdynForME(yaml), input_data.verbose);
-    server.start(input_data.address, input_data.port, input_data.show_websocket_debug_information);
-}
-
-void start_grpc_server(const XdynForMECommandLineArguments& input_data, const std::string& yaml);
-void start_grpc_server(const XdynForMECommandLineArguments& input_data, const std::string& yaml)
-{
-    XdynForME xdyn(yaml);
-    ErrorReporter error_outputter;
-    std::shared_ptr<grpc::Service> handler(new ModelExchangeServiceImpl(xdyn, error_outputter));
-    gRPCProtoBufServer server(handler);
-    server.start(input_data.port);
-}
+#include "xdyn/servers/ServerOptions.hpp"
+#include "xdyn/servers/serve_me.hpp"
+#include "xdyn/simulator_api/ErrorReporter.hpp"
 
 int main(int argc, char** argv)  // NOLINT(bugprone-exception-escape): --debug leaves exceptions
                                  // uncaught for the debugger
 {
-    XdynForMECommandLineArguments input_data;
+    ModelExchangeServerOptions options;
     if (argc == 1)
-        return fill_input_or_display_help(argv[0], input_data);
-    int error = 0;
+        return fill_input_or_display_help(argv[0], options);
+    bool parsed = false;
     ErrorReporter error_outputter;
-    error_outputter.run_and_report_errors_without_yaml_dump(
-        [&error, &argc, &argv, &input_data] { error = get_input_data(argc, argv, input_data); });
-    xdyn::set_assets_root(
-        xdyn::assets_root(
-            input_data.assets_path,
-            xdyn::assets_root_from_environment(),
-            input_data.yaml_filenames));
-    std::string yaml_input;
-    error_outputter.run_and_report_errors_without_yaml_dump([&yaml_input, &input_data]() {
-        yaml_input =
-            ssc::text_file_reader::TextFileReader(input_data.yaml_filenames).get_contents();
-    });
-    if (error) {
-        return error;
-    }
-    if (input_data.show_help) {
-        return 0;
-    }
-    const auto run_ws = [input_data]() {
-        {
-            start_ws_server(input_data);
-        }
-    };
-    const std::function<void(void)> run_grpc = [input_data, yaml_input]() {
-        {
-            start_grpc_server(input_data, yaml_input);
-        }
-    };
-    const std::function<void(void)> run = input_data.grpc ? run_grpc : run_ws;
-    if (input_data.catch_exceptions) {
-        error_outputter.run_and_report_errors_with_yaml_dump(run, yaml_input);
-    } else {
-        run();
-    }
-    google::protobuf::ShutdownProtobufLibrary();
+    error_outputter.run_and_report_errors(
+        [&parsed, &argc, &argv, &options] { parsed = get_input_data(argc, argv, options); });
     if (error_outputter.contains_errors()) {
         return EXIT_FAILURE;
     }
-    return EXIT_SUCCESS;
+    if (not(parsed)) {
+        return EXIT_SUCCESS;
+    }
+    const bool succeeded =
+        succeeds(error_outputter, options.catch_exceptions, [&options] { serve_me(options); });
+    google::protobuf::ShutdownProtobufLibrary();
+    return succeeded ? EXIT_SUCCESS : EXIT_FAILURE;
 }

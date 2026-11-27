@@ -1,11 +1,13 @@
-#include "xdyn/cli/build_observers_description.hpp"
+#include "xdyn/simulator_api/build_observers_description.hpp"
 
-#include "xdyn/cli/XdynCommandLineArguments.hpp"
 #include "xdyn/core/Sim.hpp"
+#include "xdyn/hdf5/h5_tools.hpp"
+#include "xdyn/mesh/stl_io_hdf5.hpp"
+#include "xdyn/simulator_api/RunOptions.hpp"
 #include "xdyn/yaml_parser/parse_output.hpp"
 
-YamlOutput create_wave_observer_description(const XdynCommandLineArguments& input_data);
-YamlOutput create_wave_observer_description(const XdynCommandLineArguments& input_data)
+YamlOutput create_wave_observer_description(const RunOptions& input_data);
+YamlOutput create_wave_observer_description(const RunOptions& input_data)
 {
     YamlOutput o;
     o.data = {"waves", "spectra"};
@@ -23,7 +25,7 @@ void add_wave_spectra(ObserverPtr& observer, const Sim& sys)
     }
 }
 
-std::string serialize_command(const XdynCommandLineArguments& inputData)
+std::string serialize_command(const RunOptions& inputData)
 {
     std::stringstream s;
     s << "xdyn ";
@@ -45,12 +47,8 @@ std::string serialize_command(const XdynCommandLineArguments& inputData)
     return s.str();
 }
 
-void add_observer_from_cli_dash_o_option(
-    const XdynCommandLineArguments& input_data,
-    ListOfObservers& out);
-void add_observer_from_cli_dash_o_option(
-    const XdynCommandLineArguments& input_data,
-    ListOfObservers& out)
+void add_observer_from_cli_dash_o_option(const RunOptions& input_data, ListOfObservers& out);
+void add_observer_from_cli_dash_o_option(const RunOptions& input_data, ListOfObservers& out)
 {
     YamlOutput description = build_YamlOutput_from_filename(input_data.output_filename);
     description.full_output = true;
@@ -63,7 +61,7 @@ void add_observer_from_cli_dash_o_option(
     out.add_observer(observer);
 }
 
-void add_observers_from_cli(const XdynCommandLineArguments& input_data, ListOfObservers& out)
+void add_observers_from_cli(const RunOptions& input_data, ListOfObservers& out)
 {
     if (not(input_data.output_filename.empty())) {
         add_observer_from_cli_dash_o_option(input_data, out);

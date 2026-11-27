@@ -1,24 +1,20 @@
-/*
- * XdynCommandLineArguments.hpp
- *
- *  Created on: Jun 24, 2014
- *      Author: cady
- */
-
 #pragma once
 
+#include <limits>
 #include <string>
 #include <vector>
 
-struct XdynCommandLineArguments {
+struct RunOptions {
     std::vector<std::string> yaml_filenames;
-    std::string solver;
+    std::string solver{"rk4"};
     std::string output_filename;
     std::string wave_output;
     std::string assets_path;
     double initial_timestep{0};
     double tstart{0};
-    double tend{0};
+    // NaN until set, so a missing --tend differs from --tend 0
+    double tend{std::numeric_limits<double>::quiet_NaN()};
     bool catch_exceptions{false};
-    bool empty() const;
 };
+
+void validate(const RunOptions& options);

@@ -1,4 +1,4 @@
-#include "xdyn/grpc/AiryGRPC.hpp"
+#include "xdyn/servers/AiryGRPC.hpp"
 
 #include <iostream>
 #include <string>

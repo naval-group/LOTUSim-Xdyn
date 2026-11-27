@@ -11,10 +11,10 @@
 
 #include "cosimulation.grpc.pb.h"
 #include "cosimulation.pb.h"
-#include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/input/YamlSimServerInputs.hpp"
 #include "xdyn/servers/XdynForCS.hpp"
 #include "xdyn/servers/gRPCChecks.hpp"
+#include "xdyn/simulator_api/ErrorReporter.hpp"
 
 template <typename Request>
 void check_states_size(const Request* request);
@@ -59,7 +59,7 @@ private:
                 output = simserver.handle(inputs);
                 run_status = to_grpc(context, output, response);
             };
-        error_outputter.run_and_report_errors_without_yaml_dump(f);
+        error_outputter.run_and_report_errors(f);
         return to_gRPC_status(error_outputter);
     }
     XdynForCS simserver;

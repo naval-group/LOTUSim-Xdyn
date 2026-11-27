@@ -2,18 +2,19 @@
 
 #include <functional>
 
-#include "ssc/solver/solve.hpp"
-#include "ssc/solver/steppers.hpp"
+#include "ssc/solver/Scheduler.hpp"
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/servers/CoSimulationObserver.hpp"
 #include "xdyn/servers/JSONSerializer.hpp"
 #include "xdyn/servers/SimServerInputs.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"
+#include "xdyn/simulator_api/solvers.hpp"
 
 XdynForCS::XdynForCS(const std::string& yaml_model, const std::string& solver, const double dt)
     : builder(yaml_model), dt(dt), sim(builder.sim), solver(solver)
 {
+    check_solver(solver);
 }
 
 XdynForCS::XdynForCS(
@@ -23,6 +24,7 @@ XdynForCS::XdynForCS(
     const double dt)
     : builder(yaml_model, mesh), dt(dt), sim(builder.sim), solver(solver)
 {
+    check_solver(solver);
 }
 
 std::vector<YamlState> XdynForCS::handle(const YamlSimServerInputs& request)
@@ -59,15 +61,7 @@ std::vector<YamlState> XdynForCS::handle(const SimServerInputs& request)
     sim.set_command_listener(request.commands);
     CoSimulationObserver observer(request.requested_output, sim.get_bodies().at(0)->get_name());
     ssc::solver::Scheduler scheduler(tstart, tstart + Dt, dt);
-    if (solver == "euler") {
-        ssc::solver::quicksolve<ssc::solver::EulerStepper>(sim, scheduler, observer);
-    } else if (solver == "rk4") {
-        ssc::solver::quicksolve<ssc::solver::RK4Stepper>(sim, scheduler, observer);
-    } else if (solver == "rkck") {
-        ssc::solver::quicksolve<ssc::solver::RKCK>(sim, scheduler, observer);
-    } else {
-        THROW(__PRETTY_FUNCTION__, InvalidInputException, "unknown solver");
-    }
+    solve(solver, sim, scheduler, observer);
     return observer.get();
 }
 

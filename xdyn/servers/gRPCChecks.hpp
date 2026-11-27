@@ -4,9 +4,9 @@
 
 #include <grpcpp/grpcpp.h>
 
-#include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
+#include "xdyn/simulator_api/ErrorReporter.hpp"
 
 grpc::Status to_gRPC_status(const ErrorReporter& error_outputter);
 grpc::Status run_and_report_errors_as_gRPC_status(const std::function<void(void)>& f);
