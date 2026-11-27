@@ -18,16 +18,17 @@ int main(int argc, char** argv)  // NOLINT(bugprone-exception-escape): --debug l
                                  // uncaught for the debugger
 {
     RunOptions options;
+    if (argc == 1)
+        return fill_input_or_display_help(argv[0], options);
+    bool parsed = false;
     ErrorReporter error_outputter;
-    try {
-        if (argc == 1)
-            return fill_input_or_display_help(argv[0], options);
-        if (not(parse_command_line_for_xdyn(argc, argv, options)))
-            return EXIT_SUCCESS;
-    } catch (boost::program_options::error& e) {
-        error_outputter.invalid_command_line(e.what());
+    error_outputter.run_and_report_errors([&parsed, &argc, &argv, &options] {
+        parsed = parse_command_line_for_xdyn(argc, argv, options);
+    });
+    if (error_outputter.contains_errors())
         return EXIT_FAILURE;
-    }
+    if (not(parsed))
+        return EXIT_SUCCESS;
     const bool succeeded =
         succeeds(error_outputter, options.catch_exceptions, [&options] { run(options); });
     google::protobuf::ShutdownProtobufLibrary();

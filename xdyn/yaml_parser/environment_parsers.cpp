@@ -7,6 +7,7 @@
 
 #include "xdyn/yaml_parser/environment_parsers.hpp"
 
+#include <exception>
 #include <sstream>
 
 #include "ssc/csv_file_reader.hpp"
@@ -366,15 +367,16 @@ std::optional<int> parse_seed_of_random_number_generator(const std::string& yaml
         YAML::Node node = YAML::Load(yaml);
         try {
             ret = (int)try_to_parse_positive_integer(node, "seed of the random data generator");
-        } catch (std::exception& e) {
+        } catch (const std::exception&) {
+            const auto not_a_positive_integer = std::current_exception();
+            std::string seed;
             try {
-                std::string none;
-                try_to_parse<std::string>(node, "seed of the random data generator", none);
-                if (none != "none") {
-                    throw(e);
-                }
-            } catch (...) {
-                throw(e);
+                try_to_parse<std::string>(node, "seed of the random data generator", seed);
+            } catch (const std::exception&) {
+                std::rethrow_exception(not_a_positive_integer);
+            }
+            if (seed != "none") {
+                std::rethrow_exception(not_a_positive_integer);
             }
         }
     } catch (std::exception& e) {
