@@ -18,7 +18,6 @@
 #include "ssc/text_file_reader.hpp"
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
-#include "xdyn/exceptions/NumericalErrorException.hpp"
 
 using Table = YamlDOF<std::vector<double>>;
 
@@ -432,20 +431,22 @@ BlockedDOF::BlockedDOF(const YamlBlockedDOF& input, const size_t body_idx)
 {
 }
 
+namespace {
+// state_is_blocked_at_that_date keeps t inside the table, so the interpolation cannot fail
+double forced_value(
+    ssc::interpolation::Interpolator& interpolator,
+    const double t,
+    const size_t derivative_order)
+{
+    return derivative_order == 0 ? interpolator.f(t) : interpolator.df(t, derivative_order);
+}
+}  // namespace
+
 void BlockedDOF::force_states(StateType& x, const double t) const
 {
     for (auto& dof : pimpl->blocked_dof) {
         if (pimpl->state_is_blocked_at_that_date(dof.first, t)) {
-            double forced_value = 0;
-            try {
-                forced_value = dof.second->f(t);
-            } catch (const ssc::interpolation::IndexFinderException& e) {
-                std::stringstream ss;
-                ss << "Unable to interpolate value of forced state '" << dof.first << "' at t=" << t
-                   << " s: " << e.get_message();
-                THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-            }
-            x[pimpl->state_index(dof.first)] = forced_value;
+            x[pimpl->state_index(dof.first)] = forced_value(*dof.second, t, 0);
         }
     }
 }
@@ -453,20 +454,8 @@ void BlockedDOF::force_states(StateType& x, const double t) const
 void BlockedDOF::force_state_derivatives(StateType& dx_dt, const double t) const
 {
     for (auto& dof : pimpl->blocked_dof) {
-        // Check whether that DoF shall be forced at the current time
         if (pimpl->state_is_blocked_at_that_date(dof.first, t)) {
-            // Initialize forced value to 0
-            double forced_value = 0;
-            try {
-                // Set forced value by interpolation in input data
-                forced_value = dof.second->df(t);
-            } catch (const ssc::interpolation::IndexFinderException& e) {
-                std::stringstream ss;
-                ss << "Unable to interpolate value of forced state derivative 'd" << dof.first
-                   << "/dt' at t=" << t << " s: " << e.get_message();
-                THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-            }
-            dx_dt[pimpl->state_index(dof.first)] = forced_value;
+            dx_dt[pimpl->state_index(dof.first)] = forced_value(*dof.second, t, 1);
         }
     }
 }
@@ -500,74 +489,25 @@ BlockedDOF::Vector BlockedDOF::get_delta_F(
 void BlockedDOF::get_forced_x_k(const double t, Eigen::Matrix<double, 6, 1>& x, size_t k) const
 {
     for (auto& dof : pimpl->blocked_dof) {
-        // Check whether that DoF shall be forced at the current time
         if (pimpl->state_is_blocked_at_that_date(dof.first, t, k)) {
             switch (dof.first) {
                 case BlockableState::X:
-                    try {
-                        // Set forced value by interpolation in input data
-                        x(0) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    x(0) = forced_value(*dof.second, t, k);
                     break;
                 case BlockableState::Y:
-                    try {
-                        // Set forced value by interpolation in input data
-                        x(1) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    x(1) = forced_value(*dof.second, t, k);
                     break;
                 case BlockableState::Z:
-                    try {
-                        // Set forced value by interpolation in input data
-                        x(2) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    x(2) = forced_value(*dof.second, t, k);
                     break;
                 case BlockableState::PHI:
-                    try {
-                        // Set forced value by interpolation in input data
-                        x(3) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    x(3) = forced_value(*dof.second, t, k);
                     break;
                 case BlockableState::THETA:
-                    try {
-                        // Set forced value by interpolation in input data
-                        x(4) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    x(4) = forced_value(*dof.second, t, k);
                     break;
                 case BlockableState::PSI:
-                    try {
-                        // Set forced value by interpolation in input data
-                        x(5) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    x(5) = forced_value(*dof.second, t, k);
                     break;
                 default:
                     break;
@@ -579,74 +519,25 @@ void BlockedDOF::get_forced_x_k(const double t, Eigen::Matrix<double, 6, 1>& x, 
 void BlockedDOF::get_forced_v_k(const double t, Eigen::Matrix<double, 6, 1>& v, size_t k) const
 {
     for (auto& dof : pimpl->blocked_dof) {
-        // Check whether that DoF shall be forced at the current time
         if (pimpl->state_is_blocked_at_that_date(dof.first, t, k)) {
             switch (dof.first) {
                 case BlockableState::U:
-                    try {
-                        // Set forced value by interpolation in input data
-                        v(0) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    v(0) = forced_value(*dof.second, t, k);
                     break;
                 case BlockableState::V:
-                    try {
-                        // Set forced value by interpolation in input data
-                        v(1) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    v(1) = forced_value(*dof.second, t, k);
                     break;
                 case BlockableState::W:
-                    try {
-                        // Set forced value by interpolation in input data
-                        v(2) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    v(2) = forced_value(*dof.second, t, k);
                     break;
                 case BlockableState::P:
-                    try {
-                        // Set forced value by interpolation in input data
-                        v(3) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    v(3) = forced_value(*dof.second, t, k);
                     break;
                 case BlockableState::Q:
-                    try {
-                        // Set forced value by interpolation in input data
-                        v(4) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    v(4) = forced_value(*dof.second, t, k);
                     break;
                 case BlockableState::R:
-                    try {
-                        // Set forced value by interpolation in input data
-                        v(5) = (k == 0) ? (dof.second->f(t)) : (dof.second->df(t, k));
-                    } catch (const ssc::interpolation::IndexFinderException& e) {
-                        std::stringstream ss;
-                        ss << "Unable to interpolate value of forced state derivative " << dof.first
-                           << " at t=" << t << " s: " << e.get_message();
-                        THROW(__PRETTY_FUNCTION__, NumericalErrorException, ss.str());
-                    }
+                    v(5) = forced_value(*dof.second, t, k);
                     break;
                 default:
                     break;
@@ -659,7 +550,6 @@ Eigen::Matrix<double, 6, 6> BlockedDOF::get_delta_x(const double& t) const
 {
     Eigen::Matrix<double, 6, 6> delta_x = Eigen::Matrix<double, 6, 6>::Zero();
     for (const auto& dof : pimpl->blocked_dof) {
-        // Check whether that DoF shall be forced at the current time
         if (pimpl->state_is_blocked_at_that_date(dof.first, t)) {
             switch (dof.first) {
                 case BlockableState::X: {
@@ -698,7 +588,6 @@ Eigen::Matrix<double, 6, 6> BlockedDOF::get_delta_v(const double& t) const
 {
     Eigen::Matrix<double, 6, 6> delta_v = Eigen::Matrix<double, 6, 6>::Zero();
     for (const auto& dof : pimpl->blocked_dof) {
-        // Check whether that DoF shall be forced at the current time
         if (pimpl->state_is_blocked_at_that_date(dof.first, t)) {
             switch (dof.first) {
                 case BlockableState::U:
