@@ -9,7 +9,6 @@
 
 #include <fstream>
 #include <iostream>
-#include <sstream>
 
 #include "ssc/text_file_reader/TextFileReaderException.hpp"
 

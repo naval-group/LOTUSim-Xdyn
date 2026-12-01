@@ -11,7 +11,6 @@
 #include "xdyn/hydro_db/hdb_grammar.hpp"
 #include "xdyn/hydro_db/hdb_parser_internal_data_structures.hpp"
 #include "xdyn/hydro_db/hdb_to_ast.hpp"
-#include "xdyn/hydro_db/pretty_print_hdb.hpp"
 
 using boost::spirit::ascii::blank;
 

@@ -14,7 +14,6 @@
 #include "ssc/text_file_reader.hpp"
 #include "ssc/websocket.hpp"
 
-#include "xdyn/controllers/listeners.hpp"
 #include "xdyn/exceptions/ConnexionError.hpp"
 #include "xdyn/exceptions/GRPCError.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"

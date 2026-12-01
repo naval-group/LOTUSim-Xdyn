@@ -7,7 +7,6 @@
 #include "ssc/integrate/Burcher.hpp"
 #include "ssc/integrate/ClenshawCurtis.hpp"
 #include "ssc/integrate/ClenshawCurtisCosine.hpp"
-#include "ssc/integrate/ClenshawCurtisSine.hpp"
 #include "ssc/integrate/Cumulate.hpp"
 #include "ssc/integrate/Filon.hpp"
 #include "ssc/integrate/GaussKronrod.hpp"
@@ -28,7 +27,6 @@
 #include "ssc/kinematics/Wrench.hpp"
 #include "ssc/kinematics/coriolis_and_centripetal.hpp"
 #include "ssc/random_data_generator/DataGenerator.hpp"
-#include "ssc/solver/ContinuousSystem.hpp"
 #include "ssc/solver/Scheduler.hpp"
 #include "ssc/solver/steppers.hpp"
 

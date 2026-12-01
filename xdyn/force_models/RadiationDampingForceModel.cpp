@@ -19,7 +19,6 @@
 
 #include "xdyn/core/Body.hpp"
 #include "xdyn/core/History.hpp"
-#include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/hydro_db/HDBParser.hpp"
 #include "xdyn/hydro_db/HydroDBParser.hpp"

@@ -10,8 +10,6 @@
 #include <list>
 #include <set>
 
-#include "xdyn/wave_models/SumOfWaveSpectralDensities.hpp"
-
 SumOfWaveDirectionalSpreadings::SumOfWaveDirectionalSpreadings(const WaveDirectionalSpreading& w)
     : terms(
           std::vector<std::shared_ptr<WaveDirectionalSpreading>>(

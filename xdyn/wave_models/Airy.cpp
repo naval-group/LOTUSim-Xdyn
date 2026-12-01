@@ -14,7 +14,6 @@
 #include "ssc/macros.hpp"
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
-#include "xdyn/exceptions/InvalidInputException.hpp"
 
 Airy::Airy(const FlatDiscreteDirectionalWaveSpectrum& spectrum) : WaveModel(spectrum) {}
 

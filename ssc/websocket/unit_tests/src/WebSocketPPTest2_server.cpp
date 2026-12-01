@@ -1,6 +1,5 @@
 // Test Environment:
 // server, no TLS, no locks, iostream based transport
-#include <iostream>
 #include <utility>
 
 #include <gtest/gtest.h>

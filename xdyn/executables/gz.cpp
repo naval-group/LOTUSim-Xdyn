@@ -14,7 +14,6 @@
 
 #include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/cli/display_command_line_arguments.hpp"
-#include "xdyn/cli/parse_XdynCommandLineArguments.hpp"
 #include "xdyn/core/Sim.hpp"
 #include "xdyn/gz_curves/GZCurve.hpp"
 #include "xdyn/gz_curves/make_sim_for_GZ.hpp"

@@ -9,7 +9,6 @@
 
 #include "ssc/macros.hpp"
 
-#include "xdyn/exceptions/MeshException.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 #include "xdyn/mesh/MeshBuilder.hpp"
 #include "xdyn/mesh/mesh_manipulations.hpp"

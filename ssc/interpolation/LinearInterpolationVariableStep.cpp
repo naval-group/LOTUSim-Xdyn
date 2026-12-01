@@ -8,7 +8,6 @@
 #include "ssc/interpolation/LinearInterpolationVariableStep.hpp"
 
 #include <algorithm>
-#include <cmath>
 
 #include "ssc/interpolation/PiecewiseConstantVariableStep.hpp"
 

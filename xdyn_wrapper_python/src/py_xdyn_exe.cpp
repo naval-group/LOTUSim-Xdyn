@@ -1,8 +1,6 @@
 #include "xdyn_wrapper_python/src/py_xdyn_exe.hpp"
 
-#include <exception>
 #include <functional>
-#include <iostream>
 #include <vector>
 
 #include "ssc/solver/Scheduler.hpp"

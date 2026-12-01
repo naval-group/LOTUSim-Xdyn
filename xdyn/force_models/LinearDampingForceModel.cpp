@@ -13,7 +13,6 @@
 #include "xdyn/core/yaml2eigen.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
-#include "xdyn/yaml_parser/yaml_compat.h"
 
 std::string LinearDampingForceModel::model_name()
 {

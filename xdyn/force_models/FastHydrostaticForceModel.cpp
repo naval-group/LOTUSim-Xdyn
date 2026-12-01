@@ -8,10 +8,7 @@
 #include "xdyn/force_models/FastHydrostaticForceModel.hpp"
 
 #include "xdyn/core/Body.hpp"
-#include "xdyn/core/Observer.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
-#include "xdyn/force_models/calculate_gz.hpp"
-#include "xdyn/mesh/mesh_manipulations.hpp"
 
 std::string FastHydrostaticForceModel::model_name()
 {

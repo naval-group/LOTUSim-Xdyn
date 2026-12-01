@@ -6,8 +6,6 @@
  */
 #include "xdyn/servers/CosimulationServiceImpl.hpp"
 
-#include <sstream>
-
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/input/YamlSimServerInputs.hpp"
 

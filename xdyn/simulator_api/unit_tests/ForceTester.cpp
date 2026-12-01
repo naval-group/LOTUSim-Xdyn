@@ -8,7 +8,6 @@
 #include "xdyn/simulator_api/unit_tests/ForceTester.hpp"
 
 #include "xdyn/core/StateLayout.hpp"
-#include "xdyn/force_models/DiffractionForceModel.hpp"
 #include "xdyn/force_models/ExactHydrostaticForceModel.hpp"
 #include "xdyn/force_models/GMForceModel.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"

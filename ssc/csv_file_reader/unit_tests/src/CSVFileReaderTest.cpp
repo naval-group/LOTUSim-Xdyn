@@ -8,7 +8,6 @@
 #include "ssc/csv_file_reader/unit_tests/inc/CSVFileReaderTest.hpp"
 
 #include <fstream>
-#include <iostream>
 
 #include <sys/stat.h>
 

@@ -1,6 +1,5 @@
 #include "xdyn_wrapper_python/src/py_xdyn_force.hpp"
 
-#include <memory>
 #include <string>
 
 #include "ssc/data_source/DataSource.hpp"
@@ -36,7 +35,6 @@
 #include "xdyn/force_models/SimpleHeadingKeepingController.hpp"
 #include "xdyn/force_models/SimpleStationKeepingController.hpp"
 #include "xdyn/force_models/WageningenControlledForceModel.hpp"
-#include "xdyn/hydro_db/HDBParser.hpp"
 #include "xdyn/mesh/GeometricTypes3d.hpp"
 #include "xdyn_wrapper_python/src/py_pybind_additions.hpp"
 

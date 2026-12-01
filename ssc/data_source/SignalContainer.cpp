@@ -8,7 +8,6 @@
 #include "ssc/data_source/SignalContainer.hpp"
 
 #include "ssc/data_source/PhysicalQuantity.hpp"
-#include "ssc/data_source/TypeCoercion.hpp"
 
 using namespace ssc::data_source;
 

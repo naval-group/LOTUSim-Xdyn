@@ -9,7 +9,6 @@
 
 #include "ssc/kinematics/KinematicsException.hpp"
 #include "ssc/kinematics/Velocity.hpp"
-#include "ssc/macros/extra_test_assertions.hpp"
 
 using namespace ssc::kinematics;
 

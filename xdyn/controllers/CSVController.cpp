@@ -7,8 +7,6 @@
 
 #include "xdyn/controllers/CSVController.hpp"
 
-#include <numeric>
-
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"
 

@@ -1,6 +1,5 @@
 #include "xdyn/mesh/stl_reader.hpp"
 
-#include <algorithm>
 #include <cstdio>
 #include <cstring>
 #include <sstream>

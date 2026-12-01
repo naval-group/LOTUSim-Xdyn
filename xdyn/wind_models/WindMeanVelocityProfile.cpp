@@ -10,7 +10,6 @@
 #include <Eigen/Dense>
 
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
-#include "xdyn/yaml_parser/yaml_compat.h"
 
 WindMeanVelocityProfile::WindMeanVelocityProfile(const Input& input)
     : velocity(input.velocity), direction(cos(input.direction), sin(input.direction), 0.)

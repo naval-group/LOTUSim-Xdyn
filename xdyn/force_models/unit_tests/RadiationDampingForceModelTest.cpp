@@ -18,7 +18,6 @@
 #include "xdyn/force_models/RadiationDampingForceModel.hpp"
 #include "xdyn/hydro_db/RadiationDampingBuilder.hpp"
 #include "xdyn/hydro_db/unit_tests/analytical_radiation_damping.hpp"
-#include "xdyn/hydro_db/unit_tests/hdb_test.hpp"
 #define PI M_PI
 
 constexpr double EPS = 5E-2;

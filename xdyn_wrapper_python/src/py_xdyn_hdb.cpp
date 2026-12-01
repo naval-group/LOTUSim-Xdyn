@@ -1,6 +1,5 @@
 #include "xdyn_wrapper_python/src/py_xdyn_hdb.hpp"
 
-#include "xdyn/core/History.hpp"
 #include "xdyn/hydro_db/HDBParser.hpp"
 #include "xdyn/hydro_db/HydroDBParser.hpp"
 #include "xdyn/hydro_db/PrecalParser.hpp"

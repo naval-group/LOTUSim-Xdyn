@@ -10,7 +10,6 @@
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
-#include "xdyn/yaml_parser/yaml_compat.h"
 
 LogWindVelocityProfile::LogWindVelocityProfile(const Input& input)
     : WindMeanVelocityProfile(input), z0(input.z0), z_ref(input.z_ref)

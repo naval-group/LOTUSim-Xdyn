@@ -2,8 +2,6 @@
 
 #include "xdyn/cli/XdynCommandLineArguments.hpp"
 #include "xdyn/core/Sim.hpp"
-#include "xdyn/hdf5/h5_tools.hpp"
-#include "xdyn/mesh/stl_io_hdf5.hpp"
 #include "xdyn/yaml_parser/parse_output.hpp"
 
 YamlOutput create_wave_observer_description(const XdynCommandLineArguments& input_data);

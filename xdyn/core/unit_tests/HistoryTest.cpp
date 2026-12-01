@@ -7,7 +7,6 @@
 
 #include "xdyn/core/unit_tests/HistoryTest.hpp"
 
-#include <algorithm>
 #include <numeric>
 
 #include "xdyn/core/History.hpp"

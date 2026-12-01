@@ -12,7 +12,6 @@ constexpr int LENW = 16010;
 
 #include <cassert>
 #include <cstdlib>
-#include <iostream>
 
 #include "ssc/integrate/quadrature.h"
 
