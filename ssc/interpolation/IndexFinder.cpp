@@ -7,7 +7,7 @@
 
 #include "ssc/interpolation/IndexFinder.hpp"
 
-#include <algorithm>  // std::min, std::max
+#include <algorithm>
 #include <cfloat>
 #include <sstream>
 

@@ -7,7 +7,7 @@
 #include "xdyn/grpc/SurfaceElevationFromGRPC.hpp"
 
 #include <algorithm>
-#include <cmath>  // For cos, sin
+#include <cmath>
 #include <iostream>
 #include <memory>
 #include <string>

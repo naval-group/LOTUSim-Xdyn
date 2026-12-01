@@ -7,8 +7,8 @@
 
 #include "ssc/numeric/unit_tests/inc/kahan_sumTest.hpp"
 
-#include <functional>  // std::plus
-#include <numeric>     // std::accumulate
+#include <functional>
+#include <numeric>
 
 #include "ssc/numeric/kahan_sum.hpp"
 

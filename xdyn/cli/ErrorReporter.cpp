@@ -4,7 +4,7 @@
 #include <iomanip>
 #include <sstream>
 
-#include <boost/algorithm/string.hpp>  // For boost::replace_all
+#include <boost/algorithm/string.hpp>
 #include <boost/program_options.hpp>
 #include <yaml-cpp/exceptions.h>
 

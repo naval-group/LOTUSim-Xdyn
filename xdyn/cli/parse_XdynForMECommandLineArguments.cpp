@@ -7,7 +7,7 @@
 
 #include "xdyn/cli/parse_XdynForMECommandLineArguments.hpp"
 
-#include <cstdlib>  // EXIT_FAILURE, EXIT_SUCCESS
+#include <cstdlib>
 #include <iostream>
 
 #include "xdyn/cli/XdynForMECommandLineArguments.hpp"

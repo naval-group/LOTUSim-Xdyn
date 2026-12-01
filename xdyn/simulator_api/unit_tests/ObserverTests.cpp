@@ -9,7 +9,7 @@
 
 #include <memory>
 
-#include <unistd.h>  // usleep
+#include <unistd.h>
 
 #include "ssc/solver/solve.hpp"
 #include "ssc/solver/steppers.hpp"

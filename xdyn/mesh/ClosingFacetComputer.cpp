@@ -1,8 +1,8 @@
 #include "xdyn/mesh/ClosingFacetComputer.hpp"
 
-#include <algorithm>  // std::copy_if
+#include <algorithm>
 #include <cmath>
-#include <iterator>  // std::back_inserter
+#include <iterator>
 #include <set>
 #include <sstream>
 #include <unordered_map>

@@ -1,8 +1,8 @@
 #include "xdyn/mesh/MeshIntersector.hpp"
 
-#include <algorithm>  //std::all_of
+#include <algorithm>
 #include <memory>
-#include <numeric>  //std::accumulate
+#include <numeric>
 
 #include "ssc/macros/SerializeMapsSetsAndVectors.hpp"
 

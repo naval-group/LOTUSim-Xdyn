@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include <cstddef>  // For size_t
+#include <cstddef>
 
 namespace ssc {
 namespace interpolation {

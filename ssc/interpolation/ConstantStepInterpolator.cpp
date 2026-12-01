@@ -7,7 +7,7 @@
 
 #include "ssc/interpolation/ConstantStepInterpolator.hpp"
 
-#include <algorithm>  // std::min, std::max
+#include <algorithm>
 #include <cmath>
 
 #include "ssc/interpolation/InterpolatorException.hpp"

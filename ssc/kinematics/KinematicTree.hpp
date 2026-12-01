@@ -9,7 +9,7 @@
 
 #include <memory>
 #include <string>
-#include <utility>  // std::pair
+#include <utility>
 #include <vector>
 
 namespace ssc {

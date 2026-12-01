@@ -7,7 +7,7 @@
 
 #include "xdyn/core/unit_tests/random_kinematics.hpp"
 
-#include <cmath>  // For atan
+#include <cmath>
 
 #include "ssc/kinematics/rotation_matrix_builders.hpp"
 #include "ssc/random_data_generator/DataGenerator.hpp"

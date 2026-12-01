@@ -7,7 +7,7 @@
 
 #include "xdyn/yaml_parser/unit_tests/SimulatorYamlParserTest.hpp"
 
-#include <boost/algorithm/string.hpp>  // For boost::replace_all
+#include <boost/algorithm/string.hpp>
 #include <gmock/gmock.h>
 
 #include "xdyn/core/unit_tests/test_data.hpp"

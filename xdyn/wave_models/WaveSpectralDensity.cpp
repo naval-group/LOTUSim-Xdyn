@@ -6,7 +6,7 @@
  */
 #include "xdyn/wave_models/WaveSpectralDensity.hpp"
 
-#include <cmath>  // For isnan
+#include <cmath>
 #include <limits>
 
 #include <boost/math/tools/roots.hpp>

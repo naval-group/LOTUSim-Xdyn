@@ -8,7 +8,7 @@
 #include "xdyn/controllers/unit_tests/CSVControllerTest.hpp"
 
 #include <cmath>
-#include <cstdio>  // For remove
+#include <cstdio>
 
 #include <boost/algorithm/string.hpp>
 

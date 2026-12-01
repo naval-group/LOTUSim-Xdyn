@@ -8,7 +8,7 @@
 #pragma once
 
 #include <array>
-#include <utility>  // std::pair
+#include <utility>
 #include <vector>
 
 using line = std::array<double, 6>;

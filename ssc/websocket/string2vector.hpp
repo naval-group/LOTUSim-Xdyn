@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include <cstring>  //memcpy
+#include <cstring>
 #include <string>
 #include <vector>
 

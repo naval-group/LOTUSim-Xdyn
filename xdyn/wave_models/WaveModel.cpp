@@ -7,7 +7,6 @@
 
 #include "xdyn/wave_models/WaveModel.hpp"
 
-#include <cmath>  // For isnan
 #include <cmath>
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
