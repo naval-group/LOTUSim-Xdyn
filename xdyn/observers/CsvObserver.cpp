@@ -8,7 +8,6 @@
 #include "xdyn/observers/CsvObserver.hpp"
 
 #include <fstream>
-#include <iomanip>
 #include <iostream>
 
 #include <boost/algorithm/string.hpp>

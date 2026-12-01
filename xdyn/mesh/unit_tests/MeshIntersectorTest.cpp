@@ -9,7 +9,6 @@
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/mesh/MeshBuilder.hpp"
 #include "xdyn/mesh/MeshIntersector.hpp"
-#include "xdyn/mesh/mesh_manipulations.hpp"
 #include "xdyn/mesh/stl_reader.hpp"
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"
 

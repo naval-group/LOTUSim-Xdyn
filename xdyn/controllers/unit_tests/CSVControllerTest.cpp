@@ -8,14 +8,11 @@
 #include "xdyn/controllers/unit_tests/CSVControllerTest.hpp"
 
 #include <cmath>
-#include <cstdio>
 
 #include <boost/algorithm/string.hpp>
 
 #include "xdyn/controllers/CSVController.hpp"
-#include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
-#include "xdyn/yaml_parser/parse_controllers.hpp"
 #define PI M_PI
 
 CSVControllerTest::CSVControllerTest() : a(ssc::random_data_generator::DataGenerator(54545))

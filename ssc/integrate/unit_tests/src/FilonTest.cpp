@@ -10,7 +10,6 @@
 #include <cmath>
 
 #include "ssc/integrate/Filon.hpp"
-#include "ssc/integrate/unit_tests/inc/slatec.h"
 #define PI M_PI
 constexpr double EPS = 1E-6;
 

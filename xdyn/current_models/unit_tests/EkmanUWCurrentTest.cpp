@@ -4,7 +4,6 @@
 
 #include "xdyn/current_models/unit_tests/EkmanUWCurrentTest.hpp"
 
-#include <cstdio>
 #include <vector>
 
 #include <Eigen/Dense>

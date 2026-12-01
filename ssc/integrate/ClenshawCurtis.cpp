@@ -8,7 +8,6 @@
 #include "ssc/integrate/ClenshawCurtis.hpp"
 
 #include "ssc/integrate/quadrature.h"
-#include "ssc/macros/test_macros.hpp"
 // Maximum number of subdivisions in the partition of (a,b)
 constexpr int MAX_NB_OF_PARTITIONS = 2500;
 constexpr int MAX_NB_OF_CHEBYCHEV_MOMENTS = 1000;

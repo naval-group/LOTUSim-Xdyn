@@ -1,7 +1,5 @@
 #include "xdyn/servers/JSONSerializer.hpp"
 
-#include <iomanip>
-
 #include <rapidjson/document.h>
 #include <rapidjson/stringbuffer.h>
 #include <rapidjson/writer.h>

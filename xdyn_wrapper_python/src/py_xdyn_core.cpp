@@ -31,8 +31,6 @@
 #include "xdyn/input/YamlRadiationDamping.hpp"
 #include "xdyn/input/YamlRotation.hpp"
 #include "xdyn/input/YamlSpeed.hpp"
-#include "xdyn/input/YamlWaveModelInput.hpp"
-#include "xdyn/input/YamlWaveOutput.hpp"
 #include "xdyn/wave_models/Airy.hpp"
 #include "xdyn/wave_models/DefaultSurfaceElevation.hpp"
 #include "xdyn/wave_models/DiscreteDirectionalWaveSpectrum.hpp"

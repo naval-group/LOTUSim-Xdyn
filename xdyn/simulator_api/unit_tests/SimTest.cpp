@@ -20,7 +20,6 @@
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/mesh/stl_reader.hpp"
-#include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"
 #include "xdyn/observers/EverythingObserver.hpp"
 #include "xdyn/observers/ListOfObservers.hpp"
 #include "xdyn/observers/SimObserver.hpp"

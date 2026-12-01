@@ -1,12 +1,9 @@
 #include "ssc/websocket/unit_tests/inc/WebSocketObserverTest.hpp"
 
-#include <iostream>
 #include <memory>
 
 #include "ssc/websocket/WebSocketClient.hpp"
-#include "ssc/websocket/WebSocketException.hpp"
 #include "ssc/websocket/WebSocketServer.hpp"
-#include "ssc/websocket/string2vector.hpp"
 
 #define ADDRESS "127.0.0.1"
 #define WEBSOCKET_ADDRESS "ws://" ADDRESS

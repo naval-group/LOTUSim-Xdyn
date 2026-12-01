@@ -2,12 +2,10 @@
 
 #include <algorithm>
 #include <memory>
-#include <numeric>
 
 #include "ssc/macros/SerializeMapsSetsAndVectors.hpp"
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
-#include "xdyn/mesh/2DMeshDisplay.hpp"
 #include "xdyn/mesh/ClosingFacetComputer.hpp"
 #include "xdyn/mesh/MeshBuilder.hpp"
 #include "xdyn/mesh/mesh_manipulations.hpp"

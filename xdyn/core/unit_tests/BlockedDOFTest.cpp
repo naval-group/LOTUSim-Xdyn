@@ -9,8 +9,6 @@
 #include "xdyn/core/unit_tests/BlockedDOFTest.hpp"
 
 #include "xdyn/core/BlockedDOF.hpp"
-#include "xdyn/core/Body.hpp"
-#include "xdyn/core/BodyBuilder.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlSimulatorInput.hpp"

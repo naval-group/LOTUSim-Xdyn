@@ -4,7 +4,6 @@
 #include <limits>
 #include <map>
 
-#include "xdyn/controllers/CSVController.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 
 template <typename K, typename V>

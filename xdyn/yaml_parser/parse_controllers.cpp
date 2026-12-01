@@ -7,9 +7,7 @@
 
 #include "xdyn/yaml_parser/parse_controllers.hpp"
 
-#include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
-#include "xdyn/yaml_parser/parse_unit_value.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"
 
 void operator>>(const YAML::Node& node, YamlController& c)

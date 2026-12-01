@@ -9,8 +9,6 @@
 
 #include <cmath>
 #include <cstdint>
-#include <iterator>
-#include <sstream>
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
 

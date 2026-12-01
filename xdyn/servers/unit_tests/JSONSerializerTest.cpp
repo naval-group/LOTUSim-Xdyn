@@ -1,7 +1,6 @@
 #include "xdyn/servers/unit_tests/JSONSerializerTest.hpp"
 
 #include <algorithm>
-#include <iostream>
 #include <vector>
 
 #include "xdyn/core/unit_tests/test_data.hpp"

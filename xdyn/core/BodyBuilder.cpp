@@ -16,7 +16,6 @@
 #include "xdyn/core/BodyWithSurfaceForces.hpp"
 #include "xdyn/core/BodyWithoutSurfaceForces.hpp"
 #include "xdyn/core/yaml2eigen.hpp"
-#include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlBody.hpp"
 #include "xdyn/input/YamlRotation.hpp"

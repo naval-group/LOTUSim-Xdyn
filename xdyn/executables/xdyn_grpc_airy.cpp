@@ -12,9 +12,7 @@
 
 #include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/cli/display_command_line_arguments.hpp"
-#include "xdyn/cli/parse_XdynCommandLineArguments.hpp"
 #include "xdyn/grpc/AiryGRPC.hpp"
-#include "xdyn/servers/gRPCChecks.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"
 
 constexpr const char* xdyn_grpc_airy_description =

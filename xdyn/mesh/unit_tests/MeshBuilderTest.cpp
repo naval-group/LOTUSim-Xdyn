@@ -4,7 +4,6 @@
 #include <cmath>
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
-#include "xdyn/exceptions/MeshException.hpp"
 #include "xdyn/mesh/Mesh.hpp"
 #include "xdyn/mesh/MeshBuilder.hpp"
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"

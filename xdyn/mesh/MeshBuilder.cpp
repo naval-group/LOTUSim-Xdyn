@@ -1,7 +1,6 @@
 #include "xdyn/mesh/MeshBuilder.hpp"
 
 #include <algorithm>
-#include <iostream>
 
 #include "xdyn/mesh/mesh_manipulations.hpp"
 

@@ -9,7 +9,6 @@
 
 #include "ssc/kinematics.hpp"
 
-#include "xdyn/core/unit_tests/BodyBuilderTest.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/core/update_kinematics.hpp"
 #include "xdyn/yaml_parser/SimulatorYamlParser.hpp"

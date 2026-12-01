@@ -5,9 +5,7 @@
 
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
-#include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"
-#include "xdyn/yaml_parser/SimulatorYamlParser.hpp"
 #define PI M_PI
 
 TEST_F(EnvironmentTest, can_get_wave_elevation_with_test_data_full_example)

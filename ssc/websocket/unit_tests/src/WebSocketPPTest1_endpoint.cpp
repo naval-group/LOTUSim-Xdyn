@@ -1,5 +1,3 @@
-#include <iostream>
-#include <sstream>
 
 #include <gtest/gtest.h>
 #include <websocketpp/config/asio_no_tls.hpp>

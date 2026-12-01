@@ -6,7 +6,6 @@
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/servers/SimulationServerObserver.hpp"
 #include "xdyn/simulator_api/simulator_api.hpp"
-#include "xdyn/yaml_parser/parse_output.hpp"
 
 SimulationServerObserverTest::SimulationServerObserverTest()
     : a(ssc::random_data_generator::DataGenerator(7926843))

@@ -10,7 +10,6 @@
 #include <fstream>
 #include <iostream>
 
-#include "ssc/macros/test_macros.hpp"
 #include "ssc/text_file_reader/TextFileReader.hpp"
 #include "ssc/text_file_reader/TextFileReaderException.hpp"
 

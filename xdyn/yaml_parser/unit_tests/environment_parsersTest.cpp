@@ -19,7 +19,6 @@
 constexpr double DEG = 180. / PI;
 
 #include <fstream>
-#include <sstream>
 
 static const YamlWaveModel& shared_yaml()
 {

@@ -22,7 +22,6 @@
 #include "xdyn/grpc/ToGRPC.hpp"
 #include "xdyn/grpc/grpc_error_outputter.hpp"
 #include "xdyn/hydro_db/HydroDBParser.hpp"
-#include "xdyn/yaml_parser/parse_unit_value.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"
 
 template <>

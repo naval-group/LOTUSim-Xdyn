@@ -8,7 +8,6 @@
 #include "xdyn/wave_models/DiracSpectralDensity.hpp"
 
 #include <cmath>
-#include <sstream>
 
 #include "xdyn/exceptions/InvalidInputException.hpp"
 

@@ -8,12 +8,9 @@
 #include "ssc/interpolation/SplineVariableStep.hpp"
 
 #include <algorithm>
-#include <list>
 #include <memory>
 #include <sstream>
 
-#include "ssc/interpolation/PiecewiseConstantVariableStep.hpp"
-#include "ssc/interpolation/SplinesException.hpp"
 #include "ssc/interpolation/cubspl.h"
 
 using namespace ssc::interpolation;

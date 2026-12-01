@@ -18,9 +18,7 @@
 #include "wave_grpc.grpc.pb.h"
 #include "wave_types.grpc.pb.h"
 #include "xdyn/exceptions/GRPCError.hpp"
-#include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/input/YamlGRPC.hpp"
-#include "xdyn/wave_models/discretize.hpp"
 
 class SurfaceElevationFromGRPC::Impl {
 public:

@@ -8,7 +8,6 @@
 #include "xdyn/mesh/mesh_manipulations.hpp"
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
-#include "xdyn/exceptions/MeshException.hpp"
 
 double area(
     const Matrix3x& M,  //!< Matrix containing (amongst others), the points of interest

@@ -6,10 +6,6 @@
  */
 #include "xdyn/servers/ModelExchangeServiceImpl.hpp"
 
-#include <cmath>
-#include <sstream>
-#include <tuple>
-
 #include "xdyn/cli/ErrorReporter.hpp"
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/input/YamlSimServerInputs.hpp"

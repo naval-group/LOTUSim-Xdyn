@@ -1,6 +1,5 @@
 #include "xdyn/observers/Hdf5WaveSpectrumObserver.hpp"
 
-#include <cmath>
 #include <iomanip>
 #include <iostream>
 #include <sstream>

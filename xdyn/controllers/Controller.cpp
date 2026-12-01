@@ -7,8 +7,6 @@
 
 #include "xdyn/controllers/Controller.hpp"
 
-#include "xdyn/exceptions/InvalidInputException.hpp"
-
 Controller::Controller(const double date_of_first_call_, const double dt, const std::string& name_)
     : ssc::solver::DiscreteSystem(date_of_first_call_, dt), name(name_)
 {

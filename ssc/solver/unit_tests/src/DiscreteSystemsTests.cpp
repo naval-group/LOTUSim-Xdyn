@@ -7,9 +7,6 @@
 
 #include "ssc/solver/unit_tests/inc/DiscreteSystemsTests.hpp"
 
-#include <functional>
-#include <sstream>
-
 #include <boost/numeric/odeint/stepper/euler.hpp>
 #include <boost/numeric/odeint/stepper/runge_kutta4.hpp>
 

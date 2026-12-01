@@ -10,7 +10,6 @@
 #include "ssc/kinematics.hpp"
 
 #include "xdyn/core/Observer.hpp"
-#include "xdyn/core/update_kinematics.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 
 #define SQUARE(x) ((x) * (x))

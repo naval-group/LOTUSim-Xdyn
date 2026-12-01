@@ -1,4 +1,3 @@
-#include "xdyn/observers/Hdf5WaveObserver.hpp"
 #include "xdyn/observers/Hdf5WaveObserverBuilder.hpp"
 #include "xdyn/observers/unit_tests/Hdf5WaveObserverTest.hpp"
 

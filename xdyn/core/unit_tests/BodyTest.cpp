@@ -14,7 +14,6 @@
 #include "xdyn/core/EnvironmentAndFrames.hpp"
 #include "xdyn/core/State.hpp"
 #include "xdyn/core/unit_tests/BodyBuilderTest.hpp"
-#include "xdyn/yaml_parser/SimulatorYamlParser.hpp"
 #define PI M_PI
 
 static const BodyPtr& shared_body()

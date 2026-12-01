@@ -1,7 +1,6 @@
 #include "xdyn/observers/Hdf5WaveObserver.hpp"
 
 #include <memory>
-#include <vector>
 
 #include <eigen3-hdf5.hpp>
 

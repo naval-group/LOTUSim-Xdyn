@@ -2,7 +2,6 @@
 
 #include <cmath>
 #include <cstddef>
-#include <iostream>
 #include <random>
 
 constexpr int MAX_RAND_INT = 2147483647;

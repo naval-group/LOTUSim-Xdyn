@@ -15,7 +15,6 @@
 #include "xdyn/mesh/stl_reader.hpp"
 #include "xdyn/yaml_parser/SimulatorYamlParser.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
-#include "xdyn/yaml_parser/yaml_compat.h"
 
 static const BodyPtr& shared_body()
 {

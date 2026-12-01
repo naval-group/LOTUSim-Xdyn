@@ -7,9 +7,6 @@
 
 #include "ssc/solver/unit_tests/inc/ODEintTests.hpp"
 
-#include <functional>
-#include <sstream>
-
 #include <boost/numeric/odeint/stepper/euler.hpp>
 #include <boost/numeric/odeint/stepper/runge_kutta4.hpp>
 #include <boost/numeric/odeint/stepper/runge_kutta_cash_karp54.hpp>

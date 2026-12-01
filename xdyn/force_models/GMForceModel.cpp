@@ -14,7 +14,6 @@
 #include "xdyn/force_models/ExactHydrostaticForceModel.hpp"
 #include "xdyn/force_models/FastHydrostaticForceModel.hpp"
 #include "xdyn/force_models/calculate_gz.hpp"
-#include "xdyn/yaml_parser/environment_parsers.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"
 

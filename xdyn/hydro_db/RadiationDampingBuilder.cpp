@@ -14,7 +14,6 @@
 #include "ssc/integrate.hpp"
 #include "ssc/interpolation.hpp"
 
-#include "xdyn/core/History.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 using InterpolatorPtr = std::shared_ptr<ssc::interpolation::Interpolator>;
 

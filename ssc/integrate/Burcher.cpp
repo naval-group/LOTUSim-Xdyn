@@ -11,8 +11,6 @@
 
 #include <boost/math/special_functions/sinc.hpp>
 
-#include "ssc/macros/test_macros.hpp"
-
 ssc::integrate::Burcher::Burcher() : tau(0) {}
 
 ssc::integrate::Burcher::Burcher(const Function& f) : Integrator(f), tau(0) {}

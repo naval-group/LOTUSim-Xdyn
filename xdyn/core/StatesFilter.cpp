@@ -2,7 +2,6 @@
 
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/History.hpp"
-#include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlBody.hpp"
 

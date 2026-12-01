@@ -6,13 +6,11 @@
  */
 #include "xdyn/hydro_db/HDBParser.hpp"
 
-#include <algorithm>
 #include <cmath>
 #include <functional>
 #include <limits>
 #include <list>
 #include <set>
-#include <sstream>
 
 #include <boost/algorithm/string/predicate.hpp>
 #include <boost/variant.hpp>

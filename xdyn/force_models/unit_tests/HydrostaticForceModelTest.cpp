@@ -15,7 +15,6 @@
 #include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
 #include "xdyn/force_models/ExactHydrostaticForceModel.hpp"
 #include "xdyn/force_models/FastHydrostaticForceModel.hpp"
-#include "xdyn/mesh/MeshIntersector.hpp"
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"
 #include "xdyn/wave_models/DefaultSurfaceElevation.hpp"
 

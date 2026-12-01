@@ -14,7 +14,6 @@
 
 #include "xdyn/core/BodyBuilder.hpp"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
-#include "xdyn/core/unit_tests/generate_body_for_tests.hpp"
 #include "xdyn/core/unit_tests/test_data.hpp"
 #include "xdyn/force_models/ConstantForceModel.hpp"
 #include "xdyn/mesh/unit_tests/TriMeshTestData.hpp"
