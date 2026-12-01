@@ -8,7 +8,7 @@
 #pragma once
 
 #include <cmath>
-#include <iterator>  // std::distance
+#include <iterator>
 
 #include <boost/iterator/counting_iterator.hpp>
 

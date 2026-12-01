@@ -1,7 +1,7 @@
 #include "ssc/random_data_generator/DataGenerator.hpp"
 
 #include <cmath>
-#include <cstddef>  // size_t
+#include <cstddef>
 #include <iostream>
 #include <random>
 

@@ -7,7 +7,7 @@
 
 #include "ssc/solver/unit_tests/inc/DiscreteSystemsTests.hpp"
 
-#include <functional>  // Otherwise CLang issues an error (bind.hpp:36:14: error: ‘std::bind’ has not been declared)
+#include <functional>
 #include <sstream>
 
 #include <boost/numeric/odeint/stepper/euler.hpp>

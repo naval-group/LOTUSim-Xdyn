@@ -8,7 +8,7 @@
 #include "xdyn/cli/parse_XdynCommandLineArguments.hpp"
 
 #include <algorithm>
-#include <cstdlib>  // EXIT_FAILURE, EXIT_SUCCESS
+#include <cstdlib>
 #include <iostream>
 
 #include <boost_program_options_descriptions/OptionPrinter.hpp>

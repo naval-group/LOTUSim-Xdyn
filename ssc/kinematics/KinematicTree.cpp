@@ -7,7 +7,7 @@
 
 #include "ssc/kinematics/KinematicTree.hpp"
 
-#include <algorithm>  // std::reverse
+#include <algorithm>
 #include <map>
 
 #include <boost/graph/adjacency_list.hpp>

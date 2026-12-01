@@ -7,10 +7,10 @@
 
 #pragma once
 
-#include <cstdlib>  // size_t
+#include <cstdlib>
 #include <map>
 #include <set>
-#include <utility>  // std::pair
+#include <utility>
 #include <vector>
 
 #include <Eigen/Dense>

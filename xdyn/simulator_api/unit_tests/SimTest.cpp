@@ -9,7 +9,7 @@
 #include <cmath>
 #include <fstream>
 
-#include <boost/algorithm/string.hpp>  // replace in string
+#include <boost/algorithm/string.hpp>
 
 #include "ssc/data_source.hpp"
 #include "ssc/solver/solve.hpp"

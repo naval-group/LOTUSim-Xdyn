@@ -1,6 +1,6 @@
 #include "xdyn/controllers/TempFile.hpp"
 
-#include <cstdlib>  // For mkstemp
+#include <cstdlib>
 
 /**
  * @brief Generate a temporary file and return its name

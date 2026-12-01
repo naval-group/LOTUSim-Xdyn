@@ -6,7 +6,7 @@
  */
 #include "xdyn/hydro_db/RadiationDampingBuilder.hpp"
 
-#include <algorithm>  // std::reverse
+#include <algorithm>
 #include <memory>
 
 #include <boost/math/tools/roots.hpp>

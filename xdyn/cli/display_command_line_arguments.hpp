@@ -7,7 +7,7 @@
 
 #pragma once
 
-#include <fstream>  // std::cout
+#include <fstream>
 #include <string>
 
 struct BooleanArguments {

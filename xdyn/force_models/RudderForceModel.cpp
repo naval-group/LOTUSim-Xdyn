@@ -15,7 +15,7 @@
 #include "xdyn/yaml_parser/yaml_compat.h"
 #define PI M_PI
 
-#include <algorithm>  // for std::max used in get_force
+#include <algorithm>
 
 std::string RudderForceModel::model_name()
 {

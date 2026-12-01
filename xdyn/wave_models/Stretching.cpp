@@ -7,7 +7,7 @@
 
 #include "xdyn/wave_models/Stretching.hpp"
 
-#include <cmath>  // For isnan
+#include <cmath>
 
 #include "ssc/macros.hpp"
 

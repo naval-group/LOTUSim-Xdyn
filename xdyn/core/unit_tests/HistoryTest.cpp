@@ -7,8 +7,8 @@
 
 #include "xdyn/core/unit_tests/HistoryTest.hpp"
 
-#include <algorithm>  // std::transform
-#include <numeric>    // std::partial_sum
+#include <algorithm>
+#include <numeric>
 
 #include "xdyn/core/History.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"

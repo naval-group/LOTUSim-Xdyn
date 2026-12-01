@@ -8,7 +8,6 @@
 #include "xdyn/grpc/GRPCForceModel.hpp"
 
 #include <memory>
-#include <memory>  // std::make_shared
 #include <vector>
 
 #include "ssc/kinematics.hpp"

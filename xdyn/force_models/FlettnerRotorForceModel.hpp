@@ -1,9 +1,9 @@
 #pragma once
 
 #include <map>
-#include <memory>  // std::unique_ptr
+#include <memory>
 #include <string>
-#include <utility>  // std::pair
+#include <utility>
 #include <vector>
 
 #include <Eigen/Dense>

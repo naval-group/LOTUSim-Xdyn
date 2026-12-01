@@ -7,7 +7,7 @@
 
 #include "ssc/interpolation/SplineVariableStep.hpp"
 
-#include <algorithm>  //std::sort
+#include <algorithm>
 #include <list>
 #include <memory>
 #include <sstream>

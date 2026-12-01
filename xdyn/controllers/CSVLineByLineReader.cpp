@@ -1,7 +1,7 @@
 #include "xdyn/controllers/CSVLineByLineReader.hpp"
 
 #include <cerrno>
-#include <limits>  // For float min , float max
+#include <limits>
 #include <map>
 
 #include "xdyn/controllers/CSVController.hpp"

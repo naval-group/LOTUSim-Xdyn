@@ -18,9 +18,9 @@
 #include "xdyn/wave_models/WaveSpectralDensity.hpp"
 #define PI M_PI
 #include <algorithm>
-#include <cmath>  // For isnan
+#include <cmath>
 #include <list>
-#include <utility>  //std::pair
+#include <utility>
 
 DiscreteDirectionalWaveSpectrum common(
     const WaveSpectralDensity& S,       //!< Frequency spectrum

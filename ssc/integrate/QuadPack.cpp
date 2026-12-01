@@ -7,7 +7,7 @@
 
 #include "ssc/integrate/QuadPack.hpp"
 
-#include <iostream>  // For cerr
+#include <iostream>
 
 #include "ssc/exception_handling/Exception.hpp"
 
