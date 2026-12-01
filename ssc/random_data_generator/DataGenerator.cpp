@@ -8,13 +8,6 @@
 
 constexpr int MAX_RAND_INT = 2147483647;
 
-#if defined(_MSC_VER)
-    /* Microsoft Visual Studio. --------------------------------- */
-    #include <float.h>  // _isnan
-    #define isnan _isnan
-    #define NAN 0x7F800001
-#endif
-
 #if defined(__MINGW32__)
     /*
     With MinGW and GCC, isnan macro is creating some compilation problems

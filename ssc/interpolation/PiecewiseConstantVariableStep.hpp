@@ -12,10 +12,6 @@
 #include "ssc/exception_handling/Exception.hpp"
 #include "ssc/interpolation/VariableStepInterpolation.hpp"
 
-#if defined(_MSC_VER)
-    #define __PRETTY_FUNCTION__ __FUNCSIG__
-#endif
-
 namespace ssc {
 namespace interpolation {
 class PiecewiseConstantVariableStepException : public ::ssc::exception_handling::Exception {

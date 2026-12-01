@@ -11,11 +11,6 @@ constexpr int GET_A_MAX_STRING_LENGTH = 17;
 #include <string>
 #include <vector>
 
-#if defined(_MSC_VER)
-    /* Microsoft Visual Studio. --------------------------------- */
-    #define not !
-#endif
-
 namespace ssc {
 namespace random_data_generator {
 
@@ -114,35 +109,17 @@ public:
 
     T operator()(void)
     {
-#if defined(_MSC_VER) /* Microsoft Visual Studio bullshit */
-        return msvc_bullshit();
-#else
-        T tmp = get();
-        min_bound = get_min_bound<T>();
-        max_bound = get_max_bound<T>();
-        negated = false;
-        return tmp;
-#endif
-    }
-#if defined(_MSC_VER) /* Microsoft Visual Studio bullshit */
-    T msvc_bullshit()
-    {
         T tmp = get();
         min_bound = get_min_bound<T>();
         max_bound = get_max_bound<T>();
         negated = false;
         return tmp;
     }
-#endif
 
     operator T()  // NOLINT(google-explicit-constructor): a.random<double>() reads as the double it
                   // generates
     {
-#if defined(_MSC_VER) /* Microsoft Visual Studio bullshit */
-        return msvc_bullshit();
-#else
         return this->operator()();
-#endif
     }
 
     TypedScalarDataGenerator& greater_than(const T& t)
@@ -232,11 +209,7 @@ private:
         TypedScalarDataGenerator<T> r = random<T>();
         for (size_t i = 0; i < size; ++i) {
             r.between(min_bound, max_bound).outside(forbidden_min, forbidden_max);
-#if defined(_MSC_VER) /* Microsoft Visual Studio bullshit */
-            ret.push_back(random<T>().msvc_bullshit());
-#else
             ret.push_back((T)r);
-#endif
         }
         return ret;
     }

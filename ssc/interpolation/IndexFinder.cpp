@@ -13,10 +13,6 @@
 
 using namespace ssc::interpolation;
 
-#if defined(_MSC_VER)
-    #define __PRETTY_FUNCTION__ __FUNCSIG__
-#endif
-
 void IndexFinder::check_x_is_strictly_increasing(const std::vector<double>& x)
 {
     for (size_t i = 1; i < (size_t)n; ++i) {
