@@ -4,6 +4,8 @@
 
 #include <grpcpp/grpcpp.h>
 
+#include "xdyn/exceptions/Diagnostic.hpp"
+
 gRPCProtoBufServer::gRPCProtoBufServer(const std::shared_ptr<grpc::Service>& handler_)
     : handler(handler_)
 {
@@ -18,7 +20,7 @@ void gRPCProtoBufServer::start(const short unsigned int port)
     builder.AddListeningPort(server_address, grpc::InsecureServerCredentials());
     builder.RegisterService(handler.get());
     std::unique_ptr<grpc::Server> server(builder.BuildAndStart());
-    std::cout << "gRPC server listening on " << server_address << std::endl;
+    xdyn::info("gRPC server listening on " + server_address);
     server->Wait();
-    std::cout << std::endl << "Gracefully stopping the gRPC server..." << std::endl;
+    xdyn::info("Gracefully stopping the gRPC server...");
 }

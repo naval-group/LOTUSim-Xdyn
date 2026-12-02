@@ -2,7 +2,6 @@
 Unit test for HydroPolarForceModel
 """
 import io
-import re
 import unittest
 from contextlib import redirect_stderr
 
@@ -384,8 +383,7 @@ class HydroPolarForceModelTest(unittest.TestCase):
         buf = io.StringIO()
         with redirect_stderr(buf):
             HydroPolarForceModel(data, "body", env)
-        expected_regex = "WARNING: In hydrodynamic polar force model 'test', you provided a maximum angle of attack higher than 180deg. All values over 180deg will be ignored"
-        self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+        self.assertIn("Warning: hydrodynamic polar 'test' maximum angle of attack", buf.getvalue())
 
         # The minimum value for AoA is between -180° and 0°
         data.angle_of_attack = [
@@ -430,8 +428,7 @@ class HydroPolarForceModelTest(unittest.TestCase):
         buf = io.StringIO()
         with redirect_stderr(buf):
             HydroPolarForceModel(data, "body", env)
-        expected_msg = "WARNING: In hydrodynamic polar force model 'test', you provided a minimum angle of attack between -180deg and 0deg. Symmetry will be assumed and values under 0deg will be ignored."
-        self.assertTrue(expected_msg in buf.getvalue(), buf.getvalue())
+        self.assertIn("Warning: hydrodynamic polar 'test' minimum angle of attack", buf.getvalue())
 
         # The minimum value for AWA is under -180°
         data.angle_of_attack = [
@@ -479,8 +476,7 @@ class HydroPolarForceModelTest(unittest.TestCase):
         buf = io.StringIO()
         with redirect_stderr(buf):
             HydroPolarForceModel(data, "body", env)
-        expected_msg = "WARNING: In hydrodynamic polar force model 'test', you provided a minimum angle of attack lower than -180deg. All values under -180deg will be ignored."
-        self.assertTrue(expected_msg in buf.getvalue(), buf.getvalue())
+        self.assertIn("Warning: hydrodynamic polar 'test' minimum angle of attack", buf.getvalue())
 
     def test_should_throw_if_empty_angle_vector(self):
         data = HydroPolarForceModelInput()
@@ -604,8 +600,7 @@ class HydroPolarForceModelTest(unittest.TestCase):
         buf = io.StringIO()
         with redirect_stderr(buf):
             wrench = force_model.get_force(states, 0, env)
-        expected_msg = "WARNING: In hydrodynamic polar force model 'test', the calculation point is outside of the water (z = -5). In consequence, no force is being applied by this model."
-        self.assertTrue(expected_msg in buf.getvalue(), buf.getvalue())
+        self.assertIn("Warning: hydrodynamic polar 'test' out of the water", buf.getvalue())
         assert_is_almost_zero = lambda x: self.assertAlmostEqual(x, 0.0, delta=1e-12)
         assert_is_almost_zero(wrench.X())
         assert_is_almost_zero(wrench.Y())

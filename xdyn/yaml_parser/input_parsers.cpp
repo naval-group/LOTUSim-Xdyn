@@ -7,8 +7,9 @@
 
 #include "xdyn/yaml_parser/input_parsers.hpp"
 
-#include <iostream>
+#include <sstream>
 
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"
@@ -223,12 +224,10 @@ void operator>>(const YAML::Node& node, YamlDynamics& d)
                 InvalidInputException,
                 "In node '" << rb_buoyancy << "': " << e.get_message());
         }
-        std::cout
-            << "Using key '" << rb_buoyancy
-            << "' is not recommended, as it is considered as the matrix expressed at center of gravity."
-            << std::endl;
-        std::cout << "Please replace key '" << rb_buoyancy << "' with key '" << rb_gravity << "'."
-                  << std::endl;
+        xdyn::warn(
+            "key '" + rb_buoyancy + "'",
+            "it is read as the matrix at the centre of gravity: replace it with '" + rb_gravity +
+                "'.");
     }
     if (node[am_gravity]) {
         try {
@@ -256,12 +255,10 @@ void operator>>(const YAML::Node& node, YamlDynamics& d)
                 InvalidInputException,
                 "In node '" << am_buoyancy << "': " << e.get_message());
         }
-        std::cout
-            << "Using key '" << am_buoyancy
-            << "' is not recommended, as it is considered as the matrix expressed at center of gravity."
-            << std::endl;
-        std::cout << "Please replace key '" << am_buoyancy << "' with key '" << am_gravity << "'."
-                  << std::endl;
+        xdyn::warn(
+            "key '" + am_buoyancy + "'",
+            "it is read as the matrix at the centre of gravity: replace it with '" + am_gravity +
+                "'.");
     }
     node["hydrodynamic forces calculation point in body frame"] >>
         d.hydrodynamic_forces_calculation_point_in_body_frame;

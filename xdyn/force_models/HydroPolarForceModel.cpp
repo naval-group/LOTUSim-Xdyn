@@ -2,11 +2,12 @@
 
 #include <algorithm>
 #include <cmath>
-#include <iostream>
 #include <memory>
+#include <sstream>
 
 #include "ssc/kinematics.hpp"
 
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
@@ -64,30 +65,27 @@ HydroPolarForceModel::HydroPolarForceModel(
             "Angle of attack must be provided from either -180° or 0deg (symmetry) to 180deg.");
     }
     if (max_alpha > M_PI + eps) {
-        std::cerr
-            << "WARNING: In hydrodynamic polar force model '" << name
-            << "', you provided a maximum angle of attack higher than 180deg. All values over 180deg will be ignored."
-            << std::endl;
+        xdyn::warn(
+            "hydrodynamic polar '" + name + "' maximum angle of attack",
+            "the maximum angle of attack is higher than 180deg. All values over 180deg will be ignored.");
     }
     if (min_alpha > -eps) {
         // min_alpha is close to 0
         symmetry = true;
     } else if (min_alpha > -M_PI + eps) {
         // min_alpha is between -pi and 0 (but not close enough to either)
-        std::cerr
-            << "WARNING: In hydrodynamic polar force model '" << name
-            << "', you provided a minimum angle of attack between -180deg and 0deg. Symmetry will be assumed and values under 0deg will be ignored."
-            << std::endl;
+        xdyn::warn(
+            "hydrodynamic polar '" + name + "' minimum angle of attack",
+            "the minimum angle of attack is between -180deg and 0deg. Symmetry will be assumed and values under 0deg will be ignored.");
         symmetry = true;
     } else if (min_alpha > -M_PI - eps) {
         // min_alpha is close to -pi
         symmetry = false;
     } else {
         // min_alpha is under -pi (but not close enough)
-        std::cerr
-            << "WARNING: In hydrodynamic polar force model '" << name
-            << "', you provided a minimum angle of attack lower than -180deg. All values under -180deg will be ignored."
-            << std::endl;
+        xdyn::warn(
+            "hydrodynamic polar '" + name + "' minimum angle of attack",
+            "the minimum angle of attack is lower than -180deg. All values under -180deg will be ignored.");
         symmetry = false;
     }
     Cl = std::make_unique<ssc::interpolation::SplineVariableStep>(
@@ -197,10 +195,10 @@ Wrench HydroPolarForceModel::get_force(
     Wrench ret(ssc::kinematics::Point(name, 0, 0, 0), name);
     // NED z points down, so the calculation point is submerged when it lies below the free surface
     if (foil_position_in_ned(2) < water_surface_height) {
-        std::cerr << "WARNING: In hydrodynamic polar force model '" << name
-                  << "', the calculation point is outside of the water (z = "
-                  << foil_position_in_ned(2)
-                  << "). In consequence, no force is being applied by this model." << std::endl;
+        std::stringstream ss;
+        ss << "the calculation point is out of the water (z = " << foil_position_in_ned(2)
+           << "), so this model applies no force.";
+        xdyn::warn("hydrodynamic polar '" + name + "' out of the water", ss.str());
         return ret;
     }
     const double alpha_prime = (symmetry && alpha < 0) ? -alpha : alpha;

@@ -1,7 +1,7 @@
 #include "xdyn/force_models/FlettnerRotorForceModel.hpp"
 
 #include <cmath>
-#include <iostream>
+#include <sstream>
 #include <string>
 
 #include <Eigen/Dense>
@@ -11,6 +11,7 @@
 
 #include "xdyn/core/BodyStates.hpp"
 #include "xdyn/core/ForceModel.hpp"
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"
@@ -82,14 +83,16 @@ Wrench FlettnerRotorForceModel::get_force(
     *spin_ratio = (rpm != 0. && U > 0.) ? std::abs(rpm * radius / U) : 0.;
     double sr_interp = *spin_ratio;
     if (sr_interp < sr_bounds.first) {
-        std::cerr << "Warning: spin ratio in Flettner rotor model '" << name
-                  << "' subceeds minimum tabulated value. Saturating at SR=" << sr_bounds.first
-                  << std::endl;
+        std::stringstream ss;
+        ss << "the spin ratio is below the minimum tabulated value. Saturating at SR="
+           << sr_bounds.first;
+        xdyn::warn("Flettner rotor '" + name + "' spin ratio", ss.str());
         sr_interp = sr_bounds.first;
     } else if (sr_interp > sr_bounds.second) {
-        std::cerr << "Warning: spin ratio in Flettner rotor model '" << name
-                  << "' exceeds maximum tabulated value. Saturating at SR=" << sr_bounds.second
-                  << std::endl;
+        std::stringstream ss;
+        ss << "the spin ratio exceeds the maximum tabulated value. Saturating at SR="
+           << sr_bounds.second;
+        xdyn::warn("Flettner rotor '" + name + "' spin ratio", ss.str());
         sr_interp = sr_bounds.second;
     }
     const double rho = env.get_rho_air();

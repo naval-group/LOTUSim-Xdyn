@@ -7,11 +7,12 @@
 
 #include "xdyn/force_models/ResistanceCurveForceModel.hpp"
 
-#include <iostream>
+#include <sstream>
 
 #include "ssc/interpolation.hpp"
 
 #include "xdyn/core/Body.hpp"
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
 
 std::string ResistanceCurveForceModel::model_name()
@@ -30,12 +31,12 @@ public:
 
     double get_resistance(const double Va)
     {
-        if (Va < vmin)
-            std::cerr << "Warning: resistance curve is tabulated from " << vmin
-                      << " m/s, but received Va = " << Va << " m/s" << std::endl;
-        if (Va > vmax)
-            std::cerr << "Warning: resistance curve is tabulated up to " << vmax
-                      << " m/s, but received Va = " << Va << " m/s" << std::endl;
+        if (Va < vmin or Va > vmax) {
+            std::stringstream ss;
+            ss << "tabulated from " << vmin << " m/s to " << vmax
+               << " m/s, but received Va = " << Va << " m/s";
+            xdyn::warn("resistance curve", ss.str());
+        }
         return S.f(Va);
     }
 

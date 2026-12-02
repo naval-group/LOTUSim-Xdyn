@@ -2,7 +2,6 @@
 Unit test for WageningenControlledForceModel
 """
 import io
-import re
 import unittest
 from contextlib import redirect_stderr
 
@@ -132,8 +131,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(0, 0.5),
                     J=self.random_double_between(0, 1.5),
                 )
-            expected_regex = "Invalid pitch/diameter ratio P/D received: expected 0.5 <= P/D <= 1.4 but got P_D=.*"
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' pitch/diameter ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -143,8 +141,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(1.4, 10),
                     J=self.random_double_between(0, 1.5),
                 )
-            expected_regex = "Invalid pitch/diameter ratio P/D received: expected 0.5 <= P/D <= 1.4 but got P_D=.*"
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' pitch/diameter ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -154,8 +151,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.rng.random_double().outside(0.5, 1.4)(),
                     J=self.random_double_between(0, 1.5),
                 )
-            expected_regex = "Invalid pitch/diameter ratio P/D received: expected 0.5 <= P/D <= 1.4 but got P_D=.*"
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' pitch/diameter ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -179,8 +175,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(0.5, 1.4),
                     J=self.rng.random_double().no().greater_than(0)(),
                 )
-            expected_regex = r"Warning: Wageningen model used outside of its domain. Maybe n is too small\? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J=.*. Saturating at 0 to continue simulation."
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' advance ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -190,8 +185,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(0.5, 1.4),
                     J=self.rng.random_double().no().greater_than(0)(),
                 )
-            expected_regex = r"Warning: Wageningen model used outside of its domain. Maybe n is too small\? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J=.*. Saturating at 0 to continue simulation."
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' advance ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -201,8 +195,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(0.5, 1.4),
                     J=self.random_double_between(1.5, 15),
                 )
-            expected_regex = r"Warning: Wageningen model used outside of its domain. Maybe n is too small\? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J=.*. Saturating at 1.5 to continue simulation."
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' advance ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -212,8 +205,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(0.5, 1.4),
                     J=self.rng.random_double().greater_than(1.5)(),
                 )
-            expected_regex = r"Warning: Wageningen model used outside of its domain. Maybe n is too small\? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J=.*. Saturating at 1.5 to continue simulation."
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' advance ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -238,8 +230,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(0, 0.5),
                     J=self.random_double_between(0, 1.5),
                 )
-            expected_regex = "Invalid pitch/diameter ratio P/D received: expected 0.5 <= P/D <= 1.4 but got P_D=.*"
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' pitch/diameter ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -249,8 +240,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(1.4, 10),
                     J=self.random_double_between(0, 1.5),
                 )
-            expected_regex = "Invalid pitch/diameter ratio P/D received: expected 0.5 <= P/D <= 1.4 but got P_D=.*"
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' pitch/diameter ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -260,8 +250,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.rng.random_double().outside(0.5, 1.4)(),
                     J=self.random_double_between(0, 1.5),
                 )
-            expected_regex = "Invalid pitch/diameter ratio P/D received: expected 0.5 <= P/D <= 1.4 but got P_D=.*"
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' pitch/diameter ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -285,8 +274,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(0.5, 1.4),
                     J=self.rng.random_double().no().greater_than(0)(),
                 )
-            expected_regex = r"Warning: Wageningen model used outside of its domain. Maybe n is too small\? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J=.*. Saturating at 0 to continue simulation."
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' advance ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -296,8 +284,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(0.5, 1.4),
                     J=self.random_double_between(1.5, 15),
                 )
-            expected_regex = r"Warning: Wageningen model used outside of its domain. Maybe n is too small\? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J=.*. Saturating at 1.5 to continue simulation."
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' advance ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -307,8 +294,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(0.5, 1.4),
                     J=self.rng.random_double().greater_than(1.5)(),
                 )
-            expected_regex = r"Warning: Wageningen model used outside of its domain. Maybe n is too small\? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J=.*. Saturating at 1.5 to continue simulation."
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' advance ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -318,8 +304,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
                     P_D=self.random_double_between(0.5, 1.4),
                     J=self.rng.random_double().greater_than(1.5)(),
                 )
-            expected_regex = r"Warning: Wageningen model used outside of its domain. Maybe n is too small\? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J=.*. Saturating at 1.5 to continue simulation."
-            self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+            self.assertIn("Warning: Wageningen propeller 'port side propeller' advance ratio", buf.getvalue())
 
             buf = io.StringIO()
             with redirect_stderr(buf):
@@ -469,8 +454,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
         buf = io.StringIO()
         with redirect_stderr(buf):
             wrench = model.get_force(states, self.random_double_between(), env, commands)
-        expected_regex = r"Warning: Wageningen model used outside of its domain. Maybe n is too small\? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J=inf. Saturating at 1.5 to continue simulation."
-        self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+        self.assertIn("Warning: Wageningen propeller 'port side propeller' advance ratio", buf.getvalue())
         self.assertAlmostEqual(0, wrench.X(), delta=EPS)
         self.assertAlmostEqual(0, wrench.Y(), delta=EPS)
         self.assertAlmostEqual(0, wrench.Z(), delta=EPS)
@@ -489,8 +473,7 @@ class WageningenControlledForceModelTest(unittest.TestCase):
         buf = io.StringIO()
         with redirect_stderr(buf):
             wrench = model.get_force(states, self.random_double_between(), env, commands)
-        expected_regex = r"Warning: Wageningen model used outside of its domain. Maybe n is too small\? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J=.*. Saturating at 1.5 to continue simulation."
-        self.assertTrue(re.search(expected_regex, buf.getvalue()), buf.getvalue())
+        self.assertIn("Warning: Wageningen propeller 'port side propeller' advance ratio", buf.getvalue())
 
         self.assertAlmostEqual(0, wrench.X(), delta=EPS)
         self.assertAlmostEqual(0, wrench.Y(), delta=EPS)

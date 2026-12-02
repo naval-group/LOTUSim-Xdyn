@@ -1,9 +1,10 @@
 #include "xdyn/force_models/PhaseModuleRAOEvaluator.hpp"
 
 #include <algorithm>
-#include <iomanip>
+#include <sstream>
 
 #include "xdyn/core/EnvironmentAndFrames.hpp"
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 
 constexpr double TWOPI = 6.283185307179586232;
@@ -156,10 +157,10 @@ ssc::kinematics::Vector6d PhaseModuleRAOEvaluator::evaluate(
                             w((int)degree_of_freedom_idx) -=
                                 rao_amplitude * sin(-omega_t + k_x + theta + rao_phase);
                         } else {
-                            std::cerr
-                                << "WARNING: The encounter period Te=" << period
-                                << "s is negative. This wave component will produce no diffraction force."
-                                << std::endl;
+                            std::stringstream ss;
+                            ss << "the encounter period Te=" << period
+                               << " s is negative. This wave component will produce no diffraction force.";
+                            xdyn::warn("RAO negative encounter period", ss.str());
                         }
                     }
                 }
@@ -186,13 +187,12 @@ double PhaseModuleRAOEvaluator::get_interpolation_period(
         encounter_period = TWOPI / (wave_angular_frequency - Vs.dot(k));
         if (encounter_period > 0 && (encounter_period < rao_interpolator.period_bounds.first ||
                                      encounter_period > rao_interpolator.period_bounds.second)) {
-            std::cerr << std::setprecision(25);
-            std::cerr
-                << "WARNING: The encounter period Te=" << encounter_period
-                << " s is outside of the range [" << rao_interpolator.period_bounds.first << ","
-                << rao_interpolator.period_bounds.second
-                << "]s provided in the HDB file. The response will be interpolated outside the bounds."
-                << std::endl;
+            std::stringstream ss;
+            ss << "the encounter period Te=" << encounter_period << " s is outside the range ["
+               << rao_interpolator.period_bounds.first << ","
+               << rao_interpolator.period_bounds.second
+               << "] s of the HDB file. The response will be interpolated outside the bounds.";
+            xdyn::warn("RAO encounter period", ss.str());
         }
     } else {
         encounter_period = TWOPI / wave_angular_frequency;

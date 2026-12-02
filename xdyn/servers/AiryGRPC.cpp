@@ -1,6 +1,5 @@
 #include "xdyn/servers/AiryGRPC.hpp"
 
-#include <iostream>
 #include <string>
 #include <vector>
 
@@ -11,6 +10,7 @@
 #include "wave_types.grpc.pb.h"
 #include "wave_types.pb.h"
 #include "xdyn/core/EnvironmentAndFrames.hpp"
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/grpc/ToGRPCCommon.hpp"
 
 using grpc::Server;
@@ -39,8 +39,7 @@ public:
     {
         const std::function<void()> f = [this, &request]() {
             const std::string& yaml_data(request->parameters());
-            std::cout << "Receiving this input YAML:" << std::endl;
-            std::cout << yaml_data << std::endl;
+            xdyn::info("Receiving this input YAML:\n" + yaml_data);
             this->env = get_environment_for_wave_queries(yaml_data);
         };
         return run_and_report_errors_as_gRPC_status(f);
@@ -147,6 +146,6 @@ void run_xdyn_airy_server(const EnvironmentAndFrames& env, const short unsigned 
     builder.AddListeningPort(server_address, grpc::InsecureServerCredentials());
     builder.RegisterService(&service);
     std::unique_ptr<Server> server(builder.BuildAndStart());
-    std::cout << "Server listening on " << server_address << std::endl;
+    xdyn::info("Server listening on " + server_address);
     server->Wait();
 }

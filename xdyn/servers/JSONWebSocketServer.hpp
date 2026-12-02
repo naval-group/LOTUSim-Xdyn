@@ -1,7 +1,6 @@
 #pragma once
 
 #include <chrono>
-#include <iostream>
 #include <memory>
 #include <thread>
 // For handling Ctrl+C
@@ -15,6 +14,7 @@
 #include "ssc/macros.hpp"
 #include "ssc/websocket.hpp"
 
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/servers/JSONSerializer.hpp"
 #include "xdyn/simulator_api/ErrorReporter.hpp"
 
@@ -25,7 +25,6 @@ static volatile sig_atomic_t stop;
 constexpr int WEBSOCKET_PORT = 1234;
 #include <cstdio>
 #include <ctime>
-#include <iostream>
 #include <string>
 
 std::string current_date_time();
@@ -46,15 +45,16 @@ public:
 
     void start(const std::string& address, const short unsigned int port, const bool debug)
     {
-        std::cout << "Starting websocket server on " << address << ":" << port
-                  << " (press Ctrl+C to terminate)" << std::endl;
+        xdyn::info(
+            "Starting websocket server on " + address + ":" + std::to_string(port) +
+            " (press Ctrl+C to terminate)");
         std::shared_ptr<ssc::websocket::Server> w =
             std::make_shared<ssc::websocket::Server>(handler, port, debug);
         signal(SIGINT, stop_simulation);
         while (!stop) {
             std::this_thread::sleep_for(std::chrono::milliseconds(500));
         }
-        std::cout << std::endl << "Gracefully stopping the websocket server..." << std::endl;
+        xdyn::info("Gracefully stopping the websocket server...");
     }
 
 private:
@@ -74,13 +74,13 @@ private:
         {
             const std::string input_json = msg.get_payload();
             if (verbose) {
-                std::cout << current_date_time() << " Received: " << input_json << std::endl;
+                xdyn::info(current_date_time() + " Received: " + input_json);
             }
             const auto f = [&input_json, this, &msg]() {
                 SimServerInputs server_inputs(deserialize(input_json), sim_server.get_Tmax());
                 const std::string output_json = serialize(sim_server.handle(server_inputs));
                 if (verbose) {
-                    std::cout << current_date_time() << " Sending: " << output_json << std::endl;
+                    xdyn::info(current_date_time() + " Sending: " + output_json);
                 }
                 msg.send_text(output_json);
             };

@@ -161,7 +161,7 @@ TEST_F(mesh_manipulationsTest, issue_an_error_message_if_too_many_inward_facing_
     std::cerr.rdbuf(orig);
     // Run test assertions after to avoid segfaults if test assertions fail
     ASSERT_EQ(
-        "Warning: 4 facets seem oriented inwards (body) while 8 facets seem oriented outwards (fluid). Please check that all the facet normals in your mesh are oriented outwards (fluid).\n",
+        "Warning: mesh: 4 facets seem oriented inwards (body) while 8 facets seem oriented outwards (fluid). Please check that all the facet normals in your mesh are oriented outwards (fluid).\n",
         error.str());
     ASSERT_TRUE(inwards);
 }
