@@ -31,7 +31,7 @@ void ErrorReporter::run_and_report_errors(const std::function<void(void)>& f)
     } catch (const TextFileReaderException& e) {
         invalid_input(e.get_message());
     } catch (const InternalErrorException& e) {
-        internal_error(e.what());
+        internal_error(e.get_message() + "\nat " + e.location());
     } catch (const MeshException& e) {
         invalid_input(
             std::string("A problem was detected with the STL file (mesh): ") + e.get_message() +
@@ -62,7 +62,8 @@ void ErrorReporter::run_and_report_errors(const std::function<void(void)>& f)
             "\n");
     } catch (ssc::exception_handling::Exception& e) {
         internal_error(
-            std::string("The following problem was detected:\n") + e.get_message() + "\n");
+            std::string("The following problem was detected:\n") + e.get_message() + "\nat " +
+            e.location() + "\n");
     } catch (const YAML::Exception& e) {
         std::stringstream s;
         s << "There is a syntax problem with the YAML";

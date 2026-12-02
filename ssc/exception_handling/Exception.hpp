@@ -14,12 +14,16 @@ public:
         const std::string& function,
         const unsigned int line);
 
-    const char* what() const throw() override;
+    const char* what() const noexcept override;
     std::string get_message() const;
+    // for developers: users see the message alone
+    std::string location() const;
 
 private:
-    std::string full_message;
-    std::string short_message;
+    std::string message;
+    std::string file;
+    std::string function;
+    unsigned int line;
 };
 }  // namespace exception_handling
 }  // namespace ssc

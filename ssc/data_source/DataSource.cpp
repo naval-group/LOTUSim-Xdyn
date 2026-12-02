@@ -15,14 +15,7 @@
 
 class CycleException : public ssc::data_source::DataSourceException {
 public:
-    CycleException(
-        const std::string& message,
-        const std::string& file,
-        const std::string& function,
-        const unsigned int line)
-        : DataSourceException(message, file, function, line)
-    {
-    }
+    using DataSourceException::DataSourceException;
 };
 
 ssc::data_source::DataSource::DataSource() : module_setting_signals("DataSource user", "") {}

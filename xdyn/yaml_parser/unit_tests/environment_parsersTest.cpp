@@ -224,16 +224,8 @@ TEST_F(environment_parsersTest, clearer_error_message_if_missing_unit_value)
     try {
         parse_waves(wave_yaml);
     } catch (const InvalidInputException& e) {
-        /*
-         * G++ and Intel Compiler do not produce the same result for macro __PRETTY_FUNCTION__
-         * There are some space differences in the result, (in front of & characters)
-         * Therefore, we use regex to check the result.
-         * Note: We do not use Google Test MatchesRegex, since it requires POSIX regex
-         * that is not shipped with Windows MXE cross platform build
-         * Thus, we use boost::regex!
-         */
         const boost::regex expected_regex(
-            "Error parsing section wave/spectra: In file .*/yaml_parser/environment_parsers.cpp, line [1-9][0-9]*, function void operator>>\\(const YAML::Node\\s*&, YamlStretching\\s*&\\): Error parsing wave stretching parameters \\('wave/spectra/stretching' section in the YAML file\\): In file .*yaml_parser/environment_parsers.cpp, line [1-9][0-9]*, function void operator>>\\(const YAML::Node\\s*&, YamlStretching\\s*&\\): Error parsing wave stretching parameters 'h': was expecting an object with fields 'unit' and 'value', e.g.:\n\th: \\{unit: 'm', value: 101\\}\nbut got the following error trying to parse it: yaml-cpp: error at line [0-9]+, column [0-9]+: operator\\[\\] call on a scalar \\(key: \"unit\"\\)");
+            "Error parsing section wave/spectra: Error parsing wave stretching parameters \\('wave/spectra/stretching' section in the YAML file\\): Error parsing wave stretching parameters 'h': was expecting an object with fields 'unit' and 'value', e.g.:\n\th: \\{unit: 'm', value: 101\\}\nbut got the following error trying to parse it: yaml-cpp: error at line [0-9]+, column [0-9]+: operator\\[\\] call on a scalar \\(key: \"unit\"\\)");
         ASSERT_TRUE(boost::regex_match(e.get_message(), expected_regex)) << e.get_message();
     }
     ASSERT_THROW(parse_waves(wave_yaml), InvalidInputException);
