@@ -6,11 +6,11 @@
 
 #include <algorithm>
 #include <cmath>
-#include <iostream>
 
 #include <stb_image.h>
 
 #include "xdyn/core/AssetPath.hpp"
+#include "xdyn/exceptions/InvalidInputException.hpp"
 
 Seabed::Seabed(const std::string& sea_bed_file)
     : width(), height(), xscale(1), yscale(1), zscale(1), xoffset(0), yoffset(0)
@@ -19,8 +19,10 @@ Seabed::Seabed(const std::string& sea_bed_file)
     int channels;
     unsigned char* img = stbi_load(seabed_path.c_str(), &width, &height, &channels, 1);
     if (!img) {
-        std::cerr << "Failed to load seabed image " << seabed_path << ": " << stbi_failure_reason()
-                  << std::endl;
+        THROW(
+            __PRETTY_FUNCTION__,
+            InvalidInputException,
+            "Unable to read the seabed image '" << seabed_path << "': " << stbi_failure_reason());
     }
     for (int i = 0; i < width * height; i++) {
         int x = i % width;

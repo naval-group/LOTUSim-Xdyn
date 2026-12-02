@@ -13,6 +13,8 @@
 #define STB_IMAGE_WRITE_IMPLEMENTATION
 #include <stb_image_write.h>
 
+#include "xdyn/exceptions/InvalidInputException.hpp"
+
 SeabedTest::SeabedTest() : a(ssc::random_data_generator::DataGenerator(149555)) {}
 
 namespace {
@@ -56,4 +58,9 @@ TEST_F(SeabedTest, parse_seabed_from_file)
     Seabed seabed("seabedtest.png");
     seabed.get_height(135, -3);
     seabed.get_gradient(-120, 4.4);
+}
+
+TEST_F(SeabedTest, an_unreadable_image_is_an_input_error)
+{
+    ASSERT_THROW(Seabed("no_such_seabed.png"), InvalidInputException);
 }
