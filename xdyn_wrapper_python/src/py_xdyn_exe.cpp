@@ -19,23 +19,6 @@ void py_add_module_xdyn_exe(py::module& m)
 
     py::class_<ErrorReporter>(m, "ErrorReporter")
         .def(py::init<>())
-        .def(
-            "invalid_request",
-            &ErrorReporter::invalid_request,
-            py::arg("function"),
-            py::arg("line"))
-        .def("empty_history", &ErrorReporter::empty_history)
-        .def(
-            "invalid_state_size",
-            &ErrorReporter::invalid_state_size,
-            py::arg("state_name"),
-            py::arg("state_size"),
-            py::arg("t_size"))
-        .def("simulation_error", &ErrorReporter::simulation_error, py::arg("error_message"))
-        .def("invalid_command_line", &ErrorReporter::invalid_command_line, py::arg("error_message"))
-        .def("invalid_input", &ErrorReporter::invalid_input, py::arg("error_message"))
-        .def("internal_error", &ErrorReporter::internal_error, py::arg("error_message"))
-        .def("network_error", &ErrorReporter::network_error, py::arg("error_message"))
         .def("run_and_report_errors", &ErrorReporter::run_and_report_errors, py::arg("f"))
         .def("contains_errors", &ErrorReporter::contains_errors)
         .def("get_message", &ErrorReporter::get_message)
