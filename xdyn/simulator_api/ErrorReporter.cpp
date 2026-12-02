@@ -19,132 +19,123 @@
 #include "xdyn/exceptions/MeshException.hpp"
 #include "xdyn/exceptions/NumericalErrorException.hpp"
 
+namespace {
+constexpr const char* invalid_input_prefix =
+    "The input you provided is invalid & we cannot simulate. ";
+constexpr const char* network_prefix = "Network error: ";
+constexpr const char* internal_prefix =
+    "This error should never arise & is clearly a sign of a bug in xdyn: ";
+constexpr const char* internal_hint =
+    "Please send the support team the input YAML file(s), the STL file if there is one, the command line and this message.";
+constexpr const char* diverged_prefix = "The simulation has diverged and cannot continue: ";
+constexpr const char* solver_hint =
+    "Maybe you can use another solver? For example, if you used a Euler integration scheme, maybe the simulation can be run with a Runge-Kutta 4 solver (--solver rk4) or a Runge-Kutta-Cash-Karp solver (--solver rkck).";
+}  // namespace
+
 void ErrorReporter::run_and_report_errors(const std::function<void(void)>& f)
 {
     reset();
     try {
         f();
     } catch (const boost::program_options::error& e) {
-        invalid_command_line(e.what());
+        set(Status::INVALID_INPUT,
+            "The command-line you supplied is not valid:\n\t" + std::string(e.what()),
+            "Try running the program again with the -h flag to get a list of supported options.");
     } catch (const InvalidInputException& e) {
-        invalid_input(e.get_message());
+        set(Status::INVALID_INPUT, invalid_input_prefix + e.get_message(), e.hint(), e.location());
     } catch (const TextFileReaderException& e) {
-        invalid_input(e.get_message());
+        set(Status::INVALID_INPUT, invalid_input_prefix + e.get_message(), e.hint(), e.location());
     } catch (const InternalErrorException& e) {
-        internal_error(e.get_message() + "\nat " + e.location());
+        set(Status::INTERNAL_ERROR, internal_prefix + e.get_message(), internal_hint, e.location());
     } catch (const MeshException& e) {
-        invalid_input(
-            std::string("A problem was detected with the STL file (mesh): ") + e.get_message() +
-            "\n");
+        set(Status::INVALID_INPUT,
+            std::string(invalid_input_prefix) +
+                "A problem was detected with the STL file (mesh): " + e.get_message(),
+            e.hint(),
+            e.location());
     } catch (const GRPCError& e) {
-        invalid_input(
-            std::string("A problem was detected when using a remote model (gRPC): ") +
-            e.get_message() + "\n");
+        set(Status::INVALID_INPUT,
+            std::string(invalid_input_prefix) +
+                "A problem was detected when using a remote model (gRPC): " + e.get_message(),
+            e.hint(),
+            e.location());
     } catch (const NumericalErrorException& e) {
-        simulation_error(e.get_message());
+        set(Status::SIMULATION_ERROR, diverged_prefix + e.get_message(), solver_hint, e.location());
     } catch (const ssc::websocket::WebSocketException& e) {
-        std::stringstream s;
-        s << "Unable to launch the websocket server: maybe the port you specified not available?"
-          << std::endl
-          << " You can run sudo lsof -i :9002 to check which process is using the port (eg. for port 9002 in this case)."
-          << std::endl
-          << "Try specifying a different port number using the -p flag." << std::endl
-          << "The full error message was: " << e.what() << std::endl;
-        network_error(s.str());
+        set(Status::NETWORK_ERROR,
+            std::string(network_prefix) +
+                "Unable to launch the websocket server: maybe the port you specified is not available? The full error message was: " +
+                e.get_message(),
+            "Run 'sudo lsof -i :<port>' to see which process uses the port, or choose another one with the -p flag.",
+            e.location());
     } catch (const ConnexionError& e) {
-        std::stringstream s;
-        s << "This simulation requires xdyn to connect to a server but there was a problem with that connection: "
-          << e.get_message() << std::endl;
-        network_error(s.str());
+        set(Status::NETWORK_ERROR,
+            std::string(network_prefix) +
+                "This simulation requires xdyn to connect to a server but there was a problem with that connection: " +
+                e.get_message(),
+            e.hint(),
+            e.location());
     } catch (const ssc::json::Exception& e) {
-        invalid_input(
-            std::string("There is a syntax problem with the supplied JSON: ") + e.get_message() +
-            "\n");
-    } catch (ssc::exception_handling::Exception& e) {
-        internal_error(
-            std::string("The following problem was detected:\n") + e.get_message() + "\nat " +
-            e.location() + "\n");
+        set(Status::INVALID_INPUT,
+            std::string(invalid_input_prefix) +
+                "There is a syntax problem with the supplied JSON: " + e.get_message(),
+            e.hint(),
+            e.location());
+    } catch (const ssc::exception_handling::Exception& e) {
+        set(Status::INTERNAL_ERROR,
+            std::string(internal_prefix) + "The following problem was detected: " + e.get_message(),
+            internal_hint,
+            e.location());
     } catch (const YAML::Exception& e) {
         std::stringstream s;
-        s << "There is a syntax problem with the YAML";
+        s << invalid_input_prefix << "There is a syntax problem with the YAML";
         if (not(e.mark.is_null())) {
             s << " line " << e.mark.line + 1 << ", column " << e.mark.column + 1;
         }
-        s << ": " << e.msg << "." << std::endl;
-        invalid_input(s.str());
-    } catch (std::exception& e) {
-        internal_error(e.what());
+        s << ": " << e.msg << ".";
+        set(Status::INVALID_INPUT, s.str());
+    } catch (const std::exception& e) {
+        set(Status::INTERNAL_ERROR, internal_prefix + std::string(e.what()), internal_hint);
     }
-    if (status != Status::OK) {
-        std::cerr << ss.str();
-    }
-}
-
-void ErrorReporter::invalid_command_line(const std::string& error)
-{
-    ss << "The command-line you supplied is not valid:" << std::endl
-       << '\t' << error << std::endl
-       << "Try running the program again with the -h flag to get a list of supported options."
-       << std::endl;
-    status = Status::INVALID_INPUT;
-}
-
-void ErrorReporter::invalid_input(const std::string& error_message)
-{
-    ss << "The input you provided is invalid & we cannot simulate. " << error_message << std::endl;
-    status = Status::INVALID_INPUT;
-}
-
-void ErrorReporter::simulation_error(const std::string& error_message)
-{
-    ss << "The simulation has diverged and cannot continue: " << error_message << std::endl;
-    ss << "Maybe you can use another solver? For example, if you used a Euler integration scheme, maybe the simulation can be run with"
-       << std::endl
-       << "a Runge-Kutta 4 solver (--solver rk4) or a Runge-Kutta-Cash-Karp solver (--solver rkck)"
-       << std::endl;
-    status = Status::SIMULATION_ERROR;
+    if (contains_errors())
+        xdyn::report(diagnostic);
 }
 
 bool ErrorReporter::contains_errors() const
 {
-    return status != Status::OK;
+    return diagnostic.status != Status::OK;
 }
 
 std::string ErrorReporter::get_message() const
 {
-    return ss.str();
+    return contains_errors() ? xdyn::to_text(diagnostic) : "";
 }
 
 ErrorReporter::Status ErrorReporter::get_status() const
 {
-    return status;
+    return diagnostic.status;
 }
 
-void ErrorReporter::internal_error(const std::string& error_message)
+const xdyn::Diagnostic& ErrorReporter::get_diagnostic() const
 {
-    ss << "The following error should never arise & is clearly a sign of a bug in xdyn: please send an email to the support team containing the following:"
-       << std::endl
-       << "- Input YAML file(s) + STL (if needed)" << std::endl
-       << "- Command-line arguments" << std::endl
-       << "- The following error message: " << std::endl
-       << error_message << std::endl;
-    status = Status::INTERNAL_ERROR;
-}
-
-void ErrorReporter::network_error(const std::string& error_message)
-{
-    ss << "Network error: " << error_message;
-    status = Status::NETWORK_ERROR;
+    return diagnostic;
 }
 
 void ErrorReporter::reset()
 {
-    status = Status::OK;
-    // May be more efficient than ss.str("") (cf. https://stackoverflow.com/a/20792/1042071)
-    ss.str(std::string());
-    // See https://stackoverflow.com/questions/2848087/how-to-clear-stringstream for why we need
-    // ss.clear()
-    ss.clear();
+    diagnostic = xdyn::Diagnostic();
+}
+
+void ErrorReporter::set(
+    const Status status,
+    const std::string& message,
+    const std::string& hint,
+    const std::string& location)
+{
+    diagnostic.status = status;
+    diagnostic.message = message;
+    diagnostic.hint = hint;
+    diagnostic.location = location;
 }
 
 bool succeeds(

@@ -26,7 +26,7 @@ TEST_F(ListOfObserversTest, an_unknown_format_suggests_the_closest_known_one)
     try {
         ListOfObservers::parse_observer(output);
     } catch (const InvalidInputException& e) {
-        message = e.get_message();
+        message = e.what();
     }
     EXPECT_NE(std::string::npos, message.find("output format 'jsn'")) << message;
     EXPECT_NE(std::string::npos, message.find("Did you mean 'json'?")) << message;

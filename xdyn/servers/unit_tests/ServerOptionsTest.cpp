@@ -28,7 +28,7 @@ std::string error_from(const Options& options)
     try {
         validate(options);
     } catch (const InvalidInputException& e) {
-        return e.get_message();
+        return e.what();
     }
     return "";
 }

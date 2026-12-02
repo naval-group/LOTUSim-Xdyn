@@ -19,7 +19,7 @@ std::string error_from(const YamlModel& yaml)
     try {
         make_force_model(yaml, "body", EnvironmentAndFrames());
     } catch (const InvalidInputException& e) {
-        return e.get_message();
+        return e.what();
     }
     return "";
 }
@@ -71,7 +71,7 @@ TEST(add_environment_model, an_unknown_name_suggests_the_closest_known_one)
     try {
         add_environment_model(YamlModel("no wave", "", 4), env);
     } catch (const InvalidInputException& e) {
-        message = e.get_message();
+        message = e.what();
     }
     EXPECT_NE(std::string::npos, message.find("'no wave', defined line 4")) << message;
     EXPECT_NE(std::string::npos, message.find("Did you mean 'no waves'?")) << message;
@@ -102,11 +102,13 @@ spectra:
 )";
     EnvironmentAndFrames env;
     std::string message;
+    std::string hint;
     try {
         add_environment_model(YamlModel("waves", waves, 7), env);
     } catch (const InvalidInputException& e) {
         message = e.get_message();
+        hint = e.hint();
     }
     EXPECT_NE(std::string::npos, message.find("wave model 'airyy'")) << message;
-    EXPECT_NE(std::string::npos, message.find("Did you mean 'airy'?")) << message;
+    EXPECT_EQ("Did you mean 'airy'?", hint);
 }

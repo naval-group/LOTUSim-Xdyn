@@ -150,8 +150,7 @@ TEST(build_controllers, an_unknown_type_suggests_the_closest_known_one)
         build_controllers(0, {yaml}, {}, sim);
         FAIL() << "PIF is no controller type";
     } catch (const InvalidInputException& e) {
-        EXPECT_NE(std::string::npos, e.get_message().find("Did you mean 'PID'?"))
-            << e.get_message();
+        EXPECT_EQ("Did you mean 'PID'?", e.hint());
     }
 }
 
