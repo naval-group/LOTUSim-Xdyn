@@ -1,26 +1,27 @@
 #include "ssc/exception_handling/Exception.hpp"
 
-#include <sstream>
+#include <string>
 
 ::ssc::exception_handling::Exception::Exception(
-    const std::string& message,
-    const std::string& file,
-    const std::string& function,
-    const unsigned int line)
-    : full_message(""), short_message(message)
+    const std::string& message_,
+    const std::string& file_,
+    const std::string& function_,
+    const unsigned int line_)
+    : message(message_), file(file_), function(function_), line(line_)
 {
-    std::stringstream ss;
-    ss << "In file " << file << ", line " << line << ", function " << function << ": "
-       << short_message;
-    full_message = ss.str();
 }
 
-const char* ::ssc::exception_handling::Exception::what() const throw()
+const char* ::ssc::exception_handling::Exception::what() const noexcept
 {
-    return full_message.c_str();
+    return message.c_str();
 }
 
 std::string ssc::exception_handling::Exception::get_message() const
 {
-    return short_message;
+    return message;
+}
+
+std::string ssc::exception_handling::Exception::location() const
+{
+    return file + ":" + std::to_string(line) + ", in " + function;
 }

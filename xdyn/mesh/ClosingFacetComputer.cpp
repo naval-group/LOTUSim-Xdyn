@@ -27,15 +27,14 @@ void check_edge_index(
 {
     if (idx >= edges.size()) {
         std::stringstream ss;
-        ss << "In file " << __FILE__ << ", line " << line << ", function " << function << ": "
-           << "Unable to find edge #" << idx;
+        ss << "Unable to find edge #" << idx;
         if (idx > 0)
             ss << " (starting from 0)";
         ss << ": mesh only contains " << edges.size() << " edge";
         if (edges.size() > 1)
             ss << "s";
         ss << ".";
-        throw InternalErrorException(ss.str().c_str(), "?", "?", 0);
+        throw InternalErrorException(ss.str(), __FILE__, function, static_cast<unsigned int>(line));
     }
 }
 
