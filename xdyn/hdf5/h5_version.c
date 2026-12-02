@@ -3,7 +3,7 @@
 #include <stdio.h>
 
 #include "xdyn/hdf5/h5_tools.h"
-#include "xdyn/version/version.h"
+#include "xdyn_version.h"
 
 /**
  * \brief adds a description to a HDF5 file
@@ -40,8 +40,8 @@ int h5_writeFileDescriptionGivenAFileId(hid_t file)
         string_att[1],
         MAXIMUM_ATTRIBUTE_LENGTH + 1,
         "Version : %s (%s)",
-        xdyn_version(),
-        xdyn_commit());
+        XDYN_VERSION,
+        XDYN_COMMIT);
 
     root = H5Gopen(file, "/", H5P_DEFAULT);
     filetype = H5Tcopy(H5T_FORTRAN_S1);

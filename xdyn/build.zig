@@ -58,12 +58,16 @@ pub fn addSources(ctx: *const root.Ctx, lib: *std.Build.Module) void {
 
     // xdyn/<module>/*.cpp: depth 2 leaves xdyn/*/unit_tests/ to the test runner.
     lib.addCSourceFiles(.{ .root = b.path("xdyn"), .files = moduleSources(b), .flags = cpp });
-    lib.addCSourceFile(.{ .file = b.path("xdyn/version/version.c"), .flags = root.concat(b, ctx.c_flags, &.{
-        b.fmt("-DXDYN_VERSION=\"{s}\"", .{release()}),
-        b.fmt("-DXDYN_COMMIT=\"{s}\"", .{b.option([]const u8, "commit", "Commit stamped into the binaries (default: dev; the flake passes its own)") orelse "dev"}),
-    }) });
     lib.addCSourceFiles(.{ .root = b.path("xdyn/hdf5"), .files = &.{ "h5_tools.c", "h5_version.c" }, .flags = ctx.c_flags });
     proto.addSources(ctx, lib, &.{ "wave_types", "wave_grpc", "force", "controller" });
+}
+
+// XDYN_VERSION and XDYN_COMMIT, in the build cache: only the files that include it recompile.
+pub fn addVersionHeader(b: *std.Build) *std.Build.Step.ConfigHeader {
+    return b.addConfigHeader(.{ .include_path = "xdyn_version.h" }, .{
+        .XDYN_VERSION = release(),
+        .XDYN_COMMIT = b.option([]const u8, "commit", "Commit stamped into the binaries (default: dev; the flake passes its own)") orelse "dev",
+    });
 }
 
 // build.zig.zon's version as releases are named: 26.11.0 is 26.11, 26.11.1 stays.
