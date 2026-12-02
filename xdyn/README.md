@@ -21,5 +21,5 @@ One folder per module, each named after what it holds. A module's tests are in i
 | `controllers/` | the PID and CSV controllers and their table, and the listeners for `commands:` and `setpoints:` |
 | `grpc/` | the client side of gRPC force, wave and controller models, and the protobuf conversions |
 | `gz_curves/` | GZ stability curves |
-| `hdf5/` | the HDF5 C helpers |
+| `hdf5/` | `H5_Tools` and `h5_interface`: reading and writing HDF5 through its C++ API |
 | `exceptions/` | the exception types |
