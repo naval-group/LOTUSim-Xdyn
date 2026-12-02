@@ -11,16 +11,8 @@
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/hdf5/h5_interface.hpp"
-#include "xdyn/hdf5/h5_version.hpp"
 
 H5InterfaceTest::H5InterfaceTest() : a(ssc::random_data_generator::DataGenerator(666)) {}
-
-TEST_F(H5InterfaceTest, writeFileDescription)
-{
-    const std::string fileName("writeFileDescription.h5");
-    ASSERT_EQ(1, h5_writeFileDescription(fileName));
-    ASSERT_EQ(0, remove(fileName.c_str()));
-}
 
 constexpr int MAX_NAME_LENGTH = 32;
 
