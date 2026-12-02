@@ -52,6 +52,8 @@ public:
         const std::string& frame_B   //!< Last node in the path
     );
 
+    bool connected(const std::string& frame_A, const std::string& frame_B);
+
 private:
     class Impl;
     std::shared_ptr<Impl> pimpl;

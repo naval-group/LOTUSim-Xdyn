@@ -125,9 +125,9 @@ TEST_F(ClosingFacetComputerTest, next_edge_should_throw_if_edge_does_not_exist)
     ASSERT_THROW(make(case_1()).next_edge(10), InternalErrorException);
 }
 
-TEST_F(ClosingFacetComputerTest, next_edge_should_throw_if_edge_is_not_connected_to_anything)
+TEST_F(ClosingFacetComputerTest, there_is_no_next_edge_if_edge_is_not_connected_to_anything)
 {
-    ASSERT_THROW(make(case_8()).next_edge(5), InternalErrorException);
+    ASSERT_FALSE(make(case_8()).next_edge(5).has_value());
 }
 
 TEST_F(ClosingFacetComputerTest, can_find_the_next_edge_in_a_contour_for_case_1)

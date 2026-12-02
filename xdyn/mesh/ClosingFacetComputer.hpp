@@ -9,6 +9,7 @@
 
 #include <cstdlib>
 #include <map>
+#include <optional>
 #include <set>
 #include <utility>
 #include <vector>
@@ -80,7 +81,8 @@ public:
 
     /**  \returns Next edge in contour
      */
-    size_t next_edge(const size_t edge_idx, const bool reverse = false) const;
+    // empty when the edge leads nowhere
+    std::optional<size_t> next_edge(const size_t edge_idx, const bool reverse = false) const;
 
     /**  \returns Index of two edges guaranteed to be on the contour
      */

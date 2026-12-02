@@ -792,3 +792,16 @@ TEST_F(DataSourceTest, can_get_all_signals_of_a_given_type)
     ASSERT_EQ("789", value_of_string["baz"]);
     //! [DataSourceTest get_all_example]
 }
+
+TEST_F(DataSourceTest, provides_what_get_can_find)
+{
+    DataSource ds;
+    ds.set<double>("stored", 1);
+    ds.add<M1>();
+    ds.alias<double>("copy", "s1");
+    ASSERT_TRUE(ds.provides<double>("stored"));
+    ASSERT_TRUE(ds.provides<double>("s1"));
+    ASSERT_TRUE(ds.provides<double>("copy"));
+    ASSERT_FALSE(ds.provides<double>("unknown"));
+    ASSERT_FALSE(ds.provides<int>("stored"));
+}
