@@ -7,9 +7,10 @@
 
 #include "xdyn/force_models/WageningenControlledForceModel.hpp"
 
-#include <iostream>
+#include <sstream>
 
 #include "xdyn/core/Body.hpp"
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"
@@ -93,20 +94,15 @@ WageningenControlledForceModel::WageningenControlledForceModel(
 void WageningenControlledForceModel::check(const double P_D, const double J) const
 {
     if ((P_D < 0.5) or (P_D > 1.4)) {
-        std::cerr
-            << "Invalid pitch/diameter ratio P/D received: expected 0.5 <= P/D <= 1.4 but got P_D="
-            << P_D << std::endl;
+        std::stringstream ss;
+        ss << "invalid pitch/diameter ratio: expected 0.5 <= P/D <= 1.4 but got P/D=" << P_D;
+        xdyn::warn("Wageningen propeller '" + name + "' pitch/diameter ratio", ss.str());
     }
     if ((J < 0) or (J > 1.5)) {
-        std::cerr
-            << "Warning: Wageningen model used outside of its domain. Maybe n is too small? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J="
-            << J << ". ";
-    }
-    if (J < 0) {
-        std::cerr << "Saturating at 0 to continue simulation." << std::endl;
-    }
-    if (J > 1.5) {
-        std::cerr << "Saturating at 1.5 to continue simulation." << std::endl;
+        std::stringstream ss;
+        ss << "used outside of its domain. Maybe n is too small? Invalid advance ratio J: expected 0 <= J <= 1.5 but got J="
+           << J << ". Saturating at " << (J < 0 ? 0 : 1.5) << " to continue the simulation.";
+        xdyn::warn("Wageningen propeller '" + name + "' advance ratio", ss.str());
     }
 }
 

@@ -143,10 +143,12 @@ bool succeeds(
     const bool catch_exceptions,
     const std::function<void(void)>& f)
 {
-    if (catch_exceptions) {
-        reporter.run_and_report_errors(f);
-    } else {
-        f();
-    }
+    xdyn::with_diagnostic_sink(xdyn::write_to_stderr, [&reporter, catch_exceptions, &f] {
+        if (catch_exceptions) {
+            reporter.run_and_report_errors(f);
+        } else {
+            f();
+        }
+    });
     return not(reporter.contains_errors());
 }

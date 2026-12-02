@@ -7,11 +7,11 @@
 #include "xdyn/yaml_parser/check_input_yaml.hpp"
 
 #include <algorithm>
-#include <iostream>
 #include <map>
 #include <sstream>
 #include <unordered_set>
 
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 
 void check_rotations(const YamlRotation& input);
@@ -255,8 +255,7 @@ bool check_for_gravity_model_declaration_if_needed_by_force_models(
         }
         if (does_any_model_needing_gravity_has_been_defined and
             (not has_gravity_model_been_declared)) {
-            std::cout << "WARNING: You defined an hydrostatic model without a gravity model!"
-                      << std::endl;
+            xdyn::warn("hydrostatic model", "it is defined without a gravity model.");
             do_all_bodies_have_defined_a_gravity_model_if_needed = false;
         }
     }

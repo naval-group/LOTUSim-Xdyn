@@ -7,6 +7,9 @@
 
 #include "xdyn/mesh/mesh_manipulations.hpp"
 
+#include <sstream>
+
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/exceptions/InternalErrorException.hpp"
 
 double area(
@@ -198,10 +201,9 @@ bool check_oriented_inwards(const VectorOfVectorOfPoints& v, const EPoint& O)
     }
     if (nb_of_inward > nb_of_outward / 10) {
         std::stringstream ss;
-        ss << "Warning: " << nb_of_inward << " facets seem oriented inwards (body) while "
-           << nb_of_outward
+        ss << nb_of_inward << " facets seem oriented inwards (body) while " << nb_of_outward
            << " facets seem oriented outwards (fluid). Please check that all the facet normals in your mesh are oriented outwards (fluid).";
-        std::cerr << ss.str() << std::endl;
+        xdyn::warn("mesh", ss.str());
         return true;
     }
     return false;

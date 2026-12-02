@@ -27,7 +27,8 @@ private:
     xdyn::Diagnostic diagnostic;
 };
 
-// with catch_exceptions off, exceptions escape to the debugger
+// Writes diagnostics to stderr, each warning source once; with catch_exceptions off, exceptions
+// escape to the debugger
 bool succeeds(
     ErrorReporter& reporter,
     const bool catch_exceptions,

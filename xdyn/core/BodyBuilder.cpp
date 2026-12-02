@@ -8,6 +8,7 @@
 #include "xdyn/core/BodyBuilder.hpp"
 
 #include <memory>
+#include <sstream>
 
 #include <Eigen/Dense>
 
@@ -16,6 +17,7 @@
 #include "xdyn/core/BodyWithSurfaceForces.hpp"
 #include "xdyn/core/BodyWithoutSurfaceForces.hpp"
 #include "xdyn/core/yaml2eigen.hpp"
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/input/YamlBody.hpp"
 #include "xdyn/input/YamlRotation.hpp"
@@ -133,10 +135,9 @@ Eigen::Matrix<double, 6, 6> build_added_matrix(
     }
     const Eigen::Matrix<double, 6, 6> Ma = make_matrix6x6(added_mass);
     if (!is_symmetric(Ma)) {
-        std::cerr << "Warning! The input added mass is not symmetric"
-                  << " for body '" << states_name << "': " << std::endl
-                  << "Ma = " << std::endl
-                  << Ma << std::endl;
+        std::stringstream ss;
+        ss << "the added mass is not symmetric:" << std::endl << "Ma = " << std::endl << Ma;
+        xdyn::warn("body '" + states_name + "' added mass", ss.str());
     }
     return Ma;
 }
@@ -159,15 +160,16 @@ void BodyBuilder::add_inertia(
     const Eigen::Matrix<double, 6, 6> Ma = build_added_matrix(states.name, added_mass);
     const Eigen::Matrix<double, 6, 6> Mt = Mrb + Ma;
     if (!is_symmetric_definite_positive(Mt)) {
-        std::cerr
-            << "Warning! The total inertia matrix (rigid body inertia + added mass) is not symmetric definite positive"
-            << " for body '" << states.name << "': " << std::endl
-            << "Mrb = " << std::endl
-            << Mrb << std::endl
-            << "Ma = " << std::endl
-            << Ma << std::endl
-            << "Mrb+Ma = " << std::endl
-            << Mt << std::endl;
+        std::stringstream ss;
+        ss << "the total inertia matrix (rigid body inertia + added mass) is not symmetric definite positive:"
+           << std::endl
+           << "Mrb = " << std::endl
+           << Mrb << std::endl
+           << "Ma = " << std::endl
+           << Ma << std::endl
+           << "Mrb+Ma = " << std::endl
+           << Mt;
+        xdyn::warn("body '" + states.name + "' total inertia", ss.str());
     }
     const Eigen::Matrix<double, 6, 6> M_inv = Mt.inverse();
     states.inverse_of_the_total_inertia = M_inv;

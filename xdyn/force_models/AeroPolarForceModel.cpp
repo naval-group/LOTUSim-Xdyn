@@ -2,11 +2,11 @@
 
 #include <algorithm>
 #include <cmath>
-#include <iostream>
 #include <memory>
 
 #include "ssc/kinematics.hpp"
 
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/exceptions/InvalidInputException.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
 #include "xdyn/yaml_parser/parse_unit_value.hpp"
@@ -58,20 +58,18 @@ AeroPolarForceModel::AeroPolarForceModel(
         symmetry = true;
     } else if (max_beta < 2 * M_PI - eps) {
         // max_beta is between pi and 2*pi (but not close enough to either)
-        std::cerr
-            << "WARNING: In an aerodynamic polar force model '" << name
-            << "', you provided a maximum apparent wind angle between 180deg and 360deg. Symmetry will be assumed and values over 180deg will be ignored."
-            << std::endl;
+        xdyn::warn(
+            "aerodynamic polar '" + name + "'",
+            "the maximum apparent wind angle is between 180deg and 360deg. Symmetry will be assumed and values over 180deg will be ignored.");
         symmetry = true;
     } else if (max_beta < 2 * M_PI + eps) {
         // max_beta is close to 2*pi
         symmetry = false;
     } else {
         // max_beta is over 2*pi (but not close enough)
-        std::cerr
-            << "WARNING: In an aerodynamic polar force model '" << name
-            << "', you provided a maximum apparent wind higher than 360deg. All values over 360deg will be ignored."
-            << std::endl;
+        xdyn::warn(
+            "aerodynamic polar '" + name + "'",
+            "the maximum apparent wind angle is higher than 360deg. All values over 360deg will be ignored.");
         symmetry = false;
     }
     Cl = std::make_unique<ssc::interpolation::SplineVariableStep>(

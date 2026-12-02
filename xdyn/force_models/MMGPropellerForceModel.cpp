@@ -7,11 +7,13 @@
 
 #include "xdyn/force_models/MMGPropellerForceModel.hpp"
 
+#include "xdyn/exceptions/Diagnostic.hpp"
 #include "xdyn/yaml_parser/input_parsers.hpp"
 #include "xdyn/yaml_parser/yaml_compat.h"
 #define PI M_PI
 
 #include <cmath>
+#include <sstream>
 
 std::string MMGPropellerForceModel::model_name()
 {
@@ -129,9 +131,9 @@ double MMGPropellerForceModel::get_wake_factor(const BodyStates& states) const
 
     if (wake_fac < 0) {
         wake_fac = 0;
-        std::cerr
-            << "Warning: the computed wake factor is negative! Saturated to 0 to continue simulation."
-            << std::endl;
+        xdyn::warn(
+            "MMG propeller '" + name + "' wake factor",
+            "the computed wake factor is negative. Saturating at 0 to continue the simulation.");
     }
 
     return wake_fac;
@@ -140,15 +142,11 @@ double MMGPropellerForceModel::get_wake_factor(const BodyStates& states) const
 void MMGPropellerForceModel::check(const double J) const
 {
     if ((J < 0) or (J > m_Jmax)) {
-        std::cerr
-            << "Warning: MMG propeller model used outside of its domain. Maybe n is too small ? Invalid advance ratio J: expected 0 <= J <=  "
-            << m_Jmax << "  but got J=" << J << ". ";
-    }
-    if (J < 0) {
-        std::cerr << "Saturating at 0 to continue simulation." << std::endl;
-    }
-    if (J > m_Jmax) {
-        std::cerr << "Saturating at " << m_Jmax << " to continue simulation." << std::endl;
+        std::stringstream ss;
+        ss << "used outside of its domain. Maybe n is too small? Invalid advance ratio J: expected 0 <= J <= "
+           << m_Jmax << " but got J=" << J << ". Saturating at " << (J < 0 ? 0 : m_Jmax)
+           << " to continue the simulation.";
+        xdyn::warn("MMG propeller '" + name + "' advance ratio", ss.str());
     }
 }
 
