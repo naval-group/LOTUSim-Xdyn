@@ -129,22 +129,25 @@ public:
         ds.check_in(__PRETTY_FUNCTION__);
         if (from_frame == to_frame)
             return kinematics::identity(from_frame);
-        try {
+        const std::string transform_name = make_transform_name(from_frame, to_frame);
+        if (ds.provides<kinematics::Transform>(transform_name)) {
             ds.check_out();
-            return ds.get<kinematics::Transform>(make_transform_name(from_frame, to_frame));
-        } catch (const DataSourceException&) {
-            CompositeTransformComputer computer(
-                &ds,
-                std::string("composite(") + make_transform_name(from_frame, to_frame) + ")");
-            computer.transforms = tree.get_path(from_frame, to_frame);
-            ds.add(computer);
-            tree.add(from_frame, to_frame);  // Register compose transform in kinematic tree so it
-                                             // can be used when computing shortest paths
-            add_inverse_module(from_frame, to_frame);
-            const auto T = ds.get<kinematics::Transform>(make_transform_name(from_frame, to_frame));
-            ds.check_out();
-            return T;
+            return ds.get<kinematics::Transform>(transform_name);
         }
+        CompositeTransformComputer computer(&ds, "composite(" + transform_name + ")");
+        computer.transforms = tree.get_path(from_frame, to_frame);
+        ds.add(computer);
+        tree.add(from_frame, to_frame);  // Register compose transform in kinematic tree so it
+                                         // can be used when computing shortest paths
+        add_inverse_module(from_frame, to_frame);
+        const auto T = ds.get<kinematics::Transform>(transform_name);
+        ds.check_out();
+        return T;
+    }
+
+    bool has(const std::string& from_frame, const std::string& to_frame)
+    {
+        return tree.connected(from_frame, to_frame);
     }
 
 private:
@@ -160,6 +163,11 @@ void Kinematics::add(const Transform& t)
 Transform Kinematics::get(const std::string& from_frame, const std::string& to_frame)
 {
     return pimpl->get(from_frame, to_frame);
+}
+
+bool Kinematics::has(const std::string& from_frame, const std::string& to_frame)
+{
+    return pimpl->has(from_frame, to_frame);
 }
 
 Kinematics::Kinematics() : pimpl(new Impl()) {}

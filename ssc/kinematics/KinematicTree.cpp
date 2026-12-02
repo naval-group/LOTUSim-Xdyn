@@ -66,6 +66,17 @@ public:
         return ret;
     }
 
+    bool connected(const std::string& frame_A, const std::string& frame_B)
+    {
+        if (frame_A == frame_B)
+            return true;
+        const VertexMapIter A = name_to_vertex.find(frame_A);
+        const VertexMapIter B = name_to_vertex.find(frame_B);
+        if (A == name_to_vertex.end() or B == name_to_vertex.end())
+            return false;
+        return not(dijkstra(std::make_pair(A->second, B->second)).empty());
+    }
+
 private:
     Vertex get_vertex(const std::string& vertex_name)
     {
@@ -161,4 +172,9 @@ void KinematicTree::add(const std::string& frame_A, const std::string& frame_B)
 PathType KinematicTree::get_path(const std::string& frame_A, const std::string& frame_B)
 {
     return pimpl->get_path(frame_A, frame_B);
+}
+
+bool KinematicTree::connected(const std::string& frame_A, const std::string& frame_B)
+{
+    return pimpl->connected(frame_A, frame_B);
 }

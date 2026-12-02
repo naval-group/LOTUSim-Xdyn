@@ -183,9 +183,10 @@ private:
 
     void add_key_value(const std::string& key, const std::string& value)
     {
-        try {
-            add_scalar_value_to_current_section(key, boost::lexical_cast<double>(value));
-        } catch (const std::exception&) {
+        double scalar = 0;
+        if (boost::conversion::try_lexical_convert(value, scalar)) {
+            add_scalar_value_to_current_section(key, scalar);
+        } else {
             add_string_value_to_current_section(key, value);
         }
     }

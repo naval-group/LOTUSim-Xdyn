@@ -85,3 +85,15 @@ TEST_F(KinematicTreeTest, can_retrieve_path_to_self)
     ASSERT_EQ("a", path_from_a_to_a.at(0).first);
     ASSERT_EQ("a", path_from_a_to_a.at(0).second);
 }
+
+TEST_F(KinematicTreeTest, knows_which_frames_are_connected)
+{
+    KinematicTree t;
+    t.add("a", "b");
+    t.add("b", "c");
+    t.add("x", "y");
+    ASSERT_TRUE(t.connected("a", "c"));
+    ASSERT_TRUE(t.connected("z", "z"));
+    ASSERT_FALSE(t.connected("a", "x"));
+    ASSERT_FALSE(t.connected("a", "unknown"));
+}

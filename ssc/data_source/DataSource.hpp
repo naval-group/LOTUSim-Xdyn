@@ -89,6 +89,18 @@ public:
         return signals_.has(typify<T>(in));
     }
 
+    // whether get<T> finds the signal: an alias, a forced value, a computed or a stored signal
+    template <typename T>
+    bool provides(const std::string& signal_name) const
+    {
+        const TypedSignalName typed_name = typify<T>(signal_name);
+        const auto alias = aliases.find(typed_name);
+        if (alias != aliases.end())
+            return provides<T>(alias->second.get_signal_name());
+        return forced_values.has(typed_name) or signal2module.count(typed_name) > 0 or
+               signals_.has(typed_name);
+    }
+
     /** \author cec
      *  \date 1 juil. 2013, 17:41:30
      *  \brief draws the DataSource's dependency graph

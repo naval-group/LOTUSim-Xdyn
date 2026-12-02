@@ -174,15 +174,7 @@ double ForceModel::get_command(
 void ForceModel::can_find_internal_frame(const ssc::kinematics::KinematicsPtr& k) const
 {
     if (has_internal_frame) {
-        const auto transform_exists = [&](const std::string& from_frame) {
-            try {
-                k->get(from_frame, known_reference_frame);
-                return true;
-            } catch (const ssc::kinematics::KinematicsException&) {
-                return false;
-            }
-        };
-        if (not(transform_exists(body_name) or transform_exists("NED"))) {
+        if (not(k->has(body_name, known_reference_frame) or k->has("NED", known_reference_frame))) {
             THROW(
                 __PRETTY_FUNCTION__,
                 InvalidInputException,

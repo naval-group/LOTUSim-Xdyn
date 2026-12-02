@@ -56,6 +56,8 @@ public:
         const std::string& to_frame     //!< Name of the end frame
     );
 
+    bool has(const std::string& from_frame, const std::string& to_frame);
+
 private:
     class Impl;
     std::unique_ptr<Impl> pimpl;

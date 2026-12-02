@@ -363,20 +363,15 @@ bool ClosingFacetComputer::keep_lowest_angle(const double x0, const double y0, c
     return save_lowest;
 }
 
-size_t ClosingFacetComputer::next_edge(const size_t edge_idx, const bool reverse) const
+std::optional<size_t> ClosingFacetComputer::next_edge(const size_t edge_idx, const bool reverse)
+    const
 {
     check_edge_index(edge_idx, edges, __PRETTY_FUNCTION__, __LINE__);
     const std::vector<size_t> connected_edges =
         reverse ? edges_connected_to_first_node_of_edge(edge_idx)
                 : edges_connected_to_second_node_of_edge(edge_idx);
     if (connected_edges.empty()) {
-        std::stringstream ss;
-        ss << "Second node of edge #" << edge_idx;
-        ;
-        if (edge_idx > 0)
-            ss << " (starting from 0)";
-        ss << " is not connected to anything: cannot find following edge.";
-        THROW(__PRETTY_FUNCTION__, InternalErrorException, ss.str());
+        return std::nullopt;
     }
 
     const double x0 = reverse ? mesh->operator()(0, (long)edges.at(edge_idx).first)
@@ -510,22 +505,17 @@ ClosingFacetComputer::Contour ClosingFacetComputer::contour(size_t edge) const
     ret.edge_idx.push_back(edge);
     ret.reversed.push_back(false);
     size_t previous_edge = edge;
-    try {
-        edge = next_edge(edge);
-    } catch (const InternalErrorException&) {
-        return Contour();
-    }
+    std::optional<size_t> next = next_edge(edge);
     bool reverse = false;
-    while ((edge != ret.edge_idx.front()) and (ret.edge_idx.size() < edges.size())) {
-        try {
-            ret.edge_idx.push_back(edge);
-            reverse = need_to_reverse(previous_edge, edge, reverse);
-            ret.reversed.push_back(reverse);
-            previous_edge = edge;
-            edge = next_edge(edge, reverse);
-        } catch (const InternalErrorException&) {
-            return Contour();
-        }
+    while (next and (*next != ret.edge_idx.front()) and (ret.edge_idx.size() < edges.size())) {
+        ret.edge_idx.push_back(*next);
+        reverse = need_to_reverse(previous_edge, *next, reverse);
+        ret.reversed.push_back(reverse);
+        previous_edge = *next;
+        next = next_edge(*next, reverse);
+    }
+    if (not(next)) {
+        return Contour();
     }
     if (not(direct_orientation(ret))) {
         flip(ret);
