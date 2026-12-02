@@ -71,14 +71,14 @@ void rethrow_with_yaml_context(const YamlModel& yaml)
     try {
         throw;
     } catch (const InvalidInputException& exception) {
-        THROW(
+        THROW_WITH_HINT(
             __PRETTY_FUNCTION__,
             InvalidInputException,
             context << std::endl
                     << exception.get_message() << std::endl
                     << "Model containing error is defined line "
-                    << yaml.index_of_first_line_in_global_yaml << " of the YAML file."
-                    << std::endl);
+                    << yaml.index_of_first_line_in_global_yaml << " of the YAML file.",
+            exception.hint());
     } catch (const YAML::Exception& exception) {
         THROW(
             __PRETTY_FUNCTION__,
