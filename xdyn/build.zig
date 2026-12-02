@@ -58,7 +58,7 @@ pub fn addSources(ctx: *const root.Ctx, lib: *std.Build.Module) void {
 
     // xdyn/<module>/*.cpp: depth 2 leaves xdyn/*/unit_tests/ to the test runner.
     lib.addCSourceFiles(.{ .root = b.path("xdyn"), .files = moduleSources(b), .flags = cpp });
-    lib.addCSourceFiles(.{ .root = b.path("xdyn/hdf5"), .files = &.{ "h5_tools.c", "h5_version.c" }, .flags = ctx.c_flags });
+    lib.addCSourceFiles(.{ .root = b.path("xdyn/hdf5"), .files = &.{"h5_tools.c"}, .flags = ctx.c_flags });
     proto.addSources(ctx, lib, &.{ "wave_types", "wave_grpc", "force", "controller" });
 }
 

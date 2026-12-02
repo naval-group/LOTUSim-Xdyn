@@ -135,7 +135,7 @@ if importResults
     results = xdyn_postProcess(param.outputFilename, plotResult);
     if verbose
         % Print version
-        disp(['XDyn ' results.info{2}]);
+        disp(['XDyn ' results.version ' (' results.commit ')']);
     end
 else
     results = [];

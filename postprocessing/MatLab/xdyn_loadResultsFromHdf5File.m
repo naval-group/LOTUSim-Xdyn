@@ -23,7 +23,13 @@ inputsGroupName = tbx_string_ensureStringHasHeadingPattern(inputsGroupName, '/')
 
 info = h5info(filename);
 simu = struct;
-simu.info = h5readatt(filename,'/','Description');
+if ~isempty(info.Attributes) && any(strcmp({info.Attributes.Name}, 'xdyn_version'))
+    simu.version = h5readatt(filename,'/','xdyn_version');
+    simu.commit = h5readatt(filename,'/','xdyn_commit');
+else
+    % files from earlier releases carry the version in Description
+    simu.info = h5readatt(filename,'/','Description');
+end
 listOfGroups = info.Groups;
 cmp = strcmp(outputsGroupName, {listOfGroups.Name});
 if ~any(cmp)

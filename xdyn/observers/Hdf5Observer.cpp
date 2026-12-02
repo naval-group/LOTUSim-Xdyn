@@ -1,13 +1,24 @@
 #include "xdyn/observers/Hdf5Observer.hpp"
 
 #include <memory>
+#include <string>
 
 #include "xdyn/exceptions/InternalErrorException.hpp"
 #include "xdyn/hdf5/h5_tools.hpp"
-#include "xdyn/hdf5/h5_version.hpp"
 #include "xdyn/mesh/stl_io_hdf5.hpp"
 #include "xdyn/observers/Hdf5WaveObserver.hpp"
 #include "xdyn/observers/Hdf5WaveSpectrumObserver.hpp"
+#include "xdyn_version.h"
+
+namespace {
+void write_version(const H5::H5File& file)
+{
+    const H5::StrType text(H5::PredType::C_S1, H5T_VARIABLE);
+    const H5::DataSpace scalar(H5S_SCALAR);
+    file.createAttribute("xdyn_version", text, scalar).write(text, std::string(XDYN_VERSION));
+    file.createAttribute("xdyn_commit", text, scalar).write(text, std::string(XDYN_COMMIT));
+}
+}  // namespace
 
 Hdf5Addressing::Hdf5Addressing(const DataAddressing& addressing, const std::string& basename)
     : address(
@@ -19,13 +30,13 @@ Hdf5Addressing::Hdf5Addressing(const DataAddressing& addressing, const std::stri
 Hdf5Observer::Hdf5Observer(const std::string& filename_)
     : h5File(H5_Tools::openEmptyHdf5File(filename_)), basename("outputs")
 {
-    h5_writeFileDescription(h5File);
+    write_version(h5File);
 }
 
 Hdf5Observer::Hdf5Observer(const std::string& filename_, const std::vector<std::string>& d)
     : Observer(d), h5File(H5_Tools::openEmptyHdf5File(filename_)), basename("outputs")
 {
-    h5_writeFileDescription(h5File);
+    write_version(h5File);
 }
 
 std::function<void()> Hdf5Observer::get_serializer(
