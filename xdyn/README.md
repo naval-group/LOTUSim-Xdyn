@@ -23,4 +23,3 @@ One folder per module, each named after what it holds. A module's tests are in i
 | `gz_curves/` | GZ stability curves |
 | `hdf5/` | the HDF5 C helpers |
 | `exceptions/` | the exception types |
-| `version/` | the version and commit stamped into the binaries |

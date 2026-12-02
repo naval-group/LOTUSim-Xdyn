@@ -90,6 +90,7 @@ pub const Ctx = struct {
         m.addSystemIncludePath(.{ .cwd_relative = b.fmt("{s}/install/include", .{ctx.deps_root}) });
         m.addIncludePath(b.path("."));
         m.addIncludePath(ctx.codegen.ssc_umbrellas);
+        m.addIncludePath(ctx.codegen.version);
         m.addIncludePath(b.path("external"));
         m.addIncludePath(ctx.codegen.proto_messages);
         m.addIncludePath(ctx.codegen.proto_services);
@@ -111,7 +112,7 @@ pub const Ctx = struct {
 };
 
 // =============================================================================
-// Codegen: SSC's umbrella headers and the gRPC stubs
+// Codegen: SSC's umbrella headers, the gRPC stubs and the version header
 // =============================================================================
 
 pub const Codegen = struct {
@@ -119,6 +120,7 @@ pub const Codegen = struct {
     proto_messages: std.Build.LazyPath,
     proto_services: std.Build.LazyPath,
     ssc_umbrellas: std.Build.LazyPath,
+    version: std.Build.LazyPath,
 };
 
 fn addCodegen(b: *std.Build) Codegen {
@@ -130,11 +132,15 @@ fn addCodegen(b: *std.Build) Codegen {
     const stubs = proto.addStubs(b);
     step.dependOn(stubs.step);
 
+    const version = xdyn.addVersionHeader(b);
+    step.dependOn(&version.step);
+
     return .{
         .step = step,
         .proto_messages = stubs.messages,
         .proto_services = stubs.services,
         .ssc_umbrellas = umbrellas.getDirectory(),
+        .version = version.getOutputDir(),
     };
 }
 

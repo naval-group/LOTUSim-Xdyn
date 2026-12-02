@@ -9,7 +9,7 @@
 
 #include <boost_program_options_descriptions/OptionPrinter.hpp>
 
-#include "xdyn/version/version.h"
+#include "xdyn_version.h"
 
 std::string description(const std::string& des)
 {
@@ -26,7 +26,7 @@ std::string description(const std::string& des)
        << "for the initial version." << std::endl
        << "(c) 2015-2022 SIREHNA & Naval Group for all subsequent versions." << std::endl
        << std::endl
-       << "Version: " << xdyn_version() << " (" << xdyn_commit() << ")" << std::endl
+       << "Version: " << XDYN_VERSION << " (" << XDYN_COMMIT << ")" << std::endl
        << std::endl;
     return ss.str();
 }
